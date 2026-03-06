@@ -1,0 +1,506 @@
+{
+    "label": {
+        "ex": "Read the **label**.",
+        "tr": "**Etiketi** oku."
+    },
+    "labor": {
+        "ex": "Manual **labor**.",
+        "tr": "El **emeği**."
+    },
+    "laboratory": {
+        "ex": "Science **laboratory**.",
+        "tr": "Bilim **laboratuvarı**."
+    },
+    "lack": {
+        "ex": "**Lack** of money.",
+        "tr": "Para **eksikliği**."
+    },
+    "ladder": {
+        "ex": "Climb the **ladder**.",
+        "tr": "**Merdivene** tırman."
+    },
+    "lady": {
+        "ex": "Young **lady**.",
+        "tr": "Genç **bayan**."
+    },
+    "lake": {
+        "ex": "Deep **lake**.",
+        "tr": "Derin **göl**."
+    },
+    "lamp": {
+        "ex": "Turn on the **lamp**.",
+        "tr": "**Lambayı** aç."
+    },
+    "land": {
+        "ex": "Buy **land**.",
+        "tr": "**Arazi** satın al."
+    },
+    "landing": {
+        "ex": "Safe **landing**.",
+        "tr": "Güvenli **iniş**."
+    },
+    "landlord": {
+        "ex": "Pay the **landlord**.",
+        "tr": "**Ev sahibine** öde."
+    },
+    "landscape": {
+        "ex": "Beautiful **landscape**.",
+        "tr": "Güzel **manzara**."
+    },
+    "lane": {
+        "ex": "Fast **lane**.",
+        "tr": "Hızlı **şerit**."
+    },
+    "language": {
+        "ex": "English **language**.",
+        "tr": "İngiliz **dili**."
+    },
+    "large": {
+        "ex": "**Large** size.",
+        "tr": "**Büyük** beden."
+    },
+    "largely": {
+        "ex": "**Largely** ignored.",
+        "tr": "**Büyük ölçüde** görmezden gelindi."
+    },
+    "laser": {
+        "ex": "**Laser** beam.",
+        "tr": "**Lazer** ışını."
+    },
+    "last": {
+        "ex": "**Last** week.",
+        "tr": "**Geçen** hafta."
+    },
+    "late": {
+        "ex": "Don't be **late**.",
+        "tr": "**Geç** kalma."
+    },
+    "lately": {
+        "ex": "Seen him **lately**?",
+        "tr": "Onu **son zamanlarda** gördün mü?"
+    },
+    "later": {
+        "ex": "See you **later**.",
+        "tr": "**Sonra** görüşürüz."
+    },
+    "laugh": {
+        "ex": "Make me **laugh**.",
+        "tr": "Beni **güldür**."
+    },
+    "launch": {
+        "ex": "**Launch** the rocket.",
+        "tr": "Roketi **fırlat**."
+    },
+    "law": {
+        "ex": "Break the **law**.",
+        "tr": "**Yasayı** çiğne."
+    },
+    "lawyer": {
+        "ex": "Hire a **lawyer**.",
+        "tr": "Bir **avukat** tut."
+    },
+    "lay": {
+        "ex": "**Lay** down.",
+        "tr": "**Uzan** (yatır)."
+    },
+    "layer": {
+        "ex": "Outer **layer**.",
+        "tr": "Dış **katman**."
+    },
+    "lazy": {
+        "ex": "**Lazy** dog.",
+        "tr": "**Tembel** köpek."
+    },
+    "lead": {
+        "ex": "**Lead** the way.",
+        "tr": "Yola **liderlik et**."
+    },
+    "leader": {
+        "ex": "Team **leader**.",
+        "tr": "Takım **lideri**."
+    },
+    "leadership": {
+        "ex": "Good **leadership**.",
+        "tr": "İyi **liderlik**."
+    },
+    "leaf": {
+        "ex": "Green **leaf**.",
+        "tr": "Yeşil **yaprak**."
+    },
+    "league": {
+        "ex": "Premier **league**.",
+        "tr": "Birinci **lig**."
+    },
+    "lean": {
+        "ex": "**Lean** forward.",
+        "tr": "Öne **eğil**."
+    },
+    "leap": {
+        "ex": "**Leap** year.",
+        "tr": "**Artık** yıl (Sıçrama)."
+    },
+    "learn": {
+        "ex": "**Learn** English.",
+        "tr": "İngilizce **öğren**."
+    },
+    "learning": {
+        "ex": "Keep **learning**.",
+        "tr": "**Öğrenmeye** devam et."
+    },
+    "least": {
+        "ex": "At **least**.",
+        "tr": "En **azından**."
+    },
+    "leather": {
+        "ex": "**Leather** jacket.",
+        "tr": "**Deri** ceket."
+    },
+    "leave": {
+        "ex": "**Leave** me alone.",
+        "tr": "Beni yalnız **bırak**."
+    },
+    "lecture": {
+        "ex": "Give a **lecture**.",
+        "tr": "Bir **ders (konferans)** ver."
+    },
+    "left": {
+        "ex": "Turn **left**.",
+        "tr": "**Sola** dön."
+    },
+    "leg": {
+        "ex": "Broken **leg**.",
+        "tr": "Kırık **bacak**."
+    },
+    "legacy": {
+        "ex": "Leave a **legacy**.",
+        "tr": "Bir **miras** bırak."
+    },
+    "legal": {
+        "ex": "**Legal** advice.",
+        "tr": "**Yasal** tavsiye."
+    },
+    "legend": {
+        "ex": "Living **legend**.",
+        "tr": "Yaşayan **efsane**."
+    },
+    "legislation": {
+        "ex": "New **legislation**.",
+        "tr": "Yeni **mevzuat**."
+    },
+    "legislative": {
+        "ex": "**Legislative** body.",
+        "tr": "**Yasama** organı."
+    },
+    "legitimate": {
+        "ex": "**Legitimate** reason.",
+        "tr": "**Meşru** sebep."
+    },
+    "leisure": {
+        "ex": "**Leisure** time.",
+        "tr": "**Boş** zaman."
+    },
+    "lemon": {
+        "ex": "Sour **lemon**.",
+        "tr": "Ekşi **limon**."
+    },
+    "lend": {
+        "ex": "**Lend** money.",
+        "tr": "Para **ödünç ver**."
+    },
+    "length": {
+        "ex": "Full **length**.",
+        "tr": "Tam **uzunluk**."
+    },
+    "lens": {
+        "ex": "Camera **lens**.",
+        "tr": "Kamera **lensi**."
+    },
+    "less": {
+        "ex": "**Less** is more.",
+        "tr": "**Az** çoktur."
+    },
+    "lesson": {
+        "ex": "Piano **lesson**.",
+        "tr": "Piyano **dersi**."
+    },
+    "let": {
+        "ex": "**Let** go.",
+        "tr": "Bırak **gitsin** (izin ver)."
+    },
+    "letter": {
+        "ex": "Write a **letter**.",
+        "tr": "Bir **mektup** yaz."
+    },
+    "level": {
+        "ex": "High **level**.",
+        "tr": "Yüksek **seviye**."
+    },
+    "liability": {
+        "ex": "Legal **liability**.",
+        "tr": "Yasal **sorumluluk**."
+    },
+    "liberal": {
+        "ex": "**Liberal** views.",
+        "tr": "**Liberal** görüşler."
+    },
+    "liberty": {
+        "ex": "Life and **liberty**.",
+        "tr": "Yaşam ve **özgürlük**."
+    },
+    "library": {
+        "ex": "Public **library**.",
+        "tr": "Halk **kütüphanesi**."
+    },
+    "license": {
+        "ex": "Driving **license**.",
+        "tr": "Ehliyet (**Sürücü belgesi**)."
+    },
+    "lid": {
+        "ex": "Close the **lid**.",
+        "tr": "**Kapağı** kapat."
+    },
+    "lie": {
+        "ex": "Tell a **lie**.",
+        "tr": "Bir **yalan** söyle."
+    },
+    "life": {
+        "ex": "This is **life**.",
+        "tr": "Bu **hayat**."
+    },
+    "lifestyle": {
+        "ex": "Healthy **lifestyle**.",
+        "tr": "Sağlıklı **yaşam tarzı**."
+    },
+    "lifetime": {
+        "ex": "Once in a **lifetime**.",
+        "tr": "**Ömürde** bir kez."
+    },
+    "lift": {
+        "ex": "**Lift** weights.",
+        "tr": "Ağırlık **kaldır**."
+    },
+    "light": {
+        "ex": "Turn on the **light**.",
+        "tr": "**Işığı** aç."
+    },
+    "lighting": {
+        "ex": "Bad **lighting**.",
+        "tr": "Kötü **aydınlatma**."
+    },
+    "like": {
+        "ex": "I **like** it.",
+        "tr": "Bunu **beğendim**."
+    },
+    "likely": {
+        "ex": "Most **likely**.",
+        "tr": "Büyük **ihtimalle**."
+    },
+    "limit": {
+        "ex": "Speed **limit**.",
+        "tr": "Hız **sınırı**."
+    },
+    "limitation": {
+        "ex": "Know your **limitations**.",
+        "tr": "**Sınırlarını** bil."
+    },
+    "limited": {
+        "ex": "**Limited** supply.",
+        "tr": "**Sınırlı** arz."
+    },
+    "line": {
+        "ex": "Straight **line**.",
+        "tr": "Düz **çizgi**."
+    },
+    "link": {
+        "ex": "Click the **link**.",
+        "tr": "**Bağlantıya** tıkla."
+    },
+    "lion": {
+        "ex": "King **lion**.",
+        "tr": "Kral **aslan**."
+    },
+    "lip": {
+        "ex": "Bite your **lip**.",
+        "tr": "**Dudağını** ısır."
+    },
+    "liquid": {
+        "ex": "**Liquid** water.",
+        "tr": "**Sıvı** su."
+    },
+    "list": {
+        "ex": "Shopping **list**.",
+        "tr": "Alışveriş **listesi**."
+    },
+    "listen": {
+        "ex": "**Listen** carefully.",
+        "tr": "Dikkatlice **dinle**."
+    },
+    "listener": {
+        "ex": "Good **listener**.",
+        "tr": "İyi **dinleyici**."
+    },
+    "literacy": {
+        "ex": "Adult **literacy**.",
+        "tr": "Yetişkin **okuryazarlığı**."
+    },
+    "literally": {
+        "ex": "**Literally** true.",
+        "tr": "**Kelimenin tam anlamıyla** doğru."
+    },
+    "literary": {
+        "ex": "**Literary** work.",
+        "tr": "**Edebi** eser."
+    },
+    "literature": {
+        "ex": "English **literature**.",
+        "tr": "İngiliz **edebiyatı**."
+    },
+    "little": {
+        "ex": "**Little** bird.",
+        "tr": "**Küçük** kuş."
+    },
+    "live": {
+        "ex": "**Live** stream.",
+        "tr": "**Canlı** yayın."
+    },
+    "lively": {
+        "ex": "**Lively** debate.",
+        "tr": "**Canlı** tartışma."
+    },
+    "liver": {
+        "ex": "**Liver** disease.",
+        "tr": "**Karaciğer** hastalığı."
+    },
+    "living": {
+        "ex": "**Living** room.",
+        "tr": "**Oturma** odası."
+    },
+    "load": {
+        "ex": "Heavy **load**.",
+        "tr": "Ağır **yük**."
+    },
+    "loan": {
+        "ex": "Student **loan**.",
+        "tr": "Öğrenci **kredisi**."
+    },
+    "local": {
+        "ex": "**Local** news.",
+        "tr": "**Yerel** haberler."
+    },
+    "locate": {
+        "ex": "**Locate** the target.",
+        "tr": "Hedefi **konumlandır**."
+    },
+    "location": {
+        "ex": "Exact **location**.",
+        "tr": "Tam **konum**."
+    },
+    "lock": {
+        "ex": "**Lock** the door.",
+        "tr": "Kapıyı **kilitle**."
+    },
+    "logic": {
+        "ex": "Use **logic**.",
+        "tr": "**Mantık** kullan."
+    },
+    "logical": {
+        "ex": "**Logical** step.",
+        "tr": "**Mantıklı** adım."
+    },
+    "lonely": {
+        "ex": "Feel **lonely**.",
+        "tr": "**Yalnız** hisset."
+    },
+    "long": {
+        "ex": "**Long** time.",
+        "tr": "**Uzun** zaman."
+    },
+    "long-term": {
+        "ex": "**Long-term** plan.",
+        "tr": "**Uzun vadeli** plan."
+    },
+    "look": {
+        "ex": "**Look** at me.",
+        "tr": "Bana **bak**."
+    },
+    "loop": {
+        "ex": "Endless **loop**.",
+        "tr": "Sonsuz **döngü**."
+    },
+    "loose": {
+        "ex": "**Loose** connection.",
+        "tr": "**Gevşek** bağlantı."
+    },
+    "lord": {
+        "ex": "**Lord** of the Rings.",
+        "tr": "Yüzüklerin **Efendisi**."
+    },
+    "lose": {
+        "ex": "**Lose** weight.",
+        "tr": "Kilo **kaybet (ver)**."
+    },
+    "loss": {
+        "ex": "Total **loss**.",
+        "tr": "Tam **kayıp**."
+    },
+    "lost": {
+        "ex": "Get **lost**.",
+        "tr": "**Kaybol**."
+    },
+    "lot": {
+        "ex": "A **lot** of fun.",
+        "tr": "**Çok** eğlenceli."
+    },
+    "loud": {
+        "ex": "**Loud** noise.",
+        "tr": "**Yüksek** gürültü."
+    },
+    "love": {
+        "ex": "I **love** you.",
+        "tr": "Seni **seviyorum**."
+    },
+    "lovely": {
+        "ex": "**Lovely** day.",
+        "tr": "**Hoş** bir gün."
+    },
+    "lover": {
+        "ex": "Music **lover**.",
+        "tr": "Müzik **aşığı**."
+    },
+    "low": {
+        "ex": "**Low** price.",
+        "tr": "**Düşük** fiyat."
+    },
+    "lower": {
+        "ex": "**Lower** limit.",
+        "tr": "**Alt** sınır."
+    },
+    "loyal": {
+        "ex": "**Loyal** friend.",
+        "tr": "**Sadık** arkadaş."
+    },
+    "loyalty": {
+        "ex": "Customer **loyalty**.",
+        "tr": "Müşteri **sadakati**."
+    },
+    "luck": {
+        "ex": "Good **luck**.",
+        "tr": "İyi **şanslar**."
+    },
+    "lucky": {
+        "ex": "Very **lucky**.",
+        "tr": "Çok **şanslı**."
+    },
+    "lunch": {
+        "ex": "Eat **lunch**.",
+        "tr": "**Öğle yemeği** ye."
+    },
+    "lung": {
+        "ex": "**Lung** cancer.",
+        "tr": "**Akciğer** kanseri."
+    },
+    "luxury": {
+        "ex": "**Luxury** car.",
+        "tr": "**Lüks** araba."
+    }
+}

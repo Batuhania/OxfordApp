@@ -1,0 +1,202 @@
+{
+    "berry": {
+        "ex": "Fresh **berries**.",
+        "tr": "Taze **meyveler**."
+    },
+    "besides": {
+        "ex": "**Besides**, I'm tired.",
+        "tr": "**Ayrıca**, yorgunum."
+    },
+    "bet": {
+        "ex": "Place a **bet**.",
+        "tr": "Bir **bahis** yap."
+    },
+    "betray": {
+        "ex": "Don't **betray** me.",
+        "tr": "Bana **ihanet** etme."
+    },
+    "beverage": {
+        "ex": "Cold **beverage**.",
+        "tr": "Soğuk **içecek**."
+    },
+    "beware": {
+        "ex": "**Beware** of dogs.",
+        "tr": "Köpeklere **dikkat**."
+    },
+    "bid": {
+        "ex": "Make a **bid**.",
+        "tr": "**Teklif** ver."
+    },
+    "billion": {
+        "ex": "Two **billion** dollars.",
+        "tr": "İki **milyar** dolar."
+    },
+    "bind": {
+        "ex": "**Bind** the books.",
+        "tr": "Kitapları **ciltleştir**."
+    },
+    "biography": {
+        "ex": "Read his **biography**.",
+        "tr": "**Biyografisini** oku."
+    },
+    "bishop": {
+        "ex": "The **bishop** blessed.",
+        "tr": "**Piskopos** kutsadı."
+    },
+    "bizarre": {
+        "ex": "**Bizarre** behavior.",
+        "tr": "**Tuhaf** davranış."
+    },
+    "blade": {
+        "ex": "Sharp **blade**.",
+        "tr": "Keskin **bıçak**."
+    },
+    "blast": {
+        "ex": "Big **blast**.",
+        "tr": "Büyük **patlama**."
+    },
+    "blaze": {
+        "ex": "Fire **blaze**.",
+        "tr": "Yangın **alevi**."
+    },
+    "bleed": {
+        "ex": "My nose is **bleeding**.",
+        "tr": "Burnum **kanıyor**."
+    },
+    "blend": {
+        "ex": "**Blend** the fruits.",
+        "tr": "Meyveleri **karıştır**."
+    },
+    "bless": {
+        "ex": "God **bless** you.",
+        "tr": "Tanrı seni **korusun**."
+    },
+    "blessing": {
+        "ex": "A **blessing** in disguise.",
+        "tr": "Kılık değiştirmiş bir **nimet**."
+    },
+    "blindness": {
+        "ex": "Color **blindness**.",
+        "tr": "Renk **körlüğü**."
+    },
+    "bliss": {
+        "ex": "Pure **bliss**.",
+        "tr": "Saf **mutluluk**."
+    },
+    "bloom": {
+        "ex": "Flowers **bloom**.",
+        "tr": "Çiçekler **açar**."
+    },
+    "blossom": {
+        "ex": "Cherry **blossom**.",
+        "tr": "Kiraz **çiçeği**."
+    },
+    "blueprint": {
+        "ex": "Project **blueprint**.",
+        "tr": "Proje **planı**."
+    },
+    "blur": {
+        "ex": "Everything is a **blur**.",
+        "tr": "Her şey **bulanık**."
+    },
+    "blush": {
+        "ex": "She **blushed**.",
+        "tr": "**Kızardı**."
+    },
+    "boast": {
+        "ex": "Don't **boast**.",
+        "tr": "**Övünme**."
+    },
+    "bold": {
+        "ex": "**Bold** move.",
+        "tr": "**Cesur** hamle."
+    },
+    "bolt": {
+        "ex": "Lightning **bolt**.",
+        "tr": "Yıldırım **şimşeği**."
+    },
+    "bonus": {
+        "ex": "Year-end **bonus**.",
+        "tr": "Yıl sonu **ikramiyesi**."
+    },
+    "booking": {
+        "ex": "Hotel **booking**.",
+        "tr": "Otel **rezervasyonu**."
+    },
+    "boom": {
+        "ex": "Economic **boom**.",
+        "tr": "Ekonomik **patlama**."
+    },
+    "boost": {
+        "ex": "**Boost** sales.",
+        "tr": "Satışları **artır**."
+    },
+    "booth": {
+        "ex": "Phone **booth**.",
+        "tr": "Telefon **kulübesi**."
+    },
+    "bore": {
+        "ex": "Don't **bore** me.",
+        "tr": "Beni **sıkma**."
+    },
+    "bored": {
+        "ex": "I'm **bored**.",
+        "tr": "**Sıkıldım**."
+    },
+    "boring": {
+        "ex": "**Boring** movie.",
+        "tr": "**Sıkıcı** film."
+    },
+    "borough": {
+        "ex": "Manhattan **borough**.",
+        "tr": "Manhattan **ilçesi**."
+    },
+    "borrow": {
+        "ex": "Can I **borrow** this?",
+        "tr": "Bunu **ödünç alabilir** miyim?"
+    },
+    "botanical": {
+        "ex": "**Botanical** garden.",
+        "tr": "**Botanik** bahçesi."
+    },
+    "bother": {
+        "ex": "Don't **bother**.",
+        "tr": "**Zahmet etme**."
+    },
+    "bounce": {
+        "ex": "The ball **bounced**.",
+        "tr": "Top **zıpladı**."
+    },
+    "boundary": {
+        "ex": "Cross the **boundary**.",
+        "tr": "**Sınırı** geç."
+    },
+    "bow": {
+        "ex": "Take a **bow**.",
+        "tr": "Bir **selam** ver."
+    },
+    "brake": {
+        "ex": "Hit the **brakes**.",
+        "tr": "**Frene** bas."
+    },
+    "brass": {
+        "ex": "**Brass** instruments.",
+        "tr": "**Pirinç** çalgılar."
+    },
+    "breach": {
+        "ex": "Security **breach**.",
+        "tr": "Güvenlik **ihlali**."
+    },
+    "breakdown": {
+        "ex": "Mental **breakdown**.",
+        "tr": "Zihinsel **çöküş**."
+    },
+    "breakthrough": {
+        "ex": "Scientific **breakthrough**.",
+        "tr": "Bilimsel **atılım**."
+    },
+    "breed": {
+        "ex": "New **breed** of dog.",
+        "tr": "Yeni köpek **cinsi**."
+    }
+}

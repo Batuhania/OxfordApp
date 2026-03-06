@@ -1,0 +1,202 @@
+{
+    "animation": {
+        "ex": "Computer **animation**.",
+        "tr": "Bilgisayar **animasyonu**."
+    },
+    "anniversary": {
+        "ex": "Wedding **anniversary**.",
+        "tr": "Evlilik **yıldönümü**."
+    },
+    "announcement": {
+        "ex": "Public **announcement**.",
+        "tr": "Herkese **duyuru**."
+    },
+    "annoy": {
+        "ex": "Don't **annoy** me.",
+        "tr": "Beni **rahatsız etme**."
+    },
+    "anonymous": {
+        "ex": "**Anonymous** donor.",
+        "tr": "**Anonim** bağışçı."
+    },
+    "anticipate": {
+        "ex": "**Anticipate** problems.",
+        "tr": "Sorunları **öngör**."
+    },
+    "antique": {
+        "ex": "**Antique** furniture.",
+        "tr": "**Antika** mobilya."
+    },
+    "apology": {
+        "ex": "I owe you an **apology**.",
+        "tr": "Sana bir **özür** borçluyum."
+    },
+    "apparatus": {
+        "ex": "Breathing **apparatus**.",
+        "tr": "Solunum **cihazı**."
+    },
+    "appetite": {
+        "ex": "Lost my **appetite**.",
+        "tr": "**İştahımı** kaybettim."
+    },
+    "applaud": {
+        "ex": "The crowd **applauded**.",
+        "tr": "Kalabalık **alkışladı**."
+    },
+    "applicable": {
+        "ex": "Where **applicable**.",
+        "tr": "**Uygulanabilir** olduğunda."
+    },
+    "applicant": {
+        "ex": "Job **applicant**.",
+        "tr": "İş **adayı**."
+    },
+    "appreciation": {
+        "ex": "Show **appreciation**.",
+        "tr": "**Minnettarlık** göster."
+    },
+    "approachable": {
+        "ex": "Very **approachable** boss.",
+        "tr": "Çok **ulaşılabilir** patron."
+    },
+    "approval": {
+        "ex": "Get **approval**.",
+        "tr": "**Onay** al."
+    },
+    "approximately": {
+        "ex": "**Approximately** 100 people.",
+        "tr": "**Yaklaşık** 100 kişi."
+    },
+    "arbitrary": {
+        "ex": "An **arbitrary** decision.",
+        "tr": "**Keyfi** bir karar."
+    },
+    "arch": {
+        "ex": "Stone **arch**.",
+        "tr": "Taş **kemer**."
+    },
+    "archbishop": {
+        "ex": "The **Archbishop** spoke.",
+        "tr": "**Başpiskopos** konuştu."
+    },
+    "arena": {
+        "ex": "Sports **arena**.",
+        "tr": "Spor **arenası**."
+    },
+    "arguably": {
+        "ex": "**Arguably** the best.",
+        "tr": "**Tartışmasız** en iyi."
+    },
+    "arise": {
+        "ex": "Problems may **arise**.",
+        "tr": "Sorunlar **çıkabilir**."
+    },
+    "armchair": {
+        "ex": "Sit in the **armchair**.",
+        "tr": "**Koltuğa** otur."
+    },
+    "armour": {
+        "ex": "Knight's **armour**.",
+        "tr": "Şövalyenin **zırhı**."
+    },
+    "arouse": {
+        "ex": "**Arouse** suspicion.",
+        "tr": "Şüphe **uyandır**."
+    },
+    "array": {
+        "ex": "A wide **array** of options.",
+        "tr": "Geniş bir seçenek **dizisi**."
+    },
+    "arrow": {
+        "ex": "Shoot an **arrow**.",
+        "tr": "**Ok** fırlat."
+    },
+    "artery": {
+        "ex": "Blocked **artery**.",
+        "tr": "Tıkalı **damar**."
+    },
+    "articulate": {
+        "ex": "**Articulate** your thoughts.",
+        "tr": "Düşüncelerini **açıkça ifade et**."
+    },
+    "artificial": {
+        "ex": "**Artificial** flowers.",
+        "tr": "**Yapay** çiçekler."
+    },
+    "artwork": {
+        "ex": "Original **artwork**.",
+        "tr": "Orijinal **sanat eseri**."
+    },
+    "ash": {
+        "ex": "Volcanic **ash**.",
+        "tr": "Volkanik **kül**."
+    },
+    "aspiration": {
+        "ex": "Career **aspirations**.",
+        "tr": "Kariyer **hedefleri**."
+    },
+    "aspire": {
+        "ex": "**Aspire** to greatness.",
+        "tr": "Büyüklüğe **özenmek**."
+    },
+    "assassination": {
+        "ex": "Political **assassination**.",
+        "tr": "Siyasi **suikast**."
+    },
+    "assault": {
+        "ex": "Violent **assault**.",
+        "tr": "Şiddetli **saldırı**."
+    },
+    "assemble": {
+        "ex": "**Assemble** the parts.",
+        "tr": "Parçaları **birleştir**."
+    },
+    "assembly": {
+        "ex": "School **assembly**.",
+        "tr": "Okul **toplantısı**."
+    },
+    "assert": {
+        "ex": "**Assert** your rights.",
+        "tr": "Haklarını **savun**."
+    },
+    "asset": {
+        "ex": "Valuable **asset**.",
+        "tr": "Değerli **varlık**."
+    },
+    "assign": {
+        "ex": "**Assign** a task.",
+        "tr": "Görev **ata**."
+    },
+    "assignment": {
+        "ex": "Homework **assignment**.",
+        "tr": "Ev ödevi **görevi**."
+    },
+    "assure": {
+        "ex": "I **assure** you.",
+        "tr": "Seni **temin ederim**."
+    },
+    "astonish": {
+        "ex": "It **astonished** me.",
+        "tr": "Beni **şaşırttı**."
+    },
+    "astounding": {
+        "ex": "**Astounding** news.",
+        "tr": "**Şaşırtıcı** haber."
+    },
+    "asylum": {
+        "ex": "Seek **asylum**.",
+        "tr": "**Sığınma** iste."
+    },
+    "athlete": {
+        "ex": "Professional **athlete**.",
+        "tr": "Profesyonel **sporcu**."
+    },
+    "athletics": {
+        "ex": "Track and field **athletics**.",
+        "tr": "Atletizm **sporları**."
+    },
+    "atomic": {
+        "ex": "**Atomic** energy.",
+        "tr": "**Atomik** enerji."
+    }
+}

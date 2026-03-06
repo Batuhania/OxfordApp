@@ -1,0 +1,202 @@
+{
+    "destroy": {
+        "ex": "**Destroy** the evidence.",
+        "tr": "Kanıtı **yok et**."
+    },
+    "destruction": {
+        "ex": "Mass **destruction**.",
+        "tr": "Kitle **imha**."
+    },
+    "detail": {
+        "ex": "Every **detail**.",
+        "tr": "Her **ayrıntı**."
+    },
+    "detailed": {
+        "ex": "**Detailed** report.",
+        "tr": "**Ayrıntılı** rapor."
+    },
+    "detect": {
+        "ex": "**Detect** a problem.",
+        "tr": "Bir sorun **tespit et**."
+    },
+    "detective": {
+        "ex": "Private **detective**.",
+        "tr": "Özel **dedektif**."
+    },
+    "determination": {
+        "ex": "Shows **determination**.",
+        "tr": "**Kararlılık** gösterir."
+    },
+    "determine": {
+        "ex": "**Determine** the cause.",
+        "tr": "Sebebi **belirle**."
+    },
+    "develop": {
+        "ex": "**Develop** a plan.",
+        "tr": "Bir plan **geliştir**."
+    },
+    "development": {
+        "ex": "Child **development**.",
+        "tr": "Çocuk **gelişimi**."
+    },
+    "device": {
+        "ex": "Electronic **device**.",
+        "tr": "Elektronik **cihaz**."
+    },
+    "devil": {
+        "ex": "Speak of the **devil**.",
+        "tr": "İti an çomağı hazırla (**şeytandan** bahset)."
+    },
+    "devote": {
+        "ex": "**Devote** time.",
+        "tr": "Zaman **ada**."
+    },
+    "diagnose": {
+        "ex": "**Diagnose** the illness.",
+        "tr": "Hastalığı **teşhis et**."
+    },
+    "diagram": {
+        "ex": "Draw a **diagram**.",
+        "tr": "Bir **diyagram** çiz."
+    },
+    "dial": {
+        "ex": "**Dial** the number.",
+        "tr": "Numarayı **çevir**."
+    },
+    "dialogue": {
+        "ex": "Open **dialogue**.",
+        "tr": "Açık **diyalog**."
+    },
+    "diamond": {
+        "ex": "**Diamond** ring.",
+        "tr": "**Elmas** yüzük."
+    },
+    "diary": {
+        "ex": "Keep a **diary**.",
+        "tr": "**Günlük** tut."
+    },
+    "dictate": {
+        "ex": "**Dictate** terms.",
+        "tr": "Şartları **dikte et**."
+    },
+    "dictator": {
+        "ex": "Cruel **dictator**.",
+        "tr": "Zalim **diktatör**."
+    },
+    "dictionary": {
+        "ex": "Look in the **dictionary**.",
+        "tr": "**Sözlüğe** bak."
+    },
+    "die": {
+        "ex": "Flowers **die**.",
+        "tr": "Çiçekler **ölür**."
+    },
+    "diet": {
+        "ex": "Healthy **diet**.",
+        "tr": "Sağlıklı **diyet**."
+    },
+    "differ": {
+        "ex": "Opinions **differ**.",
+        "tr": "Fikirler **farklılık gösterir**."
+    },
+    "difference": {
+        "ex": "Big **difference**.",
+        "tr": "Büyük **fark**."
+    },
+    "different": {
+        "ex": "Something **different**.",
+        "tr": "**Farklı** bir şey."
+    },
+    "difficult": {
+        "ex": "**Difficult** task.",
+        "tr": "**Zor** görev."
+    },
+    "difficulty": {
+        "ex": "Have **difficulty**.",
+        "tr": "**Zorluk** çek."
+    },
+    "dig": {
+        "ex": "**Dig** a hole.",
+        "tr": "Bir çukur **kaz**."
+    },
+    "digital": {
+        "ex": "**Digital** camera.",
+        "tr": "**Dijital** kamera."
+    },
+    "dignity": {
+        "ex": "With **dignity**.",
+        "tr": "**Onurla** (haysiyetle)."
+    },
+    "dilemma": {
+        "ex": "Moral **dilemma**.",
+        "tr": "Ahlaki **ikilem**."
+    },
+    "dimension": {
+        "ex": "Third **dimension**.",
+        "tr": "Üçüncü **boyut**."
+    },
+    "dinner": {
+        "ex": "Eat **dinner**.",
+        "tr": "**Akşam yemeği** ye."
+    },
+    "dinosaur": {
+        "ex": "Extinct **dinosaur**.",
+        "tr": "Nesli tükenmiş **dinozor**."
+    },
+    "dip": {
+        "ex": "**Dip** the bread.",
+        "tr": "Ekmeği **batır**."
+    },
+    "diplomat": {
+        "ex": "Foreign **diplomat**.",
+        "tr": "Yabancı **diplomat**."
+    },
+    "direct": {
+        "ex": "**Direct** flight.",
+        "tr": "**Direkt** uçuş."
+    },
+    "direction": {
+        "ex": "Wrong **direction**.",
+        "tr": "Yanlış **yön**."
+    },
+    "directly": {
+        "ex": "Go **directly**.",
+        "tr": "**Doğrudan** git."
+    },
+    "director": {
+        "ex": "Movie **director**.",
+        "tr": "Film **yönetmeni**."
+    },
+    "dirt": {
+        "ex": "Clean the **dirt**.",
+        "tr": "**Kiri** temizle."
+    },
+    "dirty": {
+        "ex": "**Dirty** hands.",
+        "tr": "**Kirli** eller."
+    },
+    "disability": {
+        "ex": "Physical **disability**.",
+        "tr": "Fiziksel **engellilik**."
+    },
+    "disable": {
+        "ex": "**Disable** the alarm.",
+        "tr": "Alarmı **devre dışı bırak**."
+    },
+    "disadvantage": {
+        "ex": "Big **disadvantage**.",
+        "tr": "Büyük **dezavantaj**."
+    },
+    "disagree": {
+        "ex": "I **disagree**.",
+        "tr": "**Katılmıyorum**."
+    },
+    "disagreement": {
+        "ex": "Have a **disagreement**.",
+        "tr": "Bir **anlaşmazlık** yaşa."
+    },
+    "disappear": {
+        "ex": "**Disappear** suddenly.",
+        "tr": "Aniden **ortadan kaybol**."
+    }
+}

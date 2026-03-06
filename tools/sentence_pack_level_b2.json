@@ -1,0 +1,402 @@
+{
+    "abandon": {
+        "ex": "Don't **abandon** hope.",
+        "tr": "Umudunu **kaybetme** (terk etme)."
+    },
+    "absolute": {
+        "ex": "**Absolute** silence.",
+        "tr": "**Mutlak** sessizlik."
+    },
+    "absorb": {
+        "ex": "**Absorb** information.",
+        "tr": "Bilgiyi **özümse** (em)."
+    },
+    "abstract": {
+        "ex": "**Abstract** art.",
+        "tr": "**Soyut** sanat."
+    },
+    "abuse": {
+        "ex": "Drug **abuse**.",
+        "tr": "Uyuşturucu **istismarı**."
+    },
+    "accent": {
+        "ex": "British **accent**.",
+        "tr": "İngiliz **aksanı**."
+    },
+    "acceptable": {
+        "ex": "**Acceptable** risk.",
+        "tr": "**Kabul edilebilir** risk."
+    },
+    "acceptance": {
+        "ex": "Social **acceptance**.",
+        "tr": "Toplumsal **kabul**."
+    },
+    "access": {
+        "ex": "Internet **access**.",
+        "tr": "İnternet **erişimi**."
+    },
+    "accident": {
+        "ex": "Car **accident**.",
+        "tr": "Araba **kazası**."
+    },
+    "accommodation": {
+        "ex": "Student **accommodation**.",
+        "tr": "Öğrenci **konaklaması** (yurdu)."
+    },
+    "accompany": {
+        "ex": "May I **accompany** you?",
+        "tr": "Size **eşlik edebilir** miyim?"
+    },
+    "account": {
+        "ex": "**Account** for.",
+        "tr": "**Hesap** ver/açıkla."
+    },
+    "accurate": {
+        "ex": "**Accurate** measurement.",
+        "tr": "**Doğru** ölçüm."
+    },
+    "accuse": {
+        "ex": "**Accuse** of theft.",
+        "tr": "Hırsızlıkla **suçla**."
+    },
+    "acknowledge": {
+        "ex": "**Acknowledge** receipt.",
+        "tr": "Alındığını **onayla** (bildir)."
+    },
+    "acquire": {
+        "ex": "**Acquire** knowledge.",
+        "tr": "Bilgi **edin**."
+    },
+    "actually": {
+        "ex": "**Actually**, I disagree.",
+        "tr": "**Aslında**, katılmıyorum."
+    },
+    "adapt": {
+        "ex": "**Adapt** to change.",
+        "tr": "Değişime **uyum sağla**."
+    },
+    "add": {
+        "ex": "**Add** value.",
+        "tr": "Değer **kat**."
+    },
+    "addition": {
+        "ex": "In **addition**.",
+        "tr": "**Ek** olarak."
+    },
+    "additional": {
+        "ex": "**Additional** cost.",
+        "tr": "**Ek** maliyet."
+    },
+    "address": {
+        "ex": "**Address** the issue.",
+        "tr": "Sorunu **ele al**."
+    },
+    "administration": {
+        "ex": "Business **administration**.",
+        "tr": "İşletme **yönetimi**."
+    },
+    "adopt": {
+        "ex": "**Adopt** a policy.",
+        "tr": "Bir politikayı **benimse**."
+    },
+    "advance": {
+        "ex": "In **advance**.",
+        "tr": "**Önceden**."
+    },
+    "affair": {
+        "ex": "Foreign **affairs**.",
+        "tr": "Dış **işleri**."
+    },
+    "affect": {
+        "ex": "**Affect** the outcome.",
+        "tr": "Sonucu **etkile**."
+    },
+    "afterwards": {
+        "ex": "Shortly **afterwards**.",
+        "tr": "Kısa bir süre **sonra**."
+    },
+    "agency": {
+        "ex": "News **agency**.",
+        "tr": "Haber **ajansı**."
+    },
+    "agenda": {
+        "ex": "On the **agenda**.",
+        "tr": "**Gündemde**."
+    },
+    "aggressive": {
+        "ex": "**Aggressive** behavior.",
+        "tr": "**Saldırgan** davranış."
+    },
+    "agreement": {
+        "ex": "Reach an **agreement**.",
+        "tr": "Bir **anlaşmaya** var."
+    },
+    "aid": {
+        "ex": "First **aid**.",
+        "tr": "İlk **yardım**."
+    },
+    "aircraft": {
+        "ex": "Military **aircraft**.",
+        "tr": "Askeri **hava aracı**."
+    },
+    "alarm": {
+        "ex": "Fire **alarm**.",
+        "tr": "Yangın **alarmı**."
+    },
+    "alcohol": {
+        "ex": "Drink **alcohol**.",
+        "tr": "**Alkol** iç."
+    },
+    "alive": {
+        "ex": "Stay **alive**.",
+        "tr": "**Hayatta** kal."
+    },
+    "allow": {
+        "ex": "**Allow** access.",
+        "tr": "Erişime **izin ver**."
+    },
+    "alter": {
+        "ex": "**Alter** the plan.",
+        "tr": "Planı **değiştir**."
+    },
+    "alternative": {
+        "ex": "**Alternative** energy.",
+        "tr": "**Alternatif** enerji."
+    },
+    "amazed": {
+        "ex": "I am **amazed**.",
+        "tr": "**Hayret ettim** (şaşırdım)."
+    },
+    "ambition": {
+        "ex": "Political **ambition**.",
+        "tr": "Siyasi **hırs**."
+    },
+    "analysis": {
+        "ex": "Cost **analysis**.",
+        "tr": "Maliyet **analizi**."
+    },
+    "analyse": {
+        "ex": "**Analyse** samples.",
+        "tr": "Numuneleri **analiz et**."
+    },
+    "ancient": {
+        "ex": "**Ancient** ruins.",
+        "tr": "**Antik** kalıntılar."
+    },
+    "anger": {
+        "ex": "Full of **anger**.",
+        "tr": "**Öfke** dolu."
+    },
+    "angle": {
+        "ex": "Right **angle**.",
+        "tr": "Dik **açı**."
+    },
+    "angry": {
+        "ex": "Get **angry**.",
+        "tr": "**Kız** (sinirlen)."
+    },
+    "animal": {
+        "ex": "Pet **animal**.",
+        "tr": "Evcil **hayvan**."
+    },
+    "anniversary": {
+        "ex": "Wedding **anniversary**.",
+        "tr": "Evlilik **yıldönümü**."
+    },
+    "announce": {
+        "ex": "**Announce** winners.",
+        "tr": "Kazananları **duyur**."
+    },
+    "annual": {
+        "ex": "**Annual** leave.",
+        "tr": "**Yıllık** izin."
+    },
+    "anxiety": {
+        "ex": "Suffer from **anxiety**.",
+        "tr": "**Kaygıdan** muzdarip ol."
+    },
+    "anxious": {
+        "ex": "**Anxious** to please.",
+        "tr": "Memnun etmeye **hevesli/endişeli**."
+    },
+    "any": {
+        "ex": "**Any** questions?",
+        "tr": "**Herhangi** bir soru?"
+    },
+    "anyway": {
+        "ex": "Do it **anyway**.",
+        "tr": "Yine de (**nasıl olsa**) yap."
+    },
+    "apart": {
+        "ex": "Fall **apart**.",
+        "tr": "**Parçalan** (dağıl)."
+    },
+    "apartment": {
+        "ex": "Rent an **apartment**.",
+        "tr": "Bir **daire** kirala."
+    },
+    "apologize": {
+        "ex": "**Apologize** to her.",
+        "tr": "Ondan **özür dile**."
+    },
+    "apparently": {
+        "ex": "**Apparently** so.",
+        "tr": "**Görünüşe göre** öyle."
+    },
+    "appeal": {
+        "ex": "**Appeal** to reason.",
+        "tr": "Akla **hitap et**."
+    },
+    "appear": {
+        "ex": "**Appear** calm.",
+        "tr": "Sakin **görün**."
+    },
+    "appearance": {
+        "ex": "Personal **appearance**.",
+        "tr": "Kişisel **görünüm**."
+    },
+    "application": {
+        "ex": "Mobile **application**.",
+        "tr": "Mobil **uygulama**."
+    },
+    "apply": {
+        "ex": "**apply** rules.",
+        "tr": "Kuralları **uygula**."
+    },
+    "appoint": {
+        "ex": "**Appoint** a judge.",
+        "tr": "Bir yargıç **ata**."
+    },
+    "appointment": {
+        "ex": "Make an **appointment**.",
+        "tr": "Bir **randevu** al."
+    },
+    "appreciate": {
+        "ex": "**Appreciate** help.",
+        "tr": "Yardımı **takdir et**."
+    },
+    "approach": {
+        "ex": "**Approach** cautiously.",
+        "tr": "Dikkatlice **yaklaş**."
+    },
+    "appropriate": {
+        "ex": "**Appropriate** action.",
+        "tr": "**Uygun** işlem."
+    },
+    "approval": {
+        "ex": "Seek **approval**.",
+        "tr": "**Onay** iste."
+    },
+    "approve": {
+        "ex": "**Approve** budget.",
+        "tr": "Bütçeyi **onayla**."
+    },
+    "approximate": {
+        "ex": "**Approximate** cost.",
+        "tr": "**Yaklaşık** maliyet."
+    },
+    "architect": {
+        "ex": "Landscape **architect**.",
+        "tr": "Peyzaj **mimarı**."
+    },
+    "architecture": {
+        "ex": "Modern **architecture**.",
+        "tr": "Modern **mimari**."
+    },
+    "area": {
+        "ex": "Remote **area**.",
+        "tr": "Uzak **bölge**."
+    },
+    "argue": {
+        "ex": "**Argue** with him.",
+        "tr": "Onunla **tartış**."
+    },
+    "argument": {
+        "ex": "Win an **argument**.",
+        "tr": "Bir **tartışmayı** kazan."
+    },
+    "arise": {
+        "ex": "Questions **arise**.",
+        "tr": "Sorular **ortaya çıkıyor**."
+    },
+    "arm": {
+        "ex": "Broken **arm**.",
+        "tr": "Kırık **kol**."
+    },
+    "armed": {
+        "ex": "**Armed** robbery.",
+        "tr": "**Silahlı** soygun."
+    },
+    "arms": {
+        "ex": "Lay down **arms**.",
+        "tr": "**Silahları** bırak."
+    },
+    "army": {
+        "ex": "Standing **army**.",
+        "tr": "Daimi **ordu**."
+    },
+    "around": {
+        "ex": "Look **around**.",
+        "tr": "**Etrafına** bak."
+    },
+    "arrange": {
+        "ex": "**Arrange** flowers.",
+        "tr": "Çiçekleri **düzenle**."
+    },
+    "arrangement": {
+        "ex": "Seating **arrangement**.",
+        "tr": "Oturma **düzeni**."
+    },
+    "arrest": {
+        "ex": "Under **arrest**.",
+        "tr": "**Tutuklu**."
+    },
+    "arrival": {
+        "ex": "Estimated **arrival**.",
+        "tr": "Tahmini **varış**."
+    },
+    "arrive": {
+        "ex": "**Arrive** safely.",
+        "tr": "Güvenle **var**."
+    },
+    "art": {
+        "ex": "Modern **art**.",
+        "tr": "Modern **sanat**."
+    },
+    "article": {
+        "ex": "Newspaper **article**.",
+        "tr": "Gazete **makalesi**."
+    },
+    "artificial": {
+        "ex": "**Artificial** light.",
+        "tr": "**Yapay** ışık."
+    },
+    "artist": {
+        "ex": "Street **artist**.",
+        "tr": "Sokak **sanatçısı**."
+    },
+    "artistic": {
+        "ex": "**Artistic** expression.",
+        "tr": "**Sanatsal** ifade."
+    },
+    "ashamed": {
+        "ex": "Feel **ashamed**.",
+        "tr": "**Mahçup** hisset."
+    },
+    "aside": {
+        "ex": "Step **aside**.",
+        "tr": "**Kenara** çekil."
+    },
+    "ask": {
+        "ex": "**Ask** questions.",
+        "tr": "Sorular **sor**."
+    },
+    "asleep": {
+        "ex": "Fall **asleep**.",
+        "tr": "**Uykuya** dal."
+    },
+    "aspect": {
+        "ex": "Key **aspect**.",
+        "tr": "Temel **yön**."
+    }
+}

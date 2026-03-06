@@ -1,0 +1,318 @@
+{
+    "flame": {
+        "ex": "Blue **flame**.",
+        "tr": "Mavi **alev**."
+    },
+    "flash": {
+        "ex": "Camera **flash**.",
+        "tr": "Kamera **flaşı**."
+    },
+    "flat": {
+        "ex": "**Flat** surface.",
+        "tr": "**Düz** yüzey."
+    },
+    "flavor": {
+        "ex": "Vanilla **flavor**.",
+        "tr": "Vanilya **aroması**."
+    },
+    "flee": {
+        "ex": "**Flee** the country.",
+        "tr": "Ülkeden **kaç**."
+    },
+    "fleet": {
+        "ex": "Naval **fleet**.",
+        "tr": "Donanma **filosu**."
+    },
+    "flesh": {
+        "ex": "**Flesh** and blood.",
+        "tr": "**Et** ve kan (canlı)."
+    },
+    "flexible": {
+        "ex": "**Flexible** schedule.",
+        "tr": "**Esnek** program."
+    },
+    "flight": {
+        "ex": "Book a **flight**.",
+        "tr": "Bir **uçuş** rezerve et."
+    },
+    "float": {
+        "ex": "Ice **floats**.",
+        "tr": "Buz **yüzer**."
+    },
+    "flood": {
+        "ex": "Flash **flood**.",
+        "tr": "Ani **sel**."
+    },
+    "floor": {
+        "ex": "Dance **floor**.",
+        "tr": "Dans **pisti/zemini**."
+    },
+    "flour": {
+        "ex": "White **flour**.",
+        "tr": "Beyaz **un**."
+    },
+    "flow": {
+        "ex": "River **flow**.",
+        "tr": "Nehir **akışı**."
+    },
+    "flower": {
+        "ex": "Red **flower**.",
+        "tr": "Kırmızı **çiçek**."
+    },
+    "flu": {
+        "ex": "Catch the **flu**.",
+        "tr": "**Gribe** yakalan."
+    },
+    "fluid": {
+        "ex": "**Fluid** intake.",
+        "tr": "**Sıvı** alımı."
+    },
+    "fly": {
+        "ex": "Birds **fly**.",
+        "tr": "Kuşlar **uçar**."
+    },
+    "focus": {
+        "ex": "**Focus** on work.",
+        "tr": "İşe **odaklan**."
+    },
+    "fog": {
+        "ex": "Thick **fog**.",
+        "tr": "Yoğun **sis**."
+    },
+    "fold": {
+        "ex": "**Fold** the paper.",
+        "tr": "Kağıdı **katla**."
+    },
+    "folk": {
+        "ex": "**Folk** music.",
+        "tr": "**Halk** müziği."
+    },
+    "follow": {
+        "ex": "**Follow** me.",
+        "tr": "Beni **takip et**."
+    },
+    "food": {
+        "ex": "Fast **food**.",
+        "tr": "Hızlı **yemek**."
+    },
+    "fool": {
+        "ex": "Act like a **fool**.",
+        "tr": "**Aptal** gibi davran."
+    },
+    "foot": {
+        "ex": "Left **foot**.",
+        "tr": "Sol **ayak**."
+    },
+    "football": {
+        "ex": "Play **football**.",
+        "tr": "**Futbol** oyna."
+    },
+    "for": {
+        "ex": "This is **for** you.",
+        "tr": "Bu senin **için**."
+    },
+    "force": {
+        "ex": "Use **force**.",
+        "tr": "**Güç** kullan."
+    },
+    "forecast": {
+        "ex": "Weather **forecast**.",
+        "tr": "Hava **tahmini**."
+    },
+    "foreign": {
+        "ex": "**Foreign** language.",
+        "tr": "**Yabancı** dil."
+    },
+    "forest": {
+        "ex": "Rain **forest**.",
+        "tr": "Yağmur **ormanı**."
+    },
+    "forever": {
+        "ex": "Friends **forever**.",
+        "tr": "**Sonsuza** kadar arkadaş."
+    },
+    "forget": {
+        "ex": "Don't **forget**.",
+        "tr": "**Unutma**."
+    },
+    "forgive": {
+        "ex": "Please **forgive** me.",
+        "tr": "Lütfen beni **affet**."
+    },
+    "fork": {
+        "ex": "Knife and **fork**.",
+        "tr": "Bıçak ve **çatal**."
+    },
+    "form": {
+        "ex": "Fill out the **form**.",
+        "tr": "**Formu** doldur."
+    },
+    "formal": {
+        "ex": "**Formal** dress.",
+        "tr": "**Resmi** kıyafet."
+    },
+    "former": {
+        "ex": "**Former** president.",
+        "tr": "**Eski** başkan."
+    },
+    "formula": {
+        "ex": "Secret **formula**.",
+        "tr": "Gizli **formül**."
+    },
+    "fortune": {
+        "ex": "Good **fortune**.",
+        "tr": "İyi **şans** (servet)."
+    },
+    "forward": {
+        "ex": "Look **forward**.",
+        "tr": "**İleri** bak."
+    },
+    "found": {
+        "ex": "**Found** a solution.",
+        "tr": "Bir çözüm **buldum**."
+    },
+    "foundation": {
+        "ex": "Solid **foundation**.",
+        "tr": "Sağlam **temel**."
+    },
+    "founder": {
+        "ex": "Company **founder**.",
+        "tr": "Şirket **kurucusu**."
+    },
+    "four": {
+        "ex": "**Four** corners.",
+        "tr": "**Dört** köşe."
+    },
+    "fox": {
+        "ex": "Sly **fox**.",
+        "tr": "Kurnaz **tilki**."
+    },
+    "frame": {
+        "ex": "Picture **frame**.",
+        "tr": "Resim **çerçevesi**."
+    },
+    "free": {
+        "ex": "**Free** time.",
+        "tr": "**Boş** zaman."
+    },
+    "freedom": {
+        "ex": "Fight for **freedom**.",
+        "tr": "**Özgürlük** için savaş."
+    },
+    "freeze": {
+        "ex": "Water **freezes**.",
+        "tr": "Su **donar**."
+    },
+    "frequent": {
+        "ex": "**Frequent** visits.",
+        "tr": "**Sık** ziyaretler."
+    },
+    "fresh": {
+        "ex": "**Fresh** fruit.",
+        "tr": "**Taze** meyve."
+    },
+    "fridge": {
+        "ex": "In the **fridge**.",
+        "tr": "**Buzdolabında**."
+    },
+    "friend": {
+        "ex": "Best **friend**.",
+        "tr": "En iyi **arkadaş**."
+    },
+    "friendly": {
+        "ex": "**Friendly** smile.",
+        "tr": "**Dostça** gülümseme."
+    },
+    "friendship": {
+        "ex": "True **friendship**.",
+        "tr": "Gerçek **arkadaşlık/dostluk**."
+    },
+    "frighten": {
+        "ex": "Don't **frighten** me.",
+        "tr": "Beni **korkutma**."
+    },
+    "frog": {
+        "ex": "Green **frog**.",
+        "tr": "Yeşil **kurbağa**."
+    },
+    "from": {
+        "ex": "**From** here.",
+        "tr": "Buradan (**-den**)."
+    },
+    "front": {
+        "ex": "**Front** door.",
+        "tr": "**Ön** kapı."
+    },
+    "fruit": {
+        "ex": "Fresh **fruit**.",
+        "tr": "Taze **meyve**."
+    },
+    "fry": {
+        "ex": "**Fry** an egg.",
+        "tr": "Bir yumurta **kızart**."
+    },
+    "fuel": {
+        "ex": "Rocket **fuel**.",
+        "tr": "Roket **yakıtı**."
+    },
+    "full": {
+        "ex": "**Full** moon.",
+        "tr": "**Dolunay** (dolu)."
+    },
+    "fun": {
+        "ex": "Have **fun**.",
+        "tr": "**Eğlen**."
+    },
+    "function": {
+        "ex": "Main **function**.",
+        "tr": "Ana **işlev**."
+    },
+    "fund": {
+        "ex": "Pension **fund**.",
+        "tr": "Emeklilik **fonu**."
+    },
+    "fundamental": {
+        "ex": "**Fundamental** rights.",
+        "tr": "**Temel** haklar."
+    },
+    "funeral": {
+        "ex": "Attend a **funeral**.",
+        "tr": "Bir **cenazeye** katıl."
+    },
+    "funny": {
+        "ex": "**Funny** joke.",
+        "tr": "**Komik** şaka."
+    },
+    "fur": {
+        "ex": "Soft **fur**.",
+        "tr": "Yumuşak **kürk**."
+    },
+    "furniture": {
+        "ex": "Office **furniture**.",
+        "tr": "Ofis **mobilyası**."
+    },
+    "future": {
+        "ex": "Bright **future**.",
+        "tr": "Parlak **gelecek**."
+    },
+    "gain": {
+        "ex": "**Gain** weight.",
+        "tr": "Kilo **al**."
+    },
+    "galaxy": {
+        "ex": "Milky Way **galaxy**.",
+        "tr": "Samanyolu **galaksisi**."
+    },
+    "gallery": {
+        "ex": "Art **gallery**.",
+        "tr": "Sanat **galerisi**."
+    },
+    "game": {
+        "ex": "Play a **game**.",
+        "tr": "Bir **oyun** oyna."
+    },
+    "gang": {
+        "ex": "Street **gang**.",
+        "tr": "Sokak **çetesi**."
+    }
+}

@@ -1,0 +1,202 @@
+{
+    "acceptable": {
+        "ex": "This behavior is not **acceptable**.",
+        "tr": "Bu davranış **kabul edilebilir** değil."
+    },
+    "accidental": {
+        "ex": "The damage was **accidental**.",
+        "tr": "Hasar **kazara** oldu."
+    },
+    "accidentally": {
+        "ex": "I **accidentally** broke the vase.",
+        "tr": "Vazoyu **kazara** kırdım."
+    },
+    "account": {
+        "ex": "I don't have a bank **account**.",
+        "tr": "Banka **hesabım** yok."
+    },
+    "accountant": {
+        "ex": "My brother is an **accountant**.",
+        "tr": "Kardeşim bir **muhasebeci**."
+    },
+    "accuracy": {
+        "ex": "Check the **accuracy** of the data.",
+        "tr": "Verilerin **doğruluğunu** kontrol et."
+    },
+    "accurate": {
+        "ex": "The report is very **accurate**.",
+        "tr": "Rapor çok **doğru**."
+    },
+    "ache": {
+        "ex": "I have a stomach **ache**.",
+        "tr": "Karın **ağrım** var."
+    },
+    "achievement": {
+        "ex": "Winning the prize was a great **achievement**.",
+        "tr": "Ödülü kazanmak büyük bir **başarıydı**."
+    },
+    "acid": {
+        "ex": "Lemon juice contains **acid**.",
+        "tr": "Limon suyu **asit** içerir."
+    },
+    "acknowledge": {
+        "ex": "He refused to **acknowledge** his mistake.",
+        "tr": "Hatasını **kabul etmeyi** reddetti."
+    },
+    "acquire": {
+        "ex": "She wants to **acquire** new skills.",
+        "tr": "Yeni beceriler **edinmek** istiyor."
+    },
+    "acre": {
+        "ex": "They own 50 **acres** of land.",
+        "tr": "50 **dönüm** arazileri var."
+    },
+    "across": {
+        "ex": "He swam **across** the river.",
+        "tr": "Nehrin **karşısına** yüzdü."
+    },
+    "act": {
+        "ex": "Stop **acting** like a child.",
+        "tr": "Çocuk gibi **davranmayı** bırak."
+    },
+    "action": {
+        "ex": "We need to take **action** now.",
+        "tr": "Şimdi **harekete** geçmeliyiz."
+    },
+    "active": {
+        "ex": "She is very **active** in politics.",
+        "tr": "Siyasette çok **aktif**."
+    },
+    "activist": {
+        "ex": "He is a human rights **activist**.",
+        "tr": "O bir insan hakları **aktivisti**."
+    },
+    "activity": {
+        "ex": "Hiking is a healthy **activity**.",
+        "tr": "Doğa yürüyüşü sağlıklı bir **aktivitedir**."
+    },
+    "actor": {
+        "ex": "Who is your favorite **actor**?",
+        "tr": "En sevdiğin **aktör** kim?"
+    },
+    "actress": {
+        "ex": "The **actress** won an Oscar.",
+        "tr": "**Aktris** bir Oscar kazandı."
+    },
+    "actually": {
+        "ex": "I **actually** liked the movie.",
+        "tr": "Filmi **aslında** beğendim."
+    },
+    "ad": {
+        "ex": "I saw an **ad** for a new car.",
+        "tr": "Yeni bir araba için **reklam** gördüm."
+    },
+    "adapt": {
+        "ex": "Animals **adapt** to their environment.",
+        "tr": "Hayvanlar çevrelerine **uyum sağlar**."
+    },
+    "add": {
+        "ex": "Please **add** some sugar.",
+        "tr": "Lütfen biraz şeker **ekle**."
+    },
+    "addition": {
+        "ex": "In **addition** to math, I study science.",
+        "tr": "Matematiğe **ek olarak** fen çalışıyorum."
+    },
+    "additional": {
+        "ex": "Do you have any **additional** questions?",
+        "tr": "**Ek** sorunuz var mı?"
+    },
+    "address": {
+        "ex": "What is your email **address**?",
+        "tr": "E-posta **adresin** nedir?"
+    },
+    "administration": {
+        "ex": "The **administration** is changing policies.",
+        "tr": "**Yönetim** politikaları değiştiriyor."
+    },
+    "admire": {
+        "ex": "I **admire** your courage.",
+        "tr": "Cesaretine **hayranım**."
+    },
+    "admission": {
+        "ex": "**Admission** represents the cost of entry.",
+        "tr": "**Giriş ücreti** girişin maliyetini temsil eder."
+    },
+    "admit": {
+        "ex": "He **admitted** that he was wrong.",
+        "tr": "Hatalı olduğunu **kabul etti**."
+    },
+    "adopt": {
+        "ex": "They want to **adopt** a child.",
+        "tr": "Bir çocuk **evlat edinmek** istiyorlar."
+    },
+    "adult": {
+        "ex": "Only **adults** can enter.",
+        "tr": "Sadece **yetişkinler** girebilir."
+    },
+    "advance": {
+        "ex": "Thanks in **advance**.",
+        "tr": "**Şimdiden** teşekkürler."
+    },
+    "advanced": {
+        "ex": "This is an **advanced** course.",
+        "tr": "Bu **ileri** düzey bir kurs."
+    },
+    "advantage": {
+        "ex": "Take **advantage** of this opportunity.",
+        "tr": "Bu fırsattan **yararlan**."
+    },
+    "adventure": {
+        "ex": "Life is an **adventure**.",
+        "tr": "Hayat bir **maceradır**."
+    },
+    "advertise": {
+        "ex": "It pays to **advertise**.",
+        "tr": "**Reklam yapmak** kazandırır."
+    },
+    "advertisement": {
+        "ex": "I saw an **advertisement** in the paper.",
+        "tr": "Gazetede bir **ilan** gördüm."
+    },
+    "advertising": {
+        "ex": "**Advertising** influences what we buy.",
+        "tr": "**Reklamcılık** ne aldığımızı etkiler."
+    },
+    "advice": {
+        "ex": "Listen to my **advice**.",
+        "tr": "**Tavsiyemi** dinle."
+    },
+    "advise": {
+        "ex": "I **advise** you to wait.",
+        "tr": "Beklemeni **tavsiye ederim**."
+    },
+    "affair": {
+        "ex": "That is my own **affair**.",
+        "tr": "O benim kendi **meselem**."
+    },
+    "affect": {
+        "ex": "Stress can **affect** your health.",
+        "tr": "Stres sağlığını **etkileyebilir**."
+    },
+    "afford": {
+        "ex": "I can't **afford** a new car.",
+        "tr": "Yeni bir araba almaya **gücüm yetmez**."
+    },
+    "afraid": {
+        "ex": "Don't be **afraid**.",
+        "tr": "**Korkma**."
+    },
+    "after": {
+        "ex": "**After** lunch, we went home.",
+        "tr": "Öğle yemeğinden **sonra** eve gittik."
+    },
+    "afternoon": {
+        "ex": "Good **afternoon**!",
+        "tr": "Tünaydın!"
+    },
+    "afterwards": {
+        "ex": "We can talk **afterwards**.",
+        "tr": "**Sonrasında** konuşabiliriz."
+    }
+}

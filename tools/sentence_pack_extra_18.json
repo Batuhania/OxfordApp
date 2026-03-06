@@ -1,0 +1,202 @@
+{
+    "drag": {
+        "ex": "**Drag** and drop.",
+        "tr": "**Sürükle** ve bırak."
+    },
+    "drain": {
+        "ex": "**Drain** the water.",
+        "tr": "Suyu **boşalt**."
+    },
+    "drama": {
+        "ex": "Create **drama**.",
+        "tr": "**Drama** yarat."
+    },
+    "dramatic": {
+        "ex": "**Dramatic** change.",
+        "tr": "**Dramatik** değişiklik."
+    },
+    "draw": {
+        "ex": "**Draw** a picture.",
+        "tr": "Bir resim **çiz**."
+    },
+    "drawing": {
+        "ex": "Nice **drawing**.",
+        "tr": "Güzel **çizim**."
+    },
+    "dream": {
+        "ex": "Sweet **dreams**.",
+        "tr": "Tatlı **rüyalar**."
+    },
+    "dress": {
+        "ex": "Wedding **dress**.",
+        "tr": "Düğün **elbisesi**."
+    },
+    "drink": {
+        "ex": "**Drink** water.",
+        "tr": "Su **iç**."
+    },
+    "drive": {
+        "ex": "**Drive** carefully.",
+        "tr": "Dikkatli **sür**."
+    },
+    "driver": {
+        "ex": "Bus **driver**.",
+        "tr": "Otobüs **şoförü**."
+    },
+    "drop": {
+        "ex": "**Drop** the ball.",
+        "tr": "Topu **düşür**."
+    },
+    "drug": {
+        "ex": "Prescription **drug**.",
+        "tr": "Reçeteli **ilaç**."
+    },
+    "drum": {
+        "ex": "Play the **drums**.",
+        "tr": "**Davul** çal."
+    },
+    "drunk": {
+        "ex": "He is **drunk**.",
+        "tr": "O **sarhoş**."
+    },
+    "dry": {
+        "ex": "**Dry** skin.",
+        "tr": "**Kuru** cilt."
+    },
+    "due": {
+        "ex": "**Due** tomorrow.",
+        "tr": "Yarına **kadar** (süresi var)."
+    },
+    "dull": {
+        "ex": "**Dull** movie.",
+        "tr": "**Sıkıcı** (donuk) film."
+    },
+    "dump": {
+        "ex": "Garbage **dump**.",
+        "tr": "Çöp **döküm alanı**."
+    },
+    "during": {
+        "ex": "**During** the day.",
+        "tr": "Gün **boyunca/sırasında**."
+    },
+    "dust": {
+        "ex": "Collect **dust**.",
+        "tr": "**Toz** topla."
+    },
+    "duty": {
+        "ex": "Call of **duty**.",
+        "tr": "**Görev** çağrısı."
+    },
+    "dying": {
+        "ex": "A **dying** art.",
+        "tr": "**Ölmekte olan** bir sanat."
+    },
+    "each": {
+        "ex": "**Each** person.",
+        "tr": "**Her** kişi."
+    },
+    "eager": {
+        "ex": "**Eager** to learn.",
+        "tr": "Öğrenmeye **hevesli**."
+    },
+    "ear": {
+        "ex": "Left **ear**.",
+        "tr": "Sol **kulak**."
+    },
+    "early": {
+        "ex": "Wake up **early**.",
+        "tr": "**Erken** uyan."
+    },
+    "earn": {
+        "ex": "**Earn** money.",
+        "tr": "Para **kazan**."
+    },
+    "earnings": {
+        "ex": "Annual **earnings**.",
+        "tr": "Yıllık **kazançlar**."
+    },
+    "earth": {
+        "ex": "Planet **Earth**.",
+        "tr": "**Dünya** gezegeni."
+    },
+    "earthquake": {
+        "ex": "Big **earthquake**.",
+        "tr": "Büyük **deprem**."
+    },
+    "ease": {
+        "ex": "With **ease**.",
+        "tr": "**Kolaylıkla**."
+    },
+    "east": {
+        "ex": "Go **east**.",
+        "tr": "**Doğuya** git."
+    },
+    "eastern": {
+        "ex": "**Eastern** Europe.",
+        "tr": "**Doğu** Avrupa."
+    },
+    "easy": {
+        "ex": "Take it **easy**.",
+        "tr": "**Sakin** ol (kolay gelsin)."
+    },
+    "eat": {
+        "ex": "**Eat** healthy.",
+        "tr": "Sağlıklı **ye**."
+    },
+    "economic": {
+        "ex": "**Economic** growth.",
+        "tr": "**Ekonomik** büyüme."
+    },
+    "economy": {
+        "ex": "Global **economy**.",
+        "tr": "Küresel **ekonomi**."
+    },
+    "edge": {
+        "ex": "Sharp **edge**.",
+        "tr": "Keskin **kenar**."
+    },
+    "edit": {
+        "ex": "**Edit** the text.",
+        "tr": "Metni **düzenle**."
+    },
+    "edition": {
+        "ex": "First **edition**.",
+        "tr": "İlk **baskı**."
+    },
+    "editor": {
+        "ex": "Newspaper **editor**.",
+        "tr": "Gazete **editörü**."
+    },
+    "educate": {
+        "ex": "**Educate** yourself.",
+        "tr": "Kendini **eğit**."
+    },
+    "education": {
+        "ex": "Higher **education**.",
+        "tr": "Yüksek **öğrenim**."
+    },
+    "educational": {
+        "ex": "**Educational** toy.",
+        "tr": "**Eğitici** oyuncak."
+    },
+    "effect": {
+        "ex": "Side **effect**.",
+        "tr": "Yan **etki**."
+    },
+    "effective": {
+        "ex": "**Effective** solution.",
+        "tr": "**Etkili** çözüm."
+    },
+    "effectively": {
+        "ex": "Work **effectively**.",
+        "tr": "**Etkili bir şekilde** çalış."
+    },
+    "efficiency": {
+        "ex": "Energy **efficiency**.",
+        "tr": "Enerji **verimliliği**."
+    },
+    "efficient": {
+        "ex": "**Efficient** method.",
+        "tr": "**Verimli** yöntem."
+    }
+}

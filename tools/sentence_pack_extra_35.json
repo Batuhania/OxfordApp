@@ -1,0 +1,798 @@
+{
+    "ugly": {
+        "ex": "**Ugly** duckling.",
+        "tr": "**Çirkin** ördek yavrusu."
+    },
+    "ultimate": {
+        "ex": "**Ultimate** goal.",
+        "tr": "**Nihai** hedef."
+    },
+    "umbrella": {
+        "ex": "Take an **umbrella**.",
+        "tr": "Bir **şemsiye** al."
+    },
+    "unable": {
+        "ex": "**Unable** to move.",
+        "tr": "Hareket **edemiyor**."
+    },
+    "uncle": {
+        "ex": "My **uncle**.",
+        "tr": "Benim **amcam/dayım**."
+    },
+    "unconscious": {
+        "ex": "Fell **unconscious**.",
+        "tr": "**Bilincini** kaybetti."
+    },
+    "under": {
+        "ex": "**Under** the table.",
+        "tr": "Masanın **altında**."
+    },
+    "undergo": {
+        "ex": "**Undergo** surgery.",
+        "tr": "Ameliyat **geçir**."
+    },
+    "understand": {
+        "ex": "I **understand**.",
+        "tr": "**Anlıyorum**."
+    },
+    "understanding": {
+        "ex": "Mutual **understanding**.",
+        "tr": "Karşılıklı **anlayış**."
+    },
+    "undertake": {
+        "ex": "**Undertake** a task.",
+        "tr": "Bir görevi **üstlen**."
+    },
+    "unemployment": {
+        "ex": "High **unemployment**.",
+        "tr": "Yüksek **işsizlik**."
+    },
+    "unexpected": {
+        "ex": "**Unexpected** news.",
+        "tr": "**Beklenmedik** haber."
+    },
+    "unfair": {
+        "ex": "Life is **unfair**.",
+        "tr": "Hayat **adaletsiz**."
+    },
+    "unfortunate": {
+        "ex": "**Unfortunate** event.",
+        "tr": "**Talihsiz** olay."
+    },
+    "union": {
+        "ex": "Labor **union**.",
+        "tr": "İşçi **sendikası**."
+    },
+    "unique": {
+        "ex": "**Unique** style.",
+        "tr": "**Eşsiz** tarz."
+    },
+    "unit": {
+        "ex": "Metric **unit**.",
+        "tr": "Metrik **birim**."
+    },
+    "unite": {
+        "ex": "Workers **unite**.",
+        "tr": "İşçiler **birleşin**."
+    },
+    "universal": {
+        "ex": "**Universal** truth.",
+        "tr": "**Evrensel** gerçek."
+    },
+    "universe": {
+        "ex": "Expanding **universe**.",
+        "tr": "Genişleyen **evren**."
+    },
+    "university": {
+        "ex": "Go to **university**.",
+        "tr": "**Üniversiteye** git."
+    },
+    "unknown": {
+        "ex": "**Unknown** origin.",
+        "tr": "**Bilinmeyen** köken."
+    },
+    "unless": {
+        "ex": "**Unless** you go.",
+        "tr": "Sen git**medikçe**."
+    },
+    "unlike": {
+        "ex": "**Unlike** others.",
+        "tr": "Diğerlerinin **aksine**."
+    },
+    "unlikely": {
+        "ex": "Highly **unlikely**.",
+        "tr": "Son derece **olası olmayan**."
+    },
+    "until": {
+        "ex": "Wait **until** dark.",
+        "tr": "Karanlık olana **kadar** bekle."
+    },
+    "unusual": {
+        "ex": "**Unusual** name.",
+        "tr": "**Sıradışı** isim."
+    },
+    "up": {
+        "ex": "Look **up**.",
+        "tr": "**Yukarı** bak."
+    },
+    "upon": {
+        "ex": "Once **upon** a time.",
+        "tr": "Bir zamanlar (**üzerine**)."
+    },
+    "upper": {
+        "ex": "**Upper** level.",
+        "tr": "**Üst** seviye."
+    },
+    "urban": {
+        "ex": "**Urban** area.",
+        "tr": "**Kentsel** alan."
+    },
+    "urge": {
+        "ex": "Strong **urge**.",
+        "tr": "Güçlü **dürtü**."
+    },
+    "urgent": {
+        "ex": "**Urgent** message.",
+        "tr": "**Acil** mesaj."
+    },
+    "use": {
+        "ex": "**Use** your brain.",
+        "tr": "Beynini **kullan**."
+    },
+    "useful": {
+        "ex": "**Useful** tool.",
+        "tr": "**Faydalı** araç."
+    },
+    "user": {
+        "ex": "**User** login.",
+        "tr": "**Kullanıcı** girişi."
+    },
+    "usual": {
+        "ex": "As **usual**.",
+        "tr": "Her zamanki **gibi**."
+    },
+    "usually": {
+        "ex": "I **usually** walk.",
+        "tr": "**Genellikle** yürürüm."
+    },
+    "vacation": {
+        "ex": "Summer **vacation**.",
+        "tr": "Yaz **tatili**."
+    },
+    "valley": {
+        "ex": "Green **valley**.",
+        "tr": "Yeşil **vadi**."
+    },
+    "valuable": {
+        "ex": "**Valuable** lesson.",
+        "tr": "**Değerli** ders."
+    },
+    "value": {
+        "ex": "Add **value**.",
+        "tr": "**Değer** kat."
+    },
+    "van": {
+        "ex": "Delivery **van**.",
+        "tr": "Teslimat **minibüsü**."
+    },
+    "variation": {
+        "ex": "Genetic **variation**.",
+        "tr": "Genetik **varyasyon**."
+    },
+    "variety": {
+        "ex": "Wide **variety**.",
+        "tr": "Geniş **çeşitlilik**."
+    },
+    "various": {
+        "ex": "**Various** reasons.",
+        "tr": "**Çeşitli** nedenler."
+    },
+    "vary": {
+        "ex": "Prices **vary**.",
+        "tr": "Fiyatlar **değişkenlik gösterir**."
+    },
+    "vast": {
+        "ex": "**Vast** majority.",
+        "tr": "**Büyük** çoğunluk."
+    },
+    "vegetable": {
+        "ex": "Fresh **vegetables**.",
+        "tr": "Taze **sebzeler**."
+    },
+    "vehicle": {
+        "ex": "Motor **vehicle**.",
+        "tr": "Motorlu **araç**."
+    },
+    "venture": {
+        "ex": "Business **venture**.",
+        "tr": "İş **girişimi**."
+    },
+    "version": {
+        "ex": "New **version**.",
+        "tr": "Yeni **sürüm**."
+    },
+    "vertical": {
+        "ex": "**Vertical** line.",
+        "tr": "**Dikey** çizgi."
+    },
+    "very": {
+        "ex": "**Very** good.",
+        "tr": "**Çok** iyi."
+    },
+    "vessel": {
+        "ex": "Blood **vessel**.",
+        "tr": "Kan **damarı**."
+    },
+    "veteran": {
+        "ex": "War **veteran**.",
+        "tr": "Savaş **gazisi**."
+    },
+    "via": {
+        "ex": "Travel **via** London.",
+        "tr": "Londra **üzerinden** seyahat et."
+    },
+    "victim": {
+        "ex": "Innocent **victim**.",
+        "tr": "Masum **kurban**."
+    },
+    "victory": {
+        "ex": "Sweet **victory**.",
+        "tr": "Tatlı **zafer**."
+    },
+    "video": {
+        "ex": "Watch a **video**.",
+        "tr": "Bir **video** izle."
+    },
+    "view": {
+        "ex": "Nice **view**.",
+        "tr": "Güzel **manzara**."
+    },
+    "village": {
+        "ex": "Small **village**.",
+        "tr": "Küçük **köy**."
+    },
+    "violence": {
+        "ex": "Stop **violence**.",
+        "tr": "**Şiddeti** durdur."
+    },
+    "violent": {
+        "ex": "**Violent** crime.",
+        "tr": "**Şiddet içeren** suç."
+    },
+    "virtual": {
+        "ex": "**Virtual** reality.",
+        "tr": "**Sanal** gerçeklik."
+    },
+    "virus": {
+        "ex": "Computer **virus**.",
+        "tr": "Bilgisayar **virüsü**."
+    },
+    "visible": {
+        "ex": "Barely **visible**.",
+        "tr": "Zar zor **görünür**."
+    },
+    "vision": {
+        "ex": "**Vision** of future.",
+        "tr": "Gelecek **vizyonu**."
+    },
+    "visit": {
+        "ex": "**Visit** a doctor.",
+        "tr": "Bir doktoru **ziyaret et**."
+    },
+    "visitor": {
+        "ex": "Foreign **visitor**.",
+        "tr": "Yabancı **ziyaretçi**."
+    },
+    "visual": {
+        "ex": "**Visual** arts.",
+        "tr": "**Görsel** sanatlar."
+    },
+    "vital": {
+        "ex": "**Vital** signs.",
+        "tr": "**Hayati** belirtiler."
+    },
+    "voice": {
+        "ex": "Loud **voice**.",
+        "tr": "Yüksek **ses**."
+    },
+    "volume": {
+        "ex": "Turn up **volume**.",
+        "tr": "**Sesi** aç."
+    },
+    "volunteer": {
+        "ex": "**Volunteer** work.",
+        "tr": "**Gönüllü** çalışma."
+    },
+    "vote": {
+        "ex": "Cast a **vote**.",
+        "tr": "Oy **kullan**."
+    },
+    "voter": {
+        "ex": "Registered **voter**.",
+        "tr": "Kayıtlı **seçmen**."
+    },
+    "wage": {
+        "ex": "Minimum **wage**.",
+        "tr": "Asgari **ücret**."
+    },
+    "waist": {
+        "ex": "Slim **waist**.",
+        "tr": "İnce **bel**."
+    },
+    "wait": {
+        "ex": "**Wait** for me.",
+        "tr": "Beni **bekle**."
+    },
+    "waiter": {
+        "ex": "Ask the **waiter**.",
+        "tr": "**Garsona** sor."
+    },
+    "wake": {
+        "ex": "**Wake** up.",
+        "tr": "**Uyan**."
+    },
+    "walk": {
+        "ex": "Go for a **walk**.",
+        "tr": "**Yürüyüşe** çık."
+    },
+    "wall": {
+        "ex": "Brick **wall**.",
+        "tr": "Tuğla **duvar**."
+    },
+    "wander": {
+        "ex": "**Wander** around.",
+        "tr": "Etrafta **dolaş (gez)**."
+    },
+    "want": {
+        "ex": "I **want** it.",
+        "tr": "Onu **istiyorum**."
+    },
+    "war": {
+        "ex": "World **War**.",
+        "tr": "Dünya **Savaşı**."
+    },
+    "warm": {
+        "ex": "**Warm** water.",
+        "tr": "**Ilık** su."
+    },
+    "warn": {
+        "ex": "**Warn** him.",
+        "tr": "Onu **uyar**."
+    },
+    "warning": {
+        "ex": "Final **warning**.",
+        "tr": "Son **uyarı**."
+    },
+    "wash": {
+        "ex": "**Wash** your hands.",
+        "tr": "Ellerini **yıka**."
+    },
+    "waste": {
+        "ex": "**Waste** of time.",
+        "tr": "Zaman **kaybı**."
+    },
+    "watch": {
+        "ex": "**Watch** out.",
+        "tr": "**Dikkat** et."
+    },
+    "water": {
+        "ex": "Drink **water**.",
+        "tr": "**Su** iç."
+    },
+    "wave": {
+        "ex": "Big **wave**.",
+        "tr": "Büyük **dalga**."
+    },
+    "way": {
+        "ex": "This **way**.",
+        "tr": "Bu **yol/yön**."
+    },
+    "we": {
+        "ex": "**We** are happy.",
+        "tr": "**Biz** mutluyuz."
+    },
+    "weak": {
+        "ex": "**Weak** signal.",
+        "tr": "**Zayıf** sinyal."
+    },
+    "wealth": {
+        "ex": "Great **wealth**.",
+        "tr": "Büyük **servet**."
+    },
+    "wealthy": {
+        "ex": "**Wealthy** man.",
+        "tr": "**Zengin** adam."
+    },
+    "weapon": {
+        "ex": "Nuclear **weapon**.",
+        "tr": "Nükleer **silah**."
+    },
+    "wear": {
+        "ex": "**Wear** a coat.",
+        "tr": "Bir palto **giy**."
+    },
+    "weather": {
+        "ex": "Nice **weather**.",
+        "tr": "Güzel **hava**."
+    },
+    "web": {
+        "ex": "World Wide **Web**.",
+        "tr": "Dünya Çapında **Ağ**."
+    },
+    "wedding": {
+        "ex": "**Wedding** ring.",
+        "tr": "**Düğün** yüzüğü (alyans)."
+    },
+    "week": {
+        "ex": "Next **week**.",
+        "tr": "Gelecek **hafta**."
+    },
+    "weekend": {
+        "ex": "This **weekend**.",
+        "tr": "Bu **hafta sonu**."
+    },
+    "weekly": {
+        "ex": "**Weekly** magazine.",
+        "tr": "**Haftalık** dergi."
+    },
+    "weigh": {
+        "ex": "**Weigh** yourself.",
+        "tr": "Kendini **tart**."
+    },
+    "weight": {
+        "ex": "Lose **weight**.",
+        "tr": "**Kilo (ağırlık)** ver."
+    },
+    "welcome": {
+        "ex": "**Welcome** home.",
+        "tr": "Eve **hoşgeldin**."
+    },
+    "welfare": {
+        "ex": "Social **welfare**.",
+        "tr": "Sosyal **refah**."
+    },
+    "well": {
+        "ex": "Very **well**.",
+        "tr": "Çok **iyi**."
+    },
+    "west": {
+        "ex": "Go **west**.",
+        "tr": "**Batıya** git."
+    },
+    "western": {
+        "ex": "**Western** movies.",
+        "tr": "**Batı (kovboy)** filmleri."
+    },
+    "wet": {
+        "ex": "**Wet** floor.",
+        "tr": "**Islak** zemin."
+    },
+    "what": {
+        "ex": "**What** is this?",
+        "tr": "Bu **nedir**?"
+    },
+    "whatever": {
+        "ex": "Do **whatever**.",
+        "tr": "**Her ne** (ne istersen) yap."
+    },
+    "wheel": {
+        "ex": "Car **wheel**.",
+        "tr": "Araba **tekerleği**."
+    },
+    "when": {
+        "ex": "**When**?",
+        "tr": "**Ne zaman**?"
+    },
+    "whenever": {
+        "ex": "**Whenever** you want.",
+        "tr": "**Her ne zaman** istersen."
+    },
+    "where": {
+        "ex": "**Where**?",
+        "tr": "**Nerede**?"
+    },
+    "whereas": {
+        "ex": "He is tall, **whereas** she is short.",
+        "tr": "O uzun, **oysa** o kısa."
+    },
+    "wherever": {
+        "ex": "Go **wherever**.",
+        "tr": "**Herryere** (nereye istersen) git."
+    },
+    "whether": {
+        "ex": "I don't know **whether** to go.",
+        "tr": "Gidip gitmeyeceğimi **bilmiyorum (kararsızım)**."
+    },
+    "which": {
+        "ex": "**Which** one?",
+        "tr": "**Hangisi**?"
+    },
+    "while": {
+        "ex": "**While** walking.",
+        "tr": "Yürür**ken**."
+    },
+    "whisper": {
+        "ex": "Don't **whisper**.",
+        "tr": "**Fısıldama**."
+    },
+    "whistle": {
+        "ex": "Blow the **whistle**.",
+        "tr": "**Düdüğü** çal."
+    },
+    "white": {
+        "ex": "**White** snow.",
+        "tr": "**Beyaz** kar."
+    },
+    "who": {
+        "ex": "**Who** is it?",
+        "tr": "**Kim** o?"
+    },
+    "whole": {
+        "ex": "**Whole** day.",
+        "tr": "**Bütün** gün."
+    },
+    "whom": {
+        "ex": "To **whom**?",
+        "tr": "**Kime**?"
+    },
+    "whose": {
+        "ex": "**Whose** bag?",
+        "tr": "**Kimin** çantası?"
+    },
+    "why": {
+        "ex": "**Why** not?",
+        "tr": "**Neden** olmasın?"
+    },
+    "wide": {
+        "ex": "**Wide** road.",
+        "tr": "**Geniş** yol."
+    },
+    "widely": {
+        "ex": "**Widely** used.",
+        "tr": "**Geniş çapta** kullanılan."
+    },
+    "wife": {
+        "ex": "My **wife**.",
+        "tr": "Benim **karım**."
+    },
+    "wild": {
+        "ex": "**Wild** animal.",
+        "tr": "**Vahşi** hayvan."
+    },
+    "will": {
+        "ex": "I **will** go.",
+        "tr": "Gide**ceğim**."
+    },
+    "willing": {
+        "ex": "**Willing** to help.",
+        "tr": "Yardım etmeye **istekli**."
+    },
+    "win": {
+        "ex": "**Win** the game.",
+        "tr": "Oyunu **kazan**."
+    },
+    "wind": {
+        "ex": "Strong **wind**.",
+        "tr": "Güçlü **rüzgar**."
+    },
+    "window": {
+        "ex": "Open the **window**.",
+        "tr": "**Pencereyi** aç."
+    },
+    "wine": {
+        "ex": "Red **wine**.",
+        "tr": "Kırmızı **şarap**."
+    },
+    "wing": {
+        "ex": "Bird **wing**.",
+        "tr": "Kuş **kanadı**."
+    },
+    "winner": {
+        "ex": "And the **winner** is...",
+        "tr": "Ve **kazanan**..."
+    },
+    "winter": {
+        "ex": "Cold **winter**.",
+        "tr": "Soğuk **kış**."
+    },
+    "wipe": {
+        "ex": "**Wipe** the table.",
+        "tr": "Masayı **sil**."
+    },
+    "wire": {
+        "ex": "Copper **wire**.",
+        "tr": "Bakır **tel**."
+    },
+    "wisdom": {
+        "ex": "Words of **wisdom**.",
+        "tr": "**Bilgelik** sözleri."
+    },
+    "wise": {
+        "ex": "**Wise** man.",
+        "tr": "**Bilge** adam."
+    },
+    "wish": {
+        "ex": "Make a **wish**.",
+        "tr": "Bir **dilek** tut."
+    },
+    "with": {
+        "ex": "Come **with** me.",
+        "tr": "Benim**le** gel."
+    },
+    "withdraw": {
+        "ex": "**Withdraw** money.",
+        "tr": "Para **çek**."
+    },
+    "within": {
+        "ex": "**Within** an hour.",
+        "tr": "Bir saat **içinde**."
+    },
+    "without": {
+        "ex": "**Without** water.",
+        "tr": "Su **olmadan** (susuz)."
+    },
+    "witness": {
+        "ex": "Eye **witness**.",
+        "tr": "Görgü **tanığı**."
+    },
+    "woman": {
+        "ex": "Young **woman**.",
+        "tr": "Genç **kadın**."
+    },
+    "wonder": {
+        "ex": "I **wonder** why.",
+        "tr": "Nedenini **merak ediyorum**."
+    },
+    "wonderful": {
+        "ex": "**Wonderful** life.",
+        "tr": "**Harika** hayat."
+    },
+    "wood": {
+        "ex": "Chop **wood**.",
+        "tr": "**Odun** kes."
+    },
+    "wooden": {
+        "ex": "**Wooden** table.",
+        "tr": "**Ahşap** masa."
+    },
+    "word": {
+        "ex": "One **word**.",
+        "tr": "Bir **kelime**."
+    },
+    "work": {
+        "ex": "Hard **work**.",
+        "tr": "Sıkı **çalışma**."
+    },
+    "worker": {
+        "ex": "Construction **worker**.",
+        "tr": "İnşaat **işçisi**."
+    },
+    "working": {
+        "ex": "**Working** class.",
+        "tr": "**Çalışan** sınıf."
+    },
+    "world": {
+        "ex": "**World** map.",
+        "tr": "**Dünya** haritası."
+    },
+    "worried": {
+        "ex": "Don't be **worried**.",
+        "tr": "**Endişelenme**."
+    },
+    "worry": {
+        "ex": "Don't **worry**.",
+        "tr": "**Endişelenme**."
+    },
+    "worse": {
+        "ex": "It gets **worse**.",
+        "tr": "**Daha kötü**ye gidiyor."
+    },
+    "worst": {
+        "ex": "The **worst** day.",
+        "tr": "**En kötü** gün."
+    },
+    "worth": {
+        "ex": "**Worth** it.",
+        "tr": "Buna **değer**."
+    },
+    "would": {
+        "ex": "I **would** go.",
+        "tr": "Gider**dim**."
+    },
+    "wound": {
+        "ex": "Bullet **wound**.",
+        "tr": "Kurşun **yarası**."
+    },
+    "wrap": {
+        "ex": "**Wrap** the gift.",
+        "tr": "Hediyeyi **sar**."
+    },
+    "wrist": {
+        "ex": "Broken **wrist**.",
+        "tr": "Kırık **bilek**."
+    },
+    "write": {
+        "ex": "**Write** a letter.",
+        "tr": "Bir mektup **yaz**."
+    },
+    "writer": {
+        "ex": "Famous **writer**.",
+        "tr": "Ünlü **yazar**."
+    },
+    "writing": {
+        "ex": "Creative **writing**.",
+        "tr": "Yaratıcı **yazarlık**."
+    },
+    "wrong": {
+        "ex": "**Wrong** answer.",
+        "tr": "**Yanlış** cevap."
+    },
+    "yard": {
+        "ex": "Back **yard**.",
+        "tr": "Arka **bahçe**."
+    },
+    "yeah": {
+        "ex": "Oh **yeah**.",
+        "tr": "Oh **evet**."
+    },
+    "year": {
+        "ex": "New **Year**.",
+        "tr": "Yeni **Yıl**."
+    },
+    "yell": {
+        "ex": "Don't **yell**.",
+        "tr": "**Bağırma**."
+    },
+    "yellow": {
+        "ex": "**Yellow** sun.",
+        "tr": "**Sarı** güneş."
+    },
+    "yes": {
+        "ex": "**Yes** please.",
+        "tr": "**Evet** lütfen."
+    },
+    "yesterday": {
+        "ex": "**Yesterday** morning.",
+        "tr": "**Dün** sabah."
+    },
+    "yet": {
+        "ex": "Not **yet**.",
+        "tr": "**Henüz** değil."
+    },
+    "you": {
+        "ex": "**You** are here.",
+        "tr": "**Sen** buradasın."
+    },
+    "young": {
+        "ex": "**Young** man.",
+        "tr": "**Genç** adam."
+    },
+    "your": {
+        "ex": "**Your** name.",
+        "tr": "**Senin** adın."
+    },
+    "yours": {
+        "ex": "It is **yours**.",
+        "tr": "O **senin**."
+    },
+    "yourself": {
+        "ex": "Love **yourself**.",
+        "tr": "**Kendini** sev."
+    },
+    "youth": {
+        "ex": "Lost **youth**.",
+        "tr": "Kayıp **gençlik**."
+    },
+    "zero": {
+        "ex": "**Zero** tolerance.",
+        "tr": "**Sıfır** tolerans."
+    },
+    "zone": {
+        "ex": "Time **zone**.",
+        "tr": "Zaman **dilimi (bölgesi)**."
+    },
+    "zoo": {
+        "ex": "Visit the **zoo**.",
+        "tr": "**Hayvanat bahçesini** ziyaret et."
+    }
+}

@@ -1,0 +1,1270 @@
+{
+    "name": {
+        "ex": "What is your **name**?",
+        "tr": "**Adın** ne?"
+    },
+    "narrow": {
+        "ex": "A **narrow** street.",
+        "tr": "**Dar** bir sokak."
+    },
+    "nation": {
+        "ex": "A great **nation**.",
+        "tr": "Büyük bir **ulus**."
+    },
+    "national": {
+        "ex": "**National** holiday.",
+        "tr": "**Ulusal** bayram."
+    },
+    "native": {
+        "ex": "**Native** speaker.",
+        "tr": "**Ana** dili konuşan."
+    },
+    "nature": {
+        "ex": "I love **nature**.",
+        "tr": "**Doğayı** seviyorum."
+    },
+    "near": {
+        "ex": "Is it **near** here?",
+        "tr": "Buraya **yakın** mı?"
+    },
+    "nearly": {
+        "ex": "It's **nearly** done.",
+        "tr": "**Neredeyse** bitti."
+    },
+    "necessary": {
+        "ex": "It isn't **necessary**.",
+        "tr": "Bu **gerekli** değil."
+    },
+    "neck": {
+        "ex": "My **neck** hurts.",
+        "tr": "**Boynum** ağrıyor."
+    },
+    "need": {
+        "ex": "I **need** water.",
+        "tr": "Suya **ihtiyacım var**."
+    },
+    "negative": {
+        "ex": "**Negative** thoughts.",
+        "tr": "**Olumsuz** düşünceler."
+    },
+    "neighbor": {
+        "ex": "My **neighbor** is noisy.",
+        "tr": "**Komşum** gürültülü."
+    },
+    "neighborhood": {
+        "ex": "Nice **neighborhood**.",
+        "tr": "Güzel **mahalle**."
+    },
+    "neither": {
+        "ex": "**Neither** yes nor no.",
+        "tr": "**Ne** evet **ne** hayır."
+    },
+    "nervous": {
+        "ex": "Don't be **nervous**.",
+        "tr": "**Gergin** olma."
+    },
+    "network": {
+        "ex": "Computer **network**.",
+        "tr": "Bilgisayar **ağı**."
+    },
+    "never": {
+        "ex": "I **never** smoke.",
+        "tr": "**Asla** sigara içmem."
+    },
+    "new": {
+        "ex": "Happy **New** Year.",
+        "tr": "Mutlu **Yeni** Yıllar."
+    },
+    "news": {
+        "ex": "Good **news**.",
+        "tr": "İyi **haberler**."
+    },
+    "newspaper": {
+        "ex": "Read the **newspaper**.",
+        "tr": "**Gazeteyi** oku."
+    },
+    "next": {
+        "ex": "Who is **next**?",
+        "tr": "**Sıradaki** kim?"
+    },
+    "nice": {
+        "ex": "Have a **nice** day.",
+        "tr": "**Güzel** (hoş) bir gün geçir."
+    },
+    "night": {
+        "ex": "Good **night**.",
+        "tr": "İyi **geceler**."
+    },
+    "no": {
+        "ex": "Say **no**.",
+        "tr": "**Hayır** de."
+    },
+    "nobody": {
+        "ex": "**Nobody** knows.",
+        "tr": "**Kimse** bilmiyor."
+    },
+    "noise": {
+        "ex": "Stop the **noise**.",
+        "tr": "**Gürültüyü** kes."
+    },
+    "none": {
+        "ex": "**None** of them.",
+        "tr": "Onların **hiçbiri**."
+    },
+    "normal": {
+        "ex": "It is **normal**.",
+        "tr": "O **normal**."
+    },
+    "north": {
+        "ex": "Go **north**.",
+        "tr": "**Kuzeye** git."
+    },
+    "nose": {
+        "ex": "Touch your **nose**.",
+        "tr": "**Burnuna** dokun."
+    },
+    "not": {
+        "ex": "I am **not** ready.",
+        "tr": "Hazır **değilim**."
+    },
+    "note": {
+        "ex": "Take **notes**.",
+        "tr": "**Not** al."
+    },
+    "nothing": {
+        "ex": "**Nothing** happened.",
+        "tr": "**Hiçbir şey** olmadı."
+    },
+    "notice": {
+        "ex": "Did you **notice**?",
+        "tr": "**Fark ettin** mi?"
+    },
+    "now": {
+        "ex": "Do it **now**.",
+        "tr": "Onu **şimdi** yap."
+    },
+    "number": {
+        "ex": "What is your phone **number**?",
+        "tr": "Telefon **numaran** nedir?"
+    },
+    "nurse": {
+        "ex": "She is a **nurse**.",
+        "tr": "O bir **hemşire**."
+    },
+    "object": {
+        "ex": "Unknown **object**.",
+        "tr": "Bilinmeyen **nesne**."
+    },
+    "obvious": {
+        "ex": "It is **obvious**.",
+        "tr": "Bu **apaçık**."
+    },
+    "obviously": {
+        "ex": "**Obviously**, he is lying.",
+        "tr": "**Belli ki**, yalan söylüyor."
+    },
+    "occasion": {
+        "ex": "Special **occasion**.",
+        "tr": "Özel **fırsat/durum**."
+    },
+    "ocean": {
+        "ex": "The Atlantic **Ocean**.",
+        "tr": "Atlantik **Okyanusu**."
+    },
+    "odd": {
+        "ex": "That's **odd**.",
+        "tr": "Bu **tuhaf**."
+    },
+    "of": {
+        "ex": "Cup **of** tea.",
+        "tr": "Çay fincanı (bir fincan çay)."
+    },
+    "off": {
+        "ex": "Turn it **off**.",
+        "tr": "Onu **kapat**."
+    },
+    "offer": {
+        "ex": "Make an **offer**.",
+        "tr": "Bir **teklif** yap."
+    },
+    "office": {
+        "ex": "I am at the **office**.",
+        "tr": "**Ofisteyim**."
+    },
+    "officer": {
+        "ex": "Police **officer**.",
+        "tr": "Polis **memuru**."
+    },
+    "official": {
+        "ex": "It is **official**.",
+        "tr": "O **resmi**."
+    },
+    "often": {
+        "ex": "I **often** swim.",
+        "tr": "**Sık sık** yüzerim."
+    },
+    "oil": {
+        "ex": "Olive **oil**.",
+        "tr": "Zeytin**yağı**."
+    },
+    "old": {
+        "ex": "How **old** are you?",
+        "tr": "Kaç **yaşındasın** (ne kadar yaşlısın)?"
+    },
+    "on": {
+        "ex": "The book is **on** the table.",
+        "tr": "Kitap masanın **üzerinde**."
+    },
+    "once": {
+        "ex": "**Once** upon a time.",
+        "tr": "**Bir** zamanlar."
+    },
+    "one": {
+        "ex": "**One** moment.",
+        "tr": "**Bir** dakika."
+    },
+    "onion": {
+        "ex": "Chop the **onion**.",
+        "tr": "**Soğanı** doğra."
+    },
+    "only": {
+        "ex": "**Only** you.",
+        "tr": "**Sadece** sen."
+    },
+    "open": {
+        "ex": "**Open** the door.",
+        "tr": "Kapıyı **aç**."
+    },
+    "opinion": {
+        "ex": "In my **opinion**.",
+        "tr": "Benim **fikrime** göre."
+    },
+    "opportunity": {
+        "ex": "Missed **opportunity**.",
+        "tr": "Kaçırılmış **fırsat**."
+    },
+    "opposite": {
+        "ex": "**Opposite** direction.",
+        "tr": "**Zıt** yön."
+    },
+    "option": {
+        "ex": "Choose an **option**.",
+        "tr": "Bir **seçenek** belirle."
+    },
+    "or": {
+        "ex": "Yes **or** no?",
+        "tr": "Evet **veya** hayır?"
+    },
+    "orange": {
+        "ex": "I like **orange** juice.",
+        "tr": "**Portakal** suyunu severim."
+    },
+    "order": {
+        "ex": "Can I **order**?",
+        "tr": "**Sipariş verebilir** miyim?"
+    },
+    "ordinary": {
+        "ex": "An **ordinary** day.",
+        "tr": "**Sıradan** bir gün."
+    },
+    "original": {
+        "ex": "The **original** version.",
+        "tr": "**Orijinal** versiyon."
+    },
+    "other": {
+        "ex": "The **other** side.",
+        "tr": "**Diğer** taraf."
+    },
+    "otherwise": {
+        "ex": "Hurry, **otherwise** we'll be late.",
+        "tr": "Acele et, **yoksa** geç kalacağız."
+    },
+    "our": {
+        "ex": "This is **our** house.",
+        "tr": "Bu **bizim** evimiz."
+    },
+    "out": {
+        "ex": "Get **out**.",
+        "tr": "**Dışarı** çık."
+    },
+    "outside": {
+        "ex": "Go **outside**.",
+        "tr": "**Dışarı** git."
+    },
+    "oven": {
+        "ex": "Preheat the **oven**.",
+        "tr": "**Fırını** önceden ısıt."
+    },
+    "over": {
+        "ex": "Game **over**.",
+        "tr": "Oyun **bitti**."
+    },
+    "own": {
+        "ex": "My **own** car.",
+        "tr": "Kendi **öz** arabam."
+    },
+    "owner": {
+        "ex": "Who is the **owner**?",
+        "tr": "**Sahibi** kim?"
+    },
+    "pack": {
+        "ex": "**Pack** your bags.",
+        "tr": "Çantalarını **topla**."
+    },
+    "package": {
+        "ex": "A heavy **package**.",
+        "tr": "Ağır bir **paket**."
+    },
+    "page": {
+        "ex": "Turn the **page**.",
+        "tr": "**Sayfayı** çevir."
+    },
+    "pain": {
+        "ex": "I feel **pain**.",
+        "tr": "**Acı** hissediyorum."
+    },
+    "paint": {
+        "ex": "Wet **paint**.",
+        "tr": "Yaş **boya**."
+    },
+    "painting": {
+        "ex": "A beautiful **painting**.",
+        "tr": "Güzel bir **tablo** (resim)."
+    },
+    "pair": {
+        "ex": "A **pair** of shoes.",
+        "tr": "Bir **çift** ayakkabı."
+    },
+    "palace": {
+        "ex": "The King lives in a **palace**.",
+        "tr": "Kral bir **sarayda** yaşar."
+    },
+    "pale": {
+        "ex": "You look **pale**.",
+        "tr": "**Solgun** görünüyorsun."
+    },
+    "pan": {
+        "ex": "Frying **pan**.",
+        "tr": "Kızartma **tavası**."
+    },
+    "panel": {
+        "ex": "Solar **panel**.",
+        "tr": "Güneş **paneli**."
+    },
+    "pants": {
+        "ex": "Put on your **pants**.",
+        "tr": "**Pantolonunu** giy."
+    },
+    "paper": {
+        "ex": "Piece of **paper**.",
+        "tr": "**Kağıt** parçası."
+    },
+    "parent": {
+        "ex": "My **parents** are here.",
+        "tr": "**Ebeveynlerim** (annem babam) burada."
+    },
+    "park": {
+        "ex": "Let's go to the **park**.",
+        "tr": "**Parka** gidelim."
+    },
+    "parking": {
+        "ex": "No **parking**.",
+        "tr": "**Park** yapılmaz."
+    },
+    "part": {
+        "ex": "It's a **part** of life.",
+        "tr": "Hayatın bir **parçası**."
+    },
+    "participant": {
+        "ex": "Active **participant**.",
+        "tr": "Aktif **katılımcı**."
+    },
+    "particular": {
+        "ex": "In this **particular** case.",
+        "tr": "Bu **özel** durumda."
+    },
+    "partner": {
+        "ex": "Business **partner**.",
+        "tr": "İş **ortağı**."
+    },
+    "party": {
+        "ex": "Birthday **party**.",
+        "tr": "Doğum günü **partisi**."
+    },
+    "pass": {
+        "ex": "**Pass** the salt.",
+        "tr": "Tuzu **uzat**."
+    },
+    "passenger": {
+        "ex": "**Passenger** seat.",
+        "tr": "**Yolcu** koltuğu."
+    },
+    "past": {
+        "ex": "Forget the **past**.",
+        "tr": "**Geçmişi** unut."
+    },
+    "patient": {
+        "ex": "Be **patient**.",
+        "tr": "**Sabırlı** ol."
+    },
+    "pay": {
+        "ex": "I will **pay**.",
+        "tr": "Ben **ödeyeceğim**."
+    },
+    "peace": {
+        "ex": "War and **Peace**.",
+        "tr": "Savaş ve **Barış**."
+    },
+    "pen": {
+        "ex": "Blue **pen**.",
+        "tr": "Mavi **tükenmez kalem**."
+    },
+    "pencil": {
+        "ex": "Sharpen your **pencil**.",
+        "tr": "**Kurşun kalemini** aç."
+    },
+    "penny": {
+        "ex": "Not a **penny** left.",
+        "tr": "Tek bir **kuruş** kalmadı."
+    },
+    "people": {
+        "ex": "**People** are strange.",
+        "tr": "**İnsanlar** gariptir."
+    },
+    "pepper": {
+        "ex": "Salt and **pepper**.",
+        "tr": "Tuz ve **biber**."
+    },
+    "perfect": {
+        "ex": "Nobody is **perfect**.",
+        "tr": "Kimse **mükemmel** değildir."
+    },
+    "perform": {
+        "ex": "**Perform** a task.",
+        "tr": "Bir görevi **yerine getir**."
+    },
+    "performance": {
+        "ex": "Great **performance**.",
+        "tr": "Harika **performans**."
+    },
+    "perhaps": {
+        "ex": "**Perhaps** later.",
+        "tr": "**Belki** sonra."
+    },
+    "period": {
+        "ex": "A short **period**.",
+        "tr": "Kısa bir **dönem**."
+    },
+    "person": {
+        "ex": "Nice **person**.",
+        "tr": "İyi **insan** (kişi)."
+    },
+    "personal": {
+        "ex": "**Personal** details.",
+        "tr": "**Kişisel** detaylar."
+    },
+    "pet": {
+        "ex": "Do you have a **pet**?",
+        "tr": "**Evcil hayvanın** var mı?"
+    },
+    "phone": {
+        "ex": "Answer the **phone**.",
+        "tr": "**Telefona** cevap ver."
+    },
+    "photo": {
+        "ex": "Take a **photo**.",
+        "tr": "Bir **fotoğraf** çek."
+    },
+    "physical": {
+        "ex": "**Physical** exercise.",
+        "tr": "**Fiziksel** egzersiz."
+    },
+    "pick": {
+        "ex": "**Pick** a card.",
+        "tr": "Bir kart **seç**."
+    },
+    "picture": {
+        "ex": "Paint a **picture**.",
+        "tr": "Bir **resim** çiz."
+    },
+    "piece": {
+        "ex": "A **piece** of cake.",
+        "tr": "Bir **parça** kek."
+    },
+    "pig": {
+        "ex": "A pink **pig**.",
+        "tr": "Pembe bir **domuz**."
+    },
+    "pile": {
+        "ex": "A **pile** of books.",
+        "tr": "Bir kitap **yığını**."
+    },
+    "pilot": {
+        "ex": "He is a **pilot**.",
+        "tr": "O bir **pilot**."
+    },
+    "pin": {
+        "ex": "Safety **pin**.",
+        "tr": "Çengelli **iğne**."
+    },
+    "pink": {
+        "ex": "**Pink** flower.",
+        "tr": "**Pembe** çiçek."
+    },
+    "place": {
+        "ex": "This **place** is nice.",
+        "tr": "Bu **yer** (mekan) güzel."
+    },
+    "plan": {
+        "ex": "I have a **plan**.",
+        "tr": "Bir **planım** var."
+    },
+    "plane": {
+        "ex": "Catch the **plane**.",
+        "tr": "**Uçağı** yakala."
+    },
+    "plant": {
+        "ex": "Water the **plant**.",
+        "tr": "**Bitkiyi** sula."
+    },
+    "plastic": {
+        "ex": "**Plastic** bag.",
+        "tr": "**Plastik** torba."
+    },
+    "plate": {
+        "ex": "Clean your **plate**.",
+        "tr": "**Tabağını** temizle."
+    },
+    "platform": {
+        "ex": "Train **platform**.",
+        "tr": "Tren **peronu**."
+    },
+    "play": {
+        "ex": "Let's **play**.",
+        "tr": "Hadi **oynayalım**."
+    },
+    "player": {
+        "ex": "Football **player**.",
+        "tr": "Futbol **oyuncusu**."
+    },
+    "please": {
+        "ex": "Sit down, **please**.",
+        "tr": "**Lütfen** oturun."
+    },
+    "pocket": {
+        "ex": "Empty your **pockets**.",
+        "tr": "**Ceplerini** boşalt."
+    },
+    "poem": {
+        "ex": "Write a **poem**.",
+        "tr": "Bir **şiir** yaz."
+    },
+    "poet": {
+        "ex": "Famous **poet**.",
+        "tr": "Ünlü **şair**."
+    },
+    "point": {
+        "ex": "What's the **point**?",
+        "tr": "**Amaç** (nokta) ne?"
+    },
+    "police": {
+        "ex": "Call the **police**.",
+        "tr": "**Polisi** ara."
+    },
+    "policy": {
+        "ex": "Company **policy**.",
+        "tr": "Şirket **politikası**."
+    },
+    "polite": {
+        "ex": "Be **polite**.",
+        "tr": "**Kibar** ol."
+    },
+    "political": {
+        "ex": "**Political** news.",
+        "tr": "**Siyasi** haberler."
+    },
+    "pool": {
+        "ex": "Swimming **pool**.",
+        "tr": "Yüzme **havuzu**."
+    },
+    "poor": {
+        "ex": "A **poor** man.",
+        "tr": "**Fakir** (zavallı) bir adam."
+    },
+    "pop": {
+        "ex": "**Pop** music.",
+        "tr": "**Pop** müzik."
+    },
+    "popular": {
+        "ex": "She is very **popular**.",
+        "tr": "O çok **popüler**."
+    },
+    "population": {
+        "ex": "World **population**.",
+        "tr": "Dünya **nüfusu**."
+    },
+    "port": {
+        "ex": "Sea **port**.",
+        "tr": "Deniz **limanı**."
+    },
+    "position": {
+        "ex": "My **position**.",
+        "tr": "Benim **konumum** (pozisyonum)."
+    },
+    "positive": {
+        "ex": "Think **positive**.",
+        "tr": "**Olumlu** düşün."
+    },
+    "possible": {
+        "ex": "Is it **possible**?",
+        "tr": "O **mümkün** mü?"
+    },
+    "post": {
+        "ex": "**Post** office.",
+        "tr": "**Postane**."
+    },
+    "pot": {
+        "ex": "Coffee **pot**.",
+        "tr": "Kahve **demliği**."
+    },
+    "potato": {
+        "ex": "Baked **potato**.",
+        "tr": "Fırında **patates**."
+    },
+    "pound": {
+        "ex": "Five **pounds**.",
+        "tr": "Beş **pound** (sterlin)."
+    },
+    "pour": {
+        "ex": "**Pour** the water.",
+        "tr": "Suyu **dök**."
+    },
+    "poverty": {
+        "ex": "Fight **poverty**.",
+        "tr": "**Yoksullukla** savaş."
+    },
+    "powder": {
+        "ex": "Baking **powder**.",
+        "tr": "Kabartma **tozu**."
+    },
+    "power": {
+        "ex": "Solar **power**.",
+        "tr": "Güneş **enerjisi** (gücü)."
+    },
+    "powerful": {
+        "ex": "A **powerful** engine.",
+        "tr": "**Güçlü** bir motor."
+    },
+    "practical": {
+        "ex": "**Practical** advice.",
+        "tr": "**Pratik** bir tavsiye."
+    },
+    "practice": {
+        "ex": "**Practice** makes perfect.",
+        "tr": "**Pratik yapmak** mükemmelleştirir."
+    },
+    "pray": {
+        "ex": "**Pray** for peace.",
+        "tr": "Barış için **dua et**."
+    },
+    "prayer": {
+        "ex": "Morning **prayer**.",
+        "tr": "Sabah **duası**."
+    },
+    "predict": {
+        "ex": "**Predict** the future.",
+        "tr": "Geleceği **tahmin et**."
+    },
+    "prefer": {
+        "ex": "I **prefer** tea.",
+        "tr": "Çayı **tercih ederim**."
+    },
+    "pregnant": {
+        "ex": "She is **pregnant**.",
+        "tr": "O **hamile**."
+    },
+    "prepare": {
+        "ex": "**Prepare** dinner.",
+        "tr": "Akşam yemeğini **hazırla**."
+    },
+    "present": {
+        "ex": "Birthday **present**.",
+        "tr": "Doğum günü **hediyesi**."
+    },
+    "president": {
+        "ex": "Mr. **President**.",
+        "tr": "Sayın **Başkan**."
+    },
+    "press": {
+        "ex": "**Press** the button.",
+        "tr": "Düğmeye **bas**."
+    },
+    "pressure": {
+        "ex": "Under **pressure**.",
+        "tr": "**Baskı** altında."
+    },
+    "pretty": {
+        "ex": "You look **pretty**.",
+        "tr": "**Hoş** (güzel) görünüyorsun."
+    },
+    "prevent": {
+        "ex": "**Prevent** accidents.",
+        "tr": "Kazaları **önle**."
+    },
+    "previous": {
+        "ex": "**Previous** page.",
+        "tr": "**Önceki** sayfa."
+    },
+    "price": {
+        "ex": "Good **price**.",
+        "tr": "İyi **fiyat**."
+    },
+    "pride": {
+        "ex": "Take **pride** in your work.",
+        "tr": "İşinle **gurur** duy."
+    },
+    "priest": {
+        "ex": "The **priest** spoke.",
+        "tr": "**Rahip** konuştu."
+    },
+    "primary": {
+        "ex": "**Primary** school.",
+        "tr": "**İlkokul**."
+    },
+    "prince": {
+        "ex": "The little **prince**.",
+        "tr": "Küçük **prens**."
+    },
+    "princess": {
+        "ex": "The **princess** is sleeping.",
+        "tr": "**Prenses** uyuyor."
+    },
+    "principle": {
+        "ex": "Moral **principles**.",
+        "tr": "Ahlaki **ilkeler**."
+    },
+    "print": {
+        "ex": "**Print** the file.",
+        "tr": "Dosyayı **yazdır**."
+    },
+    "prior": {
+        "ex": "**Prior** knowledge.",
+        "tr": "**Ön** bilgi."
+    },
+    "priority": {
+        "ex": "Top **priority**.",
+        "tr": "En yüksek **öncelik**."
+    },
+    "prison": {
+        "ex": "He went to **prison**.",
+        "tr": "**Hapishaneye** girdi."
+    },
+    "prisoner": {
+        "ex": "**Prisoner** of war.",
+        "tr": "Savaş **esiri**."
+    },
+    "private": {
+        "ex": "**Private** property.",
+        "tr": "**Özel** mülk."
+    },
+    "prize": {
+        "ex": "First **prize**.",
+        "tr": "Birincilik **ödülü**."
+    },
+    "probably": {
+        "ex": "**Probably** yes.",
+        "tr": "**Muhtemelen** evet."
+    },
+    "problem": {
+        "ex": "No **problem**.",
+        "tr": "**Sorun** yok."
+    },
+    "procedure": {
+        "ex": "Standard **procedure**.",
+        "tr": "Standart **prosedür**."
+    },
+    "process": {
+        "ex": "A long **process**.",
+        "tr": "Uzun bir **süreç**."
+    },
+    "produce": {
+        "ex": "Factories **produce** goods.",
+        "tr": "Fabrikalar mal **üretir**."
+    },
+    "product": {
+        "ex": "New **product**.",
+        "tr": "Yeni **ürün**."
+    },
+    "production": {
+        "ex": "Mass **production**.",
+        "tr": "Seri **üretim**."
+    },
+    "profession": {
+        "ex": "Medical **profession**.",
+        "tr": "Tıp **mesleği**."
+    },
+    "profit": {
+        "ex": "Make a **profit**.",
+        "tr": "**Kar** et."
+    },
+    "program": {
+        "ex": "TV **program**.",
+        "tr": "TV **programı**."
+    },
+    "project": {
+        "ex": "School **project**.",
+        "tr": "Okul **projesi**."
+    },
+    "promise": {
+        "ex": "I **promise**.",
+        "tr": "**Söz veriyorum**."
+    },
+    "promote": {
+        "ex": "**Promote** health.",
+        "tr": "Sağlığı **teşvik et**."
+    },
+    "proper": {
+        "ex": "**Proper** way.",
+        "tr": "**Uygun** yol."
+    },
+    "property": {
+        "ex": "Private **property**.",
+        "tr": "Özel **mülk**."
+    },
+    "protect": {
+        "ex": "**Protect** your eyes.",
+        "tr": "Gözlerini **koru**."
+    },
+    "proud": {
+        "ex": "I am **proud** of you.",
+        "tr": "Seninle **gurur duyuyorum**."
+    },
+    "prove": {
+        "ex": "**Prove** it.",
+        "tr": "Onu **kanıtla**."
+    },
+    "provide": {
+        "ex": "**Provide** food.",
+        "tr": "Yiyecek **sağla**."
+    },
+    "public": {
+        "ex": "**Public** transport.",
+        "tr": "**Toplu** taşıma."
+    },
+    "pull": {
+        "ex": "**Pull** the door.",
+        "tr": "Kapıyı **çek**."
+    },
+    "punish": {
+        "ex": "Don't **punish** him.",
+        "tr": "Onu **cezalandırma**."
+    },
+    "pupil": {
+        "ex": "**Pupil** in class.",
+        "tr": "Sınıftaki **öğrenci**."
+    },
+    "pure": {
+        "ex": "**Pure** water.",
+        "tr": "**Saf** su."
+    },
+    "purple": {
+        "ex": "**Purple** rain.",
+        "tr": "**Mor** yağmur."
+    },
+    "purpose": {
+        "ex": "What is the **purpose**?",
+        "tr": "**Amaç** ne?"
+    },
+    "push": {
+        "ex": "**Push** the button.",
+        "tr": "Düğmeye **it/bas**."
+    },
+    "put": {
+        "ex": "**Put** it down.",
+        "tr": "Onu yere **koy**."
+    },
+    "quality": {
+        "ex": "High **quality**.",
+        "tr": "Yüksek **kalite**."
+    },
+    "quantity": {
+        "ex": "Large **quantity**.",
+        "tr": "Büyük **miktar**."
+    },
+    "quarter": {
+        "ex": "A **quarter** past one.",
+        "tr": "Biri **çeyrek** geçiyor."
+    },
+    "queen": {
+        "ex": "God save the **queen**.",
+        "tr": "Tanrı **kraliçeyi** korusun."
+    },
+    "question": {
+        "ex": "Ask a **question**.",
+        "tr": "Bir **soru** sor."
+    },
+    "quick": {
+        "ex": "Be **quick**.",
+        "tr": "**Hızlı** (çabuk) ol."
+    },
+    "quickly": {
+        "ex": "Run **quickly**.",
+        "tr": "**Hızlıca** koş."
+    },
+    "quiet": {
+        "ex": "Be **quiet**.",
+        "tr": "**Sessiz** ol."
+    },
+    "quite": {
+        "ex": "It's **quite** good.",
+        "tr": "**Oldukça** iyi."
+    },
+    "race": {
+        "ex": "Win the **race**.",
+        "tr": "**Yarışı** kazan."
+    },
+    "radio": {
+        "ex": "Turn on the **radio**.",
+        "tr": "**Radyoyu** aç."
+    },
+    "rail": {
+        "ex": "**Rail** travel.",
+        "tr": "**Demiryolu** seyahati."
+    },
+    "rain": {
+        "ex": "It is **raining**.",
+        "tr": "**Yağmur yağıyor**."
+    },
+    "raise": {
+        "ex": "**Raise** your hand.",
+        "tr": "Elini **kaldır**."
+    },
+    "range": {
+        "ex": "Wide **range**.",
+        "tr": "Geniş **aralık/çeşitlilik**."
+    },
+    "rare": {
+        "ex": "A **rare** bird.",
+        "tr": "**Nadir** bir kuş."
+    },
+    "rate": {
+        "ex": "Interest **rate**.",
+        "tr": "Faiz **oranı**."
+    },
+    "rather": {
+        "ex": "I would **rather** stay.",
+        "tr": "Kalmayı **tercih ederim**."
+    },
+    "raw": {
+        "ex": "**Raw** meat.",
+        "tr": "**Çiğ** et."
+    },
+    "reach": {
+        "ex": "**Reach** out.",
+        "tr": "Uzan (**ulaş**)."
+    },
+    "read": {
+        "ex": "**Read** a book.",
+        "tr": "Bir kitap **oku**."
+    },
+    "ready": {
+        "ex": "Are you **ready**?",
+        "tr": "**Hazır** mısın?"
+    },
+    "real": {
+        "ex": "**Real** life.",
+        "tr": "**Gerçek** hayat."
+    },
+    "realize": {
+        "ex": "I didn't **realize**.",
+        "tr": "**Fark etmedim**."
+    },
+    "really": {
+        "ex": "Really **good**.",
+        "tr": "**Gerçekten** iyi."
+    },
+    "reason": {
+        "ex": "What is the **reason**?",
+        "tr": "**Sebep** ne?"
+    },
+    "reasonable": {
+        "ex": "**Reasonable** price.",
+        "tr": "**Makul** fiyat."
+    },
+    "recall": {
+        "ex": "I can't **recall**.",
+        "tr": "**Hatırlayamıyorum**."
+    },
+    "receive": {
+        "ex": "**Receive** a letter.",
+        "tr": "Bir mektup **al**."
+    },
+    "recent": {
+        "ex": "**Recent** news.",
+        "tr": "**Son** haberler."
+    },
+    "recognize": {
+        "ex": "I **recognize** him.",
+        "tr": "Onu **tanıyorum**."
+    },
+    "record": {
+        "ex": "World **record**.",
+        "tr": "Dünya **rekoru**."
+    },
+    "red": {
+        "ex": "**Red** rose.",
+        "tr": "**Kırmızı** gül."
+    },
+    "reduce": {
+        "ex": "**Reduce** waste.",
+        "tr": "Atığı **azalt**."
+    },
+    "refer": {
+        "ex": "**Refer** to the book.",
+        "tr": "Kitaba **başvur**."
+    },
+    "refuse": {
+        "ex": "I **refuse**.",
+        "tr": "**Reddediyorum**."
+    },
+    "region": {
+        "ex": "Desert **region**.",
+        "tr": "Çöl **bölgesi**."
+    },
+    "regular": {
+        "ex": "**Regular** exercise.",
+        "tr": "**Düzenli** egzersiz."
+    },
+    "reject": {
+        "ex": "**Reject** the offer.",
+        "tr": "Teklifi **reddet**."
+    },
+    "relate": {
+        "ex": "How do they **relate**?",
+        "tr": "Nasıl **ilişkililer**?"
+    },
+    "relation": {
+        "ex": "Family **relations**.",
+        "tr": "Aile **ilişkileri**."
+    },
+    "relationship": {
+        "ex": "Good **relationship**.",
+        "tr": "İyi **ilişki**."
+    },
+    "relative": {
+        "ex": "Close **relative**.",
+        "tr": "Yakın **akraba**."
+    },
+    "relax": {
+        "ex": "Just **relax**.",
+        "tr": "Sadece **rahatla**."
+    },
+    "release": {
+        "ex": "**Release** the bird.",
+        "tr": "Kuşu **serbest bırak**."
+    },
+    "religion": {
+        "ex": "Freedom of **religion**.",
+        "tr": "**Din** özgürlüğü."
+    },
+    "remain": {
+        "ex": "**Remain** seated.",
+        "tr": "Oturmaya **devam edin**."
+    },
+    "remember": {
+        "ex": "**Remember** me.",
+        "tr": "Beni **hatırla**."
+    },
+    "remind": {
+        "ex": "**Remind** me later.",
+        "tr": "Bana sonra **hatırlat**."
+    },
+    "remove": {
+        "ex": "**Remove** the cover.",
+        "tr": "Kapağı **çıkar** (kaldır)."
+    },
+    "repair": {
+        "ex": "**Repair** the car.",
+        "tr": "Arabayı **tamir et**."
+    },
+    "repeat": {
+        "ex": "**Repeat** after me.",
+        "tr": "Benden sonra **tekrar et**."
+    },
+    "replace": {
+        "ex": "**Replace** the battery.",
+        "tr": "Pili **değiştir**."
+    },
+    "reply": {
+        "ex": "No **reply**.",
+        "tr": "**Cevap** yok."
+    },
+    "report": {
+        "ex": "News **report**.",
+        "tr": "Haber **raporu**."
+    },
+    "represent": {
+        "ex": "**Represent** your country.",
+        "tr": "Ülkeni **temsil et**."
+    },
+    "reputation": {
+        "ex": "Good **reputation**.",
+        "tr": "İyi **ün**."
+    },
+    "request": {
+        "ex": "Make a **request**.",
+        "tr": "Bir **istekte** bulun."
+    },
+    "require": {
+        "ex": "It **requires** time.",
+        "tr": "Zaman **gerektirir**."
+    },
+    "rescue": {
+        "ex": "**Rescue** the cat.",
+        "tr": "Kediyi **kurtar**."
+    },
+    "research": {
+        "ex": "Scientific **research**.",
+        "tr": "Bilimsel **araştırma**."
+    },
+    "respect": {
+        "ex": "Show **respect**.",
+        "tr": "**Saygı** göster."
+    },
+    "responsible": {
+        "ex": "Who is **responsible**?",
+        "tr": "Kim **sorumlu**?"
+    },
+    "rest": {
+        "ex": "Get some **rest**.",
+        "tr": "Biraz **dinlen**."
+    },
+    "restaurant": {
+        "ex": "Italian **restaurant**.",
+        "tr": "İtalyan **restoranı**."
+    },
+    "result": {
+        "ex": "The **result** of the game.",
+        "tr": "Maçın **sonucu**."
+    },
+    "retain": {
+        "ex": "**Retain** control.",
+        "tr": "Kontrolü **elinde tut**."
+    },
+    "return": {
+        "ex": "**Return** the book.",
+        "tr": "Kitabı **iade et** (geri dön)."
+    },
+    "reveal": {
+        "ex": "**Reveal** the truth.",
+        "tr": "Gerçeği **ortaya çıkar**."
+    },
+    "rich": {
+        "ex": "A **rich** man.",
+        "tr": "**Zengin** bir adam."
+    },
+    "ride": {
+        "ex": "**Ride** a bike.",
+        "tr": "Bisiklete **bin**."
+    },
+    "right": {
+        "ex": "Turn **right**.",
+        "tr": "**Sağa** dön."
+    },
+    "ring": {
+        "ex": "Gold **ring**.",
+        "tr": "Altın **yüzük**."
+    },
+    "rise": {
+        "ex": "Sun **rise**.",
+        "tr": "Güneş **doğuşu** (yükselişi)."
+    },
+    "risk": {
+        "ex": "Take a **risk**.",
+        "tr": "Bir **risk** al."
+    },
+    "river": {
+        "ex": "Swim in the **river**.",
+        "tr": "**Nehirde** yüz."
+    },
+    "road": {
+        "ex": "Cross the **road**.",
+        "tr": "**Yoldan** karşıya geç."
+    },
+    "robot": {
+        "ex": "I am not a **robot**.",
+        "tr": "Ben **robot** değilim."
+    },
+    "rock": {
+        "ex": "Hard as **rock**.",
+        "tr": "**Kaya** gibi sert."
+    },
+    "role": {
+        "ex": "Play a **role**.",
+        "tr": "Bir **rol** oyna."
+    },
+    "roll": {
+        "ex": "**Roll** the dice.",
+        "tr": "Zarı **yuvarla** (at)."
+    },
+    "roof": {
+        "ex": "Red **roof**.",
+        "tr": "Kırmızı **çatı**."
+    },
+    "room": {
+        "ex": "My **room** is clean.",
+        "tr": "**Odam** temiz."
+    },
+    "root": {
+        "ex": "Tree **root**.",
+        "tr": "Ağaç **kökü**."
+    },
+    "rope": {
+        "ex": "Jump **rope**.",
+        "tr": "**İp** atla."
+    },
+    "rough": {
+        "ex": "**Rough** road.",
+        "tr": "**Engebeli** (kaba) yol."
+    },
+    "round": {
+        "ex": "**Round** table.",
+        "tr": "**Yuvarlak** masa."
+    },
+    "route": {
+        "ex": "Best **route**.",
+        "tr": "En iyi **rota**."
+    },
+    "row": {
+        "ex": "Front **row**.",
+        "tr": "Ön **sıra**."
+    },
+    "royal": {
+        "ex": "**Royal** family.",
+        "tr": "**Kraliyet** ailesi."
+    },
+    "rub": {
+        "ex": "**Rub** your eyes.",
+        "tr": "Gözlerini **ovuştur**."
+    },
+    "rubber": {
+        "ex": "**Rubber** duck.",
+        "tr": "**Lastik** ördek."
+    },
+    "rubbish": {
+        "ex": "Pick up **rubbish**.",
+        "tr": "**Çöpü** topla."
+    },
+    "rude": {
+        "ex": "Don't be **rude**.",
+        "tr": "**Kaba** olma."
+    },
+    "rule": {
+        "ex": "Follow the **rules**.",
+        "tr": "**Kurallara** uy."
+    },
+    "run": {
+        "ex": "**Run** fast.",
+        "tr": "Hızlı **koş**."
+    }
+}

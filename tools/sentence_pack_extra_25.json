@@ -1,0 +1,362 @@
+{
+    "ill": {
+        "ex": "He is **ill**.",
+        "tr": "O **hasta**."
+    },
+    "illegal": {
+        "ex": "**Illegal** drugs.",
+        "tr": "**Yasadışı** uyuşturucular."
+    },
+    "illness": {
+        "ex": "Serious **illness**.",
+        "tr": "Ciddi **hastalık**."
+    },
+    "image": {
+        "ex": "Sharp **image**.",
+        "tr": "Net **görüntü**."
+    },
+    "imagination": {
+        "ex": "Vivid **imagination**.",
+        "tr": "Canlı **hayal gücü**."
+    },
+    "imagine": {
+        "ex": "**Imagine** that.",
+        "tr": "Bunu **hayal et**."
+    },
+    "immediate": {
+        "ex": "**Immediate** action.",
+        "tr": "**Acil (derhal)** eylem."
+    },
+    "immediately": {
+        "ex": "Leave **immediately**.",
+        "tr": "**Derhal** ayrıl."
+    },
+    "immigrant": {
+        "ex": "Illegal **immigrant**.",
+        "tr": "Kaçak **göçmen**."
+    },
+    "impact": {
+        "ex": "Big **impact**.",
+        "tr": "Büyük **etki**."
+    },
+    "implement": {
+        "ex": "**Implement** the plan.",
+        "tr": "Planı **uygula**."
+    },
+    "implication": {
+        "ex": "Serious **implications**.",
+        "tr": "Ciddi **imalar/sonuçlar**."
+    },
+    "imply": {
+        "ex": "What do you **imply**?",
+        "tr": "Ne **ima ediyorsun**?"
+    },
+    "import": {
+        "ex": "**Import** goods.",
+        "tr": "Malları **ithal et**."
+    },
+    "importance": {
+        "ex": "Of great **importance**.",
+        "tr": "Büyük **önem** taşıyan."
+    },
+    "important": {
+        "ex": "**Important** news.",
+        "tr": "**Önemli** haber."
+    },
+    "impose": {
+        "ex": "**Impose** a tax.",
+        "tr": "Vergi **koy**."
+    },
+    "impossible": {
+        "ex": "Nothing is **impossible**.",
+        "tr": "Hiçbir şey **imkansız** değildir."
+    },
+    "impress": {
+        "ex": "**Impress** the boss.",
+        "tr": "Patronu **etkile**."
+    },
+    "impression": {
+        "ex": "First **impression**.",
+        "tr": "İlk **izlenim**."
+    },
+    "impressive": {
+        "ex": "**Impressive** work.",
+        "tr": "**Etkileyici** iş."
+    },
+    "improve": {
+        "ex": "**Improve** your English.",
+        "tr": "İngilizceni **geliştir**."
+    },
+    "improvement": {
+        "ex": "Needs **improvement**.",
+        "tr": "**Gelişime** ihtiyacı var."
+    },
+    "in": {
+        "ex": "**In** the box.",
+        "tr": "Kutunun **içinde**."
+    },
+    "incident": {
+        "ex": "Serious **incident**.",
+        "tr": "Ciddi **olay**."
+    },
+    "include": {
+        "ex": "**Includes** tax.",
+        "tr": "Vergi **dahil**."
+    },
+    "including": {
+        "ex": "**Including** me.",
+        "tr": "Ben **dahil**."
+    },
+    "income": {
+        "ex": "Annual **income**.",
+        "tr": "Yıllık **gelir**."
+    },
+    "increase": {
+        "ex": "**Increase** sales.",
+        "tr": "Satışları **artır**."
+    },
+    "incredible": {
+        "ex": "**Incredible** story.",
+        "tr": "**İnanılmaz** hikaye."
+    },
+    "independence": {
+        "ex": "Day of **Independence**.",
+        "tr": "**Bağımsızlık** Günü."
+    },
+    "independent": {
+        "ex": "**Independent** state.",
+        "tr": "**Bağımsız** devlet."
+    },
+    "index": {
+        "ex": "Alphabetical **index**.",
+        "tr": "Alfabetik **dizin**."
+    },
+    "indicate": {
+        "ex": "**Indicate** the way.",
+        "tr": "Yolu **göster/belirt**."
+    },
+    "individual": {
+        "ex": "Each **individual**.",
+        "tr": "Her **birey**."
+    },
+    "industrial": {
+        "ex": "**Industrial** area.",
+        "tr": "**Sanayi** bölgesi."
+    },
+    "industry": {
+        "ex": "Car **industry**.",
+        "tr": "Otomobil **endüstrisi**."
+    },
+    "infection": {
+        "ex": "Viral **infection**.",
+        "tr": "Viral **enfeksiyon**."
+    },
+    "inflation": {
+        "ex": "High **inflation**.",
+        "tr": "Yüksek **enflasyon**."
+    },
+    "influence": {
+        "ex": "Bad **influence**.",
+        "tr": "Kötü **etki**."
+    },
+    "inform": {
+        "ex": "**Inform** the police.",
+        "tr": "Polise **bilgi ver**."
+    },
+    "information": {
+        "ex": "More **information**.",
+        "tr": "Daha fazla **bilgi**."
+    },
+    "initial": {
+        "ex": "**Initial** phase.",
+        "tr": "**Başlangıç** aşaması."
+    },
+    "initiative": {
+        "ex": "Take the **initiative**.",
+        "tr": "**İnisiyatif** al."
+    },
+    "injure": {
+        "ex": "**Injure** your back.",
+        "tr": "Sırtını **incit**."
+    },
+    "injury": {
+        "ex": "Serious **injury**.",
+        "tr": "Ciddi **yaralanma**."
+    },
+    "inner": {
+        "ex": "**Inner** circle.",
+        "tr": "**İç** çember."
+    },
+    "innocent": {
+        "ex": "**Innocent** people.",
+        "tr": "**Masum** insanlar."
+    },
+    "inquiry": {
+        "ex": "Make an **inquiry**.",
+        "tr": "Bir **soruşturma** yap."
+    },
+    "insect": {
+        "ex": "Small **insect**.",
+        "tr": "Küçük **böcek**."
+    },
+    "inside": {
+        "ex": "Go **inside**.",
+        "tr": "**İçeri** git."
+    },
+    "insight": {
+        "ex": "Deep **insight**.",
+        "tr": "Derin **kavrayış**."
+    },
+    "insist": {
+        "ex": "I **insist**.",
+        "tr": "**Israr** ediyorum."
+    },
+    "inspection": {
+        "ex": "Safety **inspection**.",
+        "tr": "Güvenlik **denetimi**."
+    },
+    "inspector": {
+        "ex": "Police **inspector**.",
+        "tr": "Polis **müfettişi**."
+    },
+    "inspire": {
+        "ex": "**Inspire** others.",
+        "tr": "Başkalarına **ilham ver**."
+    },
+    "install": {
+        "ex": "**Install** software.",
+        "tr": "Yazılım **yükle**."
+    },
+    "instance": {
+        "ex": "For **instance**.",
+        "tr": "**Örneğin**."
+    },
+    "instant": {
+        "ex": "**Instant** coffee.",
+        "tr": "**Hazır** kahve."
+    },
+    "instead": {
+        "ex": "**Instead** of me.",
+        "tr": "Benim **yerime**."
+    },
+    "institution": {
+        "ex": "Financial **institution**.",
+        "tr": "Finansal **kurum**."
+    },
+    "instruction": {
+        "ex": "Follow **instructions**.",
+        "tr": "**Talimatları** izle."
+    },
+    "instructor": {
+        "ex": "Ski **instructor**.",
+        "tr": "Kayak **eğitmeni**."
+    },
+    "instrument": {
+        "ex": "Musical **instrument**.",
+        "tr": "Müzik **enstrümanı**."
+    },
+    "insurance": {
+        "ex": "Car **insurance**.",
+        "tr": "Araba **sigortası**."
+    },
+    "intelligence": {
+        "ex": "Artificial **intelligence**.",
+        "tr": "Yapay **zeka**."
+    },
+    "intelligent": {
+        "ex": "**Intelligent** boy.",
+        "tr": "**Zeki** çocuk."
+    },
+    "intend": {
+        "ex": "**Intend** to go.",
+        "tr": "Gitmeye **niyetlen**."
+    },
+    "intense": {
+        "ex": "**Intense** heat.",
+        "tr": "**Yoğun** ısı."
+    },
+    "intent": {
+        "ex": "Evil **intent**.",
+        "tr": "Kötü **niyet**."
+    },
+    "intention": {
+        "ex": "Good **intentions**.",
+        "tr": "İyi **niyetler**."
+    },
+    "interest": {
+        "ex": "High **interest**.",
+        "tr": "Yüksek **faiz (ilgi)**."
+    },
+    "interesting": {
+        "ex": "**Interesting** book.",
+        "tr": "**İlginç** kitap."
+    },
+    "internal": {
+        "ex": "**Internal** organs.",
+        "tr": "**İç** organlar."
+    },
+    "international": {
+        "ex": "**International** trade.",
+        "tr": "**Uluslararası** ticaret."
+    },
+    "internet": {
+        "ex": "Surf the **internet**.",
+        "tr": "**İnternette** gezin."
+    },
+    "interview": {
+        "ex": "Job **interview**.",
+        "tr": "İş **görüşmesi**."
+    },
+    "into": {
+        "ex": "Go **into**.",
+        "tr": "**İçine** git."
+    },
+    "introduce": {
+        "ex": "**Introduce** yourself.",
+        "tr": "Kendini **tanıt**."
+    },
+    "introduction": {
+        "ex": "Brief **introduction**.",
+        "tr": "Kısa **giriş**."
+    },
+    "invest": {
+        "ex": "**Invest** money.",
+        "tr": "Para **yatır**."
+    },
+    "investigate": {
+        "ex": "**Investigate** the crime.",
+        "tr": "Suçu **araştır**."
+    },
+    "investigation": {
+        "ex": "Under **investigation**.",
+        "tr": "**Soruşturma** altında."
+    },
+    "investment": {
+        "ex": "Good **investment**.",
+        "tr": "İyi **yatırım**."
+    },
+    "invite": {
+        "ex": "**Invite** friends.",
+        "tr": "Arkadaşları **davet et**."
+    },
+    "involve": {
+        "ex": "**Involve** parents.",
+        "tr": "Ebeveynleri **dahil et**."
+    },
+    "iron": {
+        "ex": "**Iron** content.",
+        "tr": "**Demir** içeriği."
+    },
+    "island": {
+        "ex": "Desert **island**.",
+        "tr": "Issız **ada**."
+    },
+    "issue": {
+        "ex": "Big **issue**.",
+        "tr": "Büyük **sorun**."
+    },
+    "item": {
+        "ex": "Single **item**.",
+        "tr": "Tek **öğe**."
+    }
+}

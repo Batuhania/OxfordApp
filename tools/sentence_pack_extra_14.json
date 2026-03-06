@@ -1,0 +1,202 @@
+{
+    "current": {
+        "ex": "**Current** situation.",
+        "tr": "**Mevcut** durum."
+    },
+    "currently": {
+        "ex": "**Currently** working.",
+        "tr": "**Şu anda** çalışıyor."
+    },
+    "curriculum": {
+        "ex": "School **curriculum**.",
+        "tr": "Okul **müfredatı**."
+    },
+    "cursor": {
+        "ex": "Move the **cursor**.",
+        "tr": "**İmleci** hareket ettir."
+    },
+    "curtain": {
+        "ex": "Close the **curtains**.",
+        "tr": "**Perdeleri** kapat."
+    },
+    "curve": {
+        "ex": "Sharp **curve**.",
+        "tr": "Keskin **viraj**."
+    },
+    "custody": {
+        "ex": "Child **custody**.",
+        "tr": "Çocuk **velayeti**."
+    },
+    "custom": {
+        "ex": "Local **customs**.",
+        "tr": "Yerel **gelenekler**."
+    },
+    "customer": {
+        "ex": "Loyal **customer**.",
+        "tr": "Sadık **müşteri**."
+    },
+    "customs": {
+        "ex": "Go through **customs**.",
+        "tr": "**Gümrükten** geç."
+    },
+    "cute": {
+        "ex": "Very **cute**.",
+        "tr": "Çok **tatlı**."
+    },
+    "cutting": {
+        "ex": "**Cutting** edge.",
+        "tr": "**Keskin** kenar."
+    },
+    "cycle": {
+        "ex": "Life **cycle**.",
+        "tr": "Yaşam **döngüsü**."
+    },
+    "dairy": {
+        "ex": "**Dairy** products.",
+        "tr": "**Süt** ürünleri."
+    },
+    "dam": {
+        "ex": "Hoover **Dam**.",
+        "tr": "Hoover **Barajı**."
+    },
+    "damn": {
+        "ex": "**Damn** it!",
+        "tr": "**Lanet** olsun!"
+    },
+    "damp": {
+        "ex": "**Damp** cloth.",
+        "tr": "**Nemli** bez."
+    },
+    "dancer": {
+        "ex": "Ballet **dancer**.",
+        "tr": "Bale **dansçısı**."
+    },
+    "dancing": {
+        "ex": "Go **dancing**.",
+        "tr": "Dansa **git**."
+    },
+    "dare": {
+        "ex": "How **dare** you!",
+        "tr": "Nasıl **cüret** edersin!"
+    },
+    "darkness": {
+        "ex": "In the **darkness**.",
+        "tr": "**Karanlıkta**."
+    },
+    "database": {
+        "ex": "**Database** management.",
+        "tr": "**Veritabanı** yönetimi."
+    },
+    "dawn": {
+        "ex": "At **dawn**.",
+        "tr": "**Şafakta**."
+    },
+    "deadline": {
+        "ex": "Meet the **deadline**.",
+        "tr": "**Son tarihe** yetiş."
+    },
+    "deadly": {
+        "ex": "**Deadly** weapon.",
+        "tr": "**Ölümcül** silah."
+    },
+    "deaf": {
+        "ex": "He is **deaf**.",
+        "tr": "O **sağır**."
+    },
+    "dealer": {
+        "ex": "Car **dealer**.",
+        "tr": "Araba **satıcısı**."
+    },
+    "dean": {
+        "ex": "**Dean** of the faculty.",
+        "tr": "Fakülte **dekanı**."
+    },
+    "debate": {
+        "ex": "Political **debate**.",
+        "tr": "Siyasi **tartışma**."
+    },
+    "debris": {
+        "ex": "Clear the **debris**.",
+        "tr": "**Enkazı** temizle."
+    },
+    "decade": {
+        "ex": "Over a **decade**.",
+        "tr": "Bir **on yıldan** fazla."
+    },
+    "decay": {
+        "ex": "Tooth **decay**.",
+        "tr": "Diş **çürümesi**."
+    },
+    "deceive": {
+        "ex": "Don't **deceive** me.",
+        "tr": "Beni **aldatma**."
+    },
+    "decent": {
+        "ex": "**Decent** person.",
+        "tr": "**Düzgün** insan."
+    },
+    "deception": {
+        "ex": "Act of **deception**.",
+        "tr": "**Aldatma** eylemi."
+    },
+    "deck": {
+        "ex": "Ship **deck**.",
+        "tr": "Gemi **güvertesi**."
+    },
+    "declaration": {
+        "ex": "**Declaration** of independence.",
+        "tr": "Bağımsızlık **bildirisi**."
+    },
+    "declare": {
+        "ex": "**Declare** war.",
+        "tr": "Savaş **ilan et**."
+    },
+    "decline": {
+        "ex": "Economic **decline**.",
+        "tr": "Ekonomik **düşüş**."
+    },
+    "decorate": {
+        "ex": "**Decorate** the room.",
+        "tr": "Odayı **süsle**."
+    },
+    "decoration": {
+        "ex": "Christmas **decorations**.",
+        "tr": "Noel **süslemeleri**."
+    },
+    "decrease": {
+        "ex": "**Decrease** expenses.",
+        "tr": "Harcamaları **azalt**."
+    },
+    "dedicate": {
+        "ex": "**Dedicate** time.",
+        "tr": "Zaman **ayır**."
+    },
+    "dedication": {
+        "ex": "Total **dedication**.",
+        "tr": "Tam **bağlılık**."
+    },
+    "deed": {
+        "ex": "Good **deed**.",
+        "tr": "İyi **iş**."
+    },
+    "deem": {
+        "ex": "**Deemed** necessary.",
+        "tr": "Gerekli **sayıldı**."
+    },
+    "default": {
+        "ex": "**Default** settings.",
+        "tr": "**Varsayılan** ayarlar."
+    },
+    "defeat": {
+        "ex": "Accept **defeat**.",
+        "tr": "**Yenilgiyi** kabul et."
+    },
+    "defect": {
+        "ex": "Birth **defect**.",
+        "tr": "Doğum **kusuru**."
+    },
+    "defendant": {
+        "ex": "The **defendant** pleaded.",
+        "tr": "**Sanık** savunma yaptı."
+    }
+}

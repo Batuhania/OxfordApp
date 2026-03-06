@@ -1,0 +1,382 @@
+{
+    "abolish": {
+        "ex": "**Abolish** slavery.",
+        "tr": "Köleliği **kaldır** (feshet)."
+    },
+    "abortion": {
+        "ex": "Debate on **abortion**.",
+        "tr": "**Kürtaj** üzerine tartışma."
+    },
+    "absence": {
+        "ex": "In my **absence**.",
+        "tr": "Benim **yokluğumda**."
+    },
+    "absent": {
+        "ex": "He is **absent**.",
+        "tr": "O **yok** (devamsız)."
+    },
+    "absurd": {
+        "ex": "That's **absurd**.",
+        "tr": "Bu **saçma**."
+    },
+    "abundance": {
+        "ex": "**Abundance** of food.",
+        "tr": "Yiyecek **bolluğu**."
+    },
+    "abuse": {
+        "ex": "Human rights **abuse**.",
+        "tr": "İnsan hakları **ihlali/istismarı**."
+    },
+    "academy": {
+        "ex": "Police **academy**.",
+        "tr": "Polis **akademisi**."
+    },
+    "accelerate": {
+        "ex": "**Accelerate** growth.",
+        "tr": "Büyümeyi **hızlandır**."
+    },
+    "acceptance": {
+        "ex": "Win **acceptance**.",
+        "tr": "**Kabul** gör."
+    },
+    "accessible": {
+        "ex": "Wheelchair **accessible**.",
+        "tr": "Tekerlekli sandalye **erişimine uygun**."
+    },
+    "accomplish": {
+        "ex": "**Accomplish** a goal.",
+        "tr": "Bir hedefi **başar**."
+    },
+    "accomplishment": {
+        "ex": "Proud **accomplishment**.",
+        "tr": "Gurur verici **başarı**."
+    },
+    "accordance": {
+        "ex": "In **accordance** with law.",
+        "tr": "Yasaya **uygun** olarak."
+    },
+    "accordingly": {
+        "ex": "Act **accordingly**.",
+        "tr": "**Buna göre** hareket et."
+    },
+    "accountability": {
+        "ex": "Public **accountability**.",
+        "tr": "Kamu **hesap verebilirliği**."
+    },
+    "accountable": {
+        "ex": "Hold **accountable**.",
+        "tr": "**Sorumlu** tut."
+    },
+    "accumulate": {
+        "ex": "**Accumulate** wealth.",
+        "tr": "Servet **biriktir**."
+    },
+    "accumulation": {
+        "ex": "Capital **accumulation**.",
+        "tr": "Sermaye **birikimi**."
+    },
+    "accusation": {
+        "ex": "False **accusation**.",
+        "tr": "Asılsız **suçlama**."
+    },
+    "accused": {
+        "ex": "The **accused** man.",
+        "tr": "**Sanık** (suçlanan) adam."
+    },
+    "acid": {
+        "ex": "Sulfuric **acid**.",
+        "tr": "Sülfürik **asit**."
+    },
+    "acquisition": {
+        "ex": "Language **acquisition**.",
+        "tr": "Dil **edinimi**."
+    },
+    "activation": {
+        "ex": "Voice **activation**.",
+        "tr": "Sesle **etkinleştirme**."
+    },
+    "activist": {
+        "ex": "Political **activist**.",
+        "tr": "Siyasi **aktivist**."
+    },
+    "acute": {
+        "ex": "**Acute** pain.",
+        "tr": "**Keskin** (şiddetli) ağrı."
+    },
+    "adaptation": {
+        "ex": "Film **adaptation**.",
+        "tr": "Film **uyarlaması**."
+    },
+    "addiction": {
+        "ex": "Drug **addiction**.",
+        "tr": "Uyuşturucu **bağımlılığı**."
+    },
+    "addition": {
+        "ex": "Valuable **addition**.",
+        "tr": "Değerli **eklenti**."
+    },
+    "adequate": {
+        "ex": "**Adequate** resources.",
+        "tr": "**Yeterli** kaynaklar."
+    },
+    "adhere": {
+        "ex": "**Adhere** to rules.",
+        "tr": "Kurallara **bağlı kal**."
+    },
+    "adjacent": {
+        "ex": "**Adjacent** rooms.",
+        "tr": "**Bitişik** odalar."
+    },
+    "adjust": {
+        "ex": "**Adjust** the volume.",
+        "tr": "Ses seviyesini **ayarla**."
+    },
+    "adjustment": {
+        "ex": "Minor **adjustment**.",
+        "tr": "Küçük **ayar/düzeltme**."
+    },
+    "administer": {
+        "ex": "**Administer** justice.",
+        "tr": "Adaleti **sağla/yönet**."
+    },
+    "administrative": {
+        "ex": "**Administrative** staff.",
+        "tr": "**İdari** personel."
+    },
+    "administrator": {
+        "ex": "System **administrator**.",
+        "tr": "Sistem **yöneticisi**."
+    },
+    "admission": {
+        "ex": "**Admission** fee.",
+        "tr": "**Giriş** ücreti."
+    },
+    "adolescent": {
+        "ex": "**Adolescent** behavior.",
+        "tr": "**Ergen** davranışı."
+    },
+    "adoption": {
+        "ex": "Child **adoption**.",
+        "tr": "Çocuk **evlat edinme**."
+    },
+    "adverse": {
+        "ex": "**Adverse** effects.",
+        "tr": "**Olumsuz** etkiler."
+    },
+    "advocate": {
+        "ex": "**Advocate** for peace.",
+        "tr": "Barışı **savun**."
+    },
+    "aesthetic": {
+        "ex": "**Aesthetic** appeal.",
+        "tr": "**Estetik** çekicilik."
+    },
+    "affection": {
+        "ex": "Deep **affection**.",
+        "tr": "Derin **sevgi/şefkat**."
+    },
+    "affordable": {
+        "ex": "**Affordable** housing.",
+        "tr": "**Uygun fiyatlı** konut."
+    },
+    "aftermath": {
+        "ex": "**Aftermath** of war.",
+        "tr": "Savaşın **sonrası** (etkileri)."
+    },
+    "age": {
+        "ex": "Ice **Age**.",
+        "tr": "Buzul **Çağı**."
+    },
+    "aggression": {
+        "ex": "Act of **aggression**.",
+        "tr": "**Saldırganlık** eylemi."
+    },
+    "agricultural": {
+        "ex": "**Agricultural** land.",
+        "tr": "**Tarım** arazisi."
+    },
+    "agriculture": {
+        "ex": "Sustainable **agriculture**.",
+        "tr": "Sürdürülebilir **tarım**."
+    },
+    "aide": {
+        "ex": "Presidential **aide**.",
+        "tr": "Başkan **yardımcısı/danışmanı**."
+    },
+    "alert": {
+        "ex": "Stay **alert**.",
+        "tr": "**Tetikte** ol."
+    },
+    "alien": {
+        "ex": "**Alien** life.",
+        "tr": "**Uzaylı** yaşamı."
+    },
+    "align": {
+        "ex": "**Align** objects.",
+        "tr": "Nesneleri **hizala**."
+    },
+    "alignment": {
+        "ex": "Perfect **alignment**.",
+        "tr": "Mükemmel **hizalama**."
+    },
+    "alike": {
+        "ex": "They look **alike**.",
+        "tr": "**Benziyorlar**."
+    },
+    "allegation": {
+        "ex": "Serious **allegation**.",
+        "tr": "Ciddi **iddia**."
+    },
+    "allege": {
+        "ex": "**Allege** fraud.",
+        "tr": "Dolandırıcılık **iddiasında bulun**."
+    },
+    "allegedly": {
+        "ex": "**Allegedly** stolen.",
+        "tr": "**İddiaya göre** çalınmış."
+    },
+    "alliance": {
+        "ex": "Form an **alliance**.",
+        "tr": "Bir **ittifak** kur."
+    },
+    "allocate": {
+        "ex": "**Allocate** funds.",
+        "tr": "Fon **tahsis et**."
+    },
+    "allocation": {
+        "ex": "Resource **allocation**.",
+        "tr": "Kaynak **tahsisi**."
+    },
+    "allowance": {
+        "ex": "Monthly **allowance**.",
+        "tr": "Aylık **harçlık/ödenek**."
+    },
+    "ally": {
+        "ex": "Close **ally**.",
+        "tr": "Yakın **müttefik**."
+    },
+    "alongside": {
+        "ex": "Work **alongside**.",
+        "tr": "**Yan yana** çalış."
+    },
+    "altogether": {
+        "ex": "Stop **altogether**.",
+        "tr": "**Tamamen** dur."
+    },
+    "aluminium": {
+        "ex": "**Aluminium** foil.",
+        "tr": "**Alüminyum** folyo."
+    },
+    "amateur": {
+        "ex": "**Amateur** photographer.",
+        "tr": "**Amatör** fotoğrafçı."
+    },
+    "ambassador": {
+        "ex": "**Ambassador** to UN.",
+        "tr": "BM **Büyükelçisi**."
+    },
+    "ambiguity": {
+        "ex": "Avoid **ambiguity**.",
+        "tr": "**Belirsizlikten** kaçın."
+    },
+    "ambiguous": {
+        "ex": "**Ambiguous** answer.",
+        "tr": "**Muğlak** cevap."
+    },
+    "ambitious": {
+        "ex": "**Ambitious** project.",
+        "tr": "**İddialı** proje."
+    },
+    "amend": {
+        "ex": "**Amend** the law.",
+        "tr": "Yasayı **değiştir** (iyileştir)."
+    },
+    "amendment": {
+        "ex": "Constitutional **amendment**.",
+        "tr": "Anayasa **değişikliği**."
+    },
+    "amid": {
+        "ex": "**Amid** rumors.",
+        "tr": "Söylentilerin **ortasında**."
+    },
+    "ammunition": {
+        "ex": "Live **ammunition**.",
+        "tr": "Gerçek **mühimmat**."
+    },
+    "amount": {
+        "ex": "Vast **amount**.",
+        "tr": "Büyük **miktar**."
+    },
+    "analogy": {
+        "ex": "Draw an **analogy**.",
+        "tr": "Bir **benzetme** yap."
+    },
+    "anchor": {
+        "ex": "Drop **anchor**.",
+        "tr": "**Çapa** at."
+    },
+    "angel": {
+        "ex": "Guardian **angel**.",
+        "tr": "Koruyucu **melek**."
+    },
+    "animation": {
+        "ex": "Computer **animation**.",
+        "tr": "Bilgisayar **animasyonu**."
+    },
+    "ankle": {
+        "ex": "Sprained **ankle**.",
+        "tr": "Burkulmuş **ayak bileği**."
+    },
+    "anonymous": {
+        "ex": "**Anonymous** donor.",
+        "tr": "**Anonim** bağışçı."
+    },
+    "anticipate": {
+        "ex": "**Anticipate** problems.",
+        "tr": "Sorunları **öngör**."
+    },
+    "anticipation": {
+        "ex": "Eager **anticipation**.",
+        "tr": "Büyük **beklenti**."
+    },
+    "anxiety": {
+        "ex": "High **anxiety**.",
+        "tr": "Yüksek **kaygı**."
+    },
+    "anyhow": {
+        "ex": "Thanks **anyhow**.",
+        "tr": "**Her neyse**, teşekkürler."
+    },
+    "apart": {
+        "ex": "Torn **apart**.",
+        "tr": "**Parçalanmış**."
+    },
+    "apparatus": {
+        "ex": "Breathing **apparatus**.",
+        "tr": "Solunum **cihazı**."
+    },
+    "apparel": {
+        "ex": "Sports **apparel**.",
+        "tr": "Spor **giyim**."
+    },
+    "appeal": {
+        "ex": "Lodged an **appeal**.",
+        "tr": "Bir **temyiz** başvurusunda bulundu."
+    },
+    "appetite": {
+        "ex": "Loss of **appetite**.",
+        "tr": "**İştah** kaybı."
+    },
+    "applaud": {
+        "ex": "**Applaud** the efforts.",
+        "tr": "Çabaları **alkışla**."
+    },
+    "applicable": {
+        "ex": "Where **applicable**.",
+        "tr": "**Uygulanabilir** (geçerli) olduğunda."
+    },
+    "applicant": {
+        "ex": "Job **applicant**.",
+        "tr": "İş **adayı**."
+    }
+}

@@ -1,0 +1,202 @@
+{
+    "jacket": {
+        "ex": "Leather **jacket**.",
+        "tr": "Deri **ceket**."
+    },
+    "jail": {
+        "ex": "Go to **jail**.",
+        "tr": "**Hapishaneye** git."
+    },
+    "jam": {
+        "ex": "Traffic **jam**.",
+        "tr": "Trafik **sıkışıklığı**."
+    },
+    "january": {
+        "ex": "In **January**.",
+        "tr": "**Ocak** ayında."
+    },
+    "jazz": {
+        "ex": "**Jazz** music.",
+        "tr": "**Caz** müziği."
+    },
+    "jealous": {
+        "ex": "Don't be **jealous**.",
+        "tr": "**Kıskanç** olma."
+    },
+    "jeans": {
+        "ex": "Blue **jeans**.",
+        "tr": "Mavi **kot pantolon**."
+    },
+    "jelly": {
+        "ex": "Strawberry **jelly**.",
+        "tr": "Çilek **jölesi**."
+    },
+    "jewelry": {
+        "ex": "Gold **jewelry**.",
+        "tr": "Altın **takı**."
+    },
+    "job": {
+        "ex": "Good **job**.",
+        "tr": "İyi **iş**."
+    },
+    "join": {
+        "ex": "**Join** us.",
+        "tr": "Bize **katıl**."
+    },
+    "joint": {
+        "ex": "**Joint** venture.",
+        "tr": "**Ortak** girişim."
+    },
+    "joke": {
+        "ex": "Funny **joke**.",
+        "tr": "Komik **şaka**."
+    },
+    "journal": {
+        "ex": "Keep a **journal**.",
+        "tr": "**Günlük** tut."
+    },
+    "journalist": {
+        "ex": "News **journalist**.",
+        "tr": "Haber **gazetecisi**."
+    },
+    "journey": {
+        "ex": "Long **journey**.",
+        "tr": "Uzun **yolculuk**."
+    },
+    "joy": {
+        "ex": "Tears of **joy**.",
+        "tr": "**Sevinç** gözyaşları."
+    },
+    "judge": {
+        "ex": "Don't **judge**.",
+        "tr": "**Yargılama**."
+    },
+    "judgment": {
+        "ex": "Good **judgment**.",
+        "tr": "İyi **muhakeme**."
+    },
+    "juice": {
+        "ex": "Orange **juice**.",
+        "tr": "Portakal **suyu**."
+    },
+    "jump": {
+        "ex": "**Jump** high.",
+        "tr": "Yükseğe **zıpla**."
+    },
+    "jungle": {
+        "ex": "Deep **jungle**.",
+        "tr": "Derin **orman**."
+    },
+    "junior": {
+        "ex": "**Junior** staff.",
+        "tr": "**Kıdemsiz** personel."
+    },
+    "jury": {
+        "ex": "Trial **jury**.",
+        "tr": "Mahkeme **jürisi**."
+    },
+    "just": {
+        "ex": "**Just** do it.",
+        "tr": "**Sadece** yap."
+    },
+    "justice": {
+        "ex": "Social **justice**.",
+        "tr": "Sosyal **adalet**."
+    },
+    "justify": {
+        "ex": "**Justify** actions.",
+        "tr": "Eylemleri **haklı çıkar**."
+    },
+    "keen": {
+        "ex": "**Keen** on sports.",
+        "tr": "Spora **meraklı**."
+    },
+    "keep": {
+        "ex": "**Keep** going.",
+        "tr": "Devam **et (sürdür)**."
+    },
+    "key": {
+        "ex": "Car **key**.",
+        "tr": "Araba **anahtarı**."
+    },
+    "keyboard": {
+        "ex": "Computer **keyboard**.",
+        "tr": "Bilgisayar **klavyesi**."
+    },
+    "kick": {
+        "ex": "**Kick** the ball.",
+        "tr": "Topa **tekme at**."
+    },
+    "kid": {
+        "ex": "Little **kid**.",
+        "tr": "Küçük **çocuk**."
+    },
+    "kidnap": {
+        "ex": "**Kidnap** someone.",
+        "tr": "Birini **kaçır**."
+    },
+    "kidney": {
+        "ex": "**Kidney** stones.",
+        "tr": "**Böbrek** taşları."
+    },
+    "kill": {
+        "ex": "Don't **kill**.",
+        "tr": "**Öldürme**."
+    },
+    "kilometer": {
+        "ex": "One **kilometer**.",
+        "tr": "Bir **kilometre**."
+    },
+    "kind": {
+        "ex": "Be **kind**.",
+        "tr": "**Nazik** ol."
+    },
+    "king": {
+        "ex": "Lion **King**.",
+        "tr": "Aslan **Kral**."
+    },
+    "kingdom": {
+        "ex": "United **Kingdom**.",
+        "tr": "Birleşik **Krallık**."
+    },
+    "kiss": {
+        "ex": "**Kiss** me.",
+        "tr": "Beni **öp**."
+    },
+    "kit": {
+        "ex": "First aid **kit**.",
+        "tr": "İlk yardım **çantası**."
+    },
+    "kitchen": {
+        "ex": "In the **kitchen**.",
+        "tr": "**Mutfakta**."
+    },
+    "knee": {
+        "ex": "Hurt my **knee**.",
+        "tr": "**Dizimi** incittim."
+    },
+    "knife": {
+        "ex": "Sharp **knife**.",
+        "tr": "Keskin **bıçak**."
+    },
+    "knight": {
+        "ex": "Brave **knight**.",
+        "tr": "Cesur **şövalye**."
+    },
+    "knock": {
+        "ex": "**Knock** on door.",
+        "tr": "Kapıyı **çal**."
+    },
+    "knot": {
+        "ex": "Tie a **knot**.",
+        "tr": "Bir **düğüm** at."
+    },
+    "know": {
+        "ex": "I **know**.",
+        "tr": "**Biliyorum**."
+    },
+    "knowledge": {
+        "ex": "General **knowledge**.",
+        "tr": "Genel **kültür (bilgi)**."
+    }
+}

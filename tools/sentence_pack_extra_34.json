@@ -1,0 +1,470 @@
+{
+    "side": {
+        "ex": "Other **side**.",
+        "tr": "Diğer **taraf**."
+    },
+    "sight": {
+        "ex": "Loss of **sight**.",
+        "tr": "**Görme** kaybı."
+    },
+    "sign": {
+        "ex": "Road **sign**.",
+        "tr": "Yol **işareti**."
+    },
+    "signal": {
+        "ex": "Traffic **signal**.",
+        "tr": "Trafik **sinyali**."
+    },
+    "signature": {
+        "ex": "Your **signature**.",
+        "tr": "Senin **imzan**."
+    },
+    "silence": {
+        "ex": "Total **silence**.",
+        "tr": "Tam **sessizlik**."
+    },
+    "silent": {
+        "ex": "Be **silent**.",
+        "tr": "**Sessiz** ol."
+    },
+    "silk": {
+        "ex": "**Silk** scarf.",
+        "tr": "**İpek** eşarp."
+    },
+    "silly": {
+        "ex": "Don't be **silly**.",
+        "tr": "**Aptalca** davranma."
+    },
+    "silver": {
+        "ex": "**Silver** ring.",
+        "tr": "**Gümüş** yüzük."
+    },
+    "similar": {
+        "ex": "Look **similar**.",
+        "tr": "**Benzer** görün."
+    },
+    "simple": {
+        "ex": "**Simple** task.",
+        "tr": "**Basit** görev."
+    },
+    "simply": {
+        "ex": "**Simply** the best.",
+        "tr": "**Sadece** (basitçe) en iyisi."
+    },
+    "since": {
+        "ex": "**Since** yesterday.",
+        "tr": "Dünden **beri**."
+    },
+    "sing": {
+        "ex": "**Sing** a song.",
+        "tr": "Bir şarkı **söyle**."
+    },
+    "singer": {
+        "ex": "Opera **singer**.",
+        "tr": "Opera **şarkıcısı**."
+    },
+    "single": {
+        "ex": "**Single** room.",
+        "tr": "**Tek** kişilik oda."
+    },
+    "sink": {
+        "ex": "Kitchen **sink**.",
+        "tr": "Mutfak **lavabosu**."
+    },
+    "sir": {
+        "ex": "Yes **sir**.",
+        "tr": "Evet **efendim**."
+    },
+    "sister": {
+        "ex": "My **sister**.",
+        "tr": "Benim **kız kardeşim**."
+    },
+    "sit": {
+        "ex": "**Sit** down.",
+        "tr": "**Otur**."
+    },
+    "site": {
+        "ex": "Web **site**.",
+        "tr": "Web **sitesi**."
+    },
+    "situation": {
+        "ex": "Bad **situation**.",
+        "tr": "Kötü **durum**."
+    },
+    "size": {
+        "ex": "Large **size**.",
+        "tr": "Büyük **beden (boyut)**."
+    },
+    "skill": {
+        "ex": "New **skill**.",
+        "tr": "Yeni **beceri**."
+    },
+    "skin": {
+        "ex": "Soft **skin**.",
+        "tr": "Yumuşak **cilt**."
+    },
+    "skirt": {
+        "ex": "Short **skirt**.",
+        "tr": "Kısa **etek**."
+    },
+    "sky": {
+        "ex": "Blue **sky**.",
+        "tr": "Mavi **gökyüzü**."
+    },
+    "sleep": {
+        "ex": "Go to **sleep**.",
+        "tr": "**Uyumaya** git."
+    },
+    "slice": {
+        "ex": "**Slice** of bread.",
+        "tr": "Ekmek **dilimi**."
+    },
+    "slide": {
+        "ex": "Water **slide**.",
+        "tr": "Su **kaydırağı**."
+    },
+    "slight": {
+        "ex": "**Slight** change.",
+        "tr": "**Hafif** değişiklik."
+    },
+    "slightly": {
+        "ex": "**Slightly** better.",
+        "tr": "**Hafifçe** daha iyi."
+    },
+    "slip": {
+        "ex": "Don't **slip**.",
+        "tr": "**Kayma**."
+    },
+    "slow": {
+        "ex": "**Slow** down.",
+        "tr": "**Yavaşla**."
+    },
+    "slowly": {
+        "ex": "Speak **slowly**.",
+        "tr": "**Yavaşça** konuş."
+    },
+    "small": {
+        "ex": "**Small** box.",
+        "tr": "**Küçük** kutu."
+    },
+    "smart": {
+        "ex": "**Smart** phone.",
+        "tr": "**Akıllı** telefon."
+    },
+    "smash": {
+        "ex": "**Smash** the glass.",
+        "tr": "Camı **parçala**."
+    },
+    "smell": {
+        "ex": "Bad **smell**.",
+        "tr": "Kötü **koku**."
+    },
+    "smile": {
+        "ex": "Big **smile**.",
+        "tr": "Büyük **gülümseme**."
+    },
+    "smoke": {
+        "ex": "No **smoke**.",
+        "tr": "**Duman** yok."
+    },
+    "smoking": {
+        "ex": "No **smoking**.",
+        "tr": "**Sigara içmek** yasak."
+    },
+    "smooth": {
+        "ex": "**Smooth** skin.",
+        "tr": "**Pürüzsüz** cilt."
+    },
+    "snake": {
+        "ex": "Poisonous **snake**.",
+        "tr": "Zehirli **yılan**."
+    },
+    "snow": {
+        "ex": "White **snow**.",
+        "tr": "Beyaz **kar**."
+    },
+    "so": {
+        "ex": "**So** good.",
+        "tr": "**O kadar** (çok) iyi."
+    },
+    "soap": {
+        "ex": "Bar of **soap**.",
+        "tr": "**Sabun** kalıbı."
+    },
+    "social": {
+        "ex": "**Social** media.",
+        "tr": "**Sosyal** medya."
+    },
+    "society": {
+        "ex": "Modern **society**.",
+        "tr": "Modern **toplum**."
+    },
+    "sock": {
+        "ex": "Wool **sock**.",
+        "tr": "Yün **çorap**."
+    },
+    "soft": {
+        "ex": "**Soft** pillow.",
+        "tr": "**Yumuşak** yastık."
+    },
+    "software": {
+        "ex": "Computer **software**.",
+        "tr": "Bilgisayar **yazılımı**."
+    },
+    "soil": {
+        "ex": "Rich **soil**.",
+        "tr": "Zengin **toprak**."
+    },
+    "soldier": {
+        "ex": "Brave **soldier**.",
+        "tr": "Cesur **asker**."
+    },
+    "tab": {
+        "ex": "Open a **tab**.",
+        "tr": "Bir **sekme** aç."
+    },
+    "table": {
+        "ex": "Kitchen **table**.",
+        "tr": "Mutfak **masası**."
+    },
+    "tablet": {
+        "ex": "Take a **tablet**.",
+        "tr": "Bir **tablet** al."
+    },
+    "tackle": {
+        "ex": "**Tackle** the problem.",
+        "tr": "Sorunu **ele al**."
+    },
+    "tail": {
+        "ex": "Long **tail**.",
+        "tr": "Uzun **kuyruk**."
+    },
+    "take": {
+        "ex": "**Take** it.",
+        "tr": "Onu **al**."
+    },
+    "tale": {
+        "ex": "Fairy **tale**.",
+        "tr": "Peri **masalı**."
+    },
+    "talent": {
+        "ex": "Hidden **talent**.",
+        "tr": "Gizli **yetenek**."
+    },
+    "talk": {
+        "ex": "**Talk** to me.",
+        "tr": "Benimle **konuş**."
+    },
+    "tall": {
+        "ex": "**Tall** building.",
+        "tr": "**Yüksek** bina."
+    },
+    "tank": {
+        "ex": "Water **tank**.",
+        "tr": "Su **tankı**."
+    },
+    "tap": {
+        "ex": "Water **tap**.",
+        "tr": "Su **musluğu**."
+    },
+    "tape": {
+        "ex": "Sticky **tape**.",
+        "tr": "Yapışkan **bant**."
+    },
+    "target": {
+        "ex": "Hit the **target**.",
+        "tr": "Hedefi **vur**."
+    },
+    "task": {
+        "ex": "Difficult **task**.",
+        "tr": "Zor **görev**."
+    },
+    "taste": {
+        "ex": "Good **taste**.",
+        "tr": "İyi **tat**."
+    },
+    "tax": {
+        "ex": "Income **tax**.",
+        "tr": "Gelir **vergisi**."
+    },
+    "taxi": {
+        "ex": "Call a **taxi**.",
+        "tr": "Bir **taksi** çağır."
+    },
+    "tea": {
+        "ex": "Cup of **tea**.",
+        "tr": "Bir fincan **çay**."
+    },
+    "teach": {
+        "ex": "**Teach** English.",
+        "tr": "İngilizce **öğret**."
+    },
+    "teacher": {
+        "ex": "Math **teacher**.",
+        "tr": "Matematik **öğretmeni**."
+    },
+    "teaching": {
+        "ex": "**Teaching** methods.",
+        "tr": "**Öğretim** yöntemleri."
+    },
+    "team": {
+        "ex": "Football **team**.",
+        "tr": "Futbol **takımı**."
+    },
+    "tear": {
+        "ex": "Shed a **tear**.",
+        "tr": "Bir **gözyaşı** dök."
+    },
+    "technical": {
+        "ex": "**Technical** support.",
+        "tr": "**Teknik** destek."
+    },
+    "technology": {
+        "ex": "Modern **technology**.",
+        "tr": "Modern **teknoloji**."
+    },
+    "teenager": {
+        "ex": "Rebellious **teenager**.",
+        "tr": "Asi **genç**."
+    },
+    "transport": {
+        "ex": "Public **transport**.",
+        "tr": "Toplu **taşıma**."
+    },
+    "transportation": {
+        "ex": "Means of **transportation**.",
+        "tr": "**Ulaşım** araçları."
+    },
+    "trap": {
+        "ex": "Mouse **trap**.",
+        "tr": "Fare **kapanı**."
+    },
+    "trash": {
+        "ex": "Pick up **trash**.",
+        "tr": "**Çöpü** topla."
+    },
+    "travel": {
+        "ex": "**Travel** the world.",
+        "tr": "Dünyayı **gez**."
+    },
+    "tray": {
+        "ex": "Serving **tray**.",
+        "tr": "Servis **tepsisi**."
+    },
+    "treasure": {
+        "ex": "Buried **treasure**.",
+        "tr": "Gömülü **hazine**."
+    },
+    "treat": {
+        "ex": "**Treat** me well.",
+        "tr": "Bana iyi **davran**."
+    },
+    "treatment": {
+        "ex": "Medical **treatment**.",
+        "tr": "Tıbbi **tedavi**."
+    },
+    "tree": {
+        "ex": "Apple **tree**.",
+        "tr": "Elma **ağacı**."
+    },
+    "trend": {
+        "ex": "Fashion **trend**.",
+        "tr": "Moda **akımı**."
+    },
+    "trial": {
+        "ex": "Fair **trial**.",
+        "tr": "Adil **yargılama**."
+    },
+    "triangle": {
+        "ex": "Love **triangle**.",
+        "tr": "Aşk **üçgeni**."
+    },
+    "tribe": {
+        "ex": "Native **tribe**.",
+        "tr": "Yerli **kabilesi**."
+    },
+    "trick": {
+        "ex": "Magic **trick**.",
+        "tr": "Sihir **numarası**."
+    },
+    "trip": {
+        "ex": "Short **trip**.",
+        "tr": "Kısa **gezi**."
+    },
+    "troop": {
+        "ex": "Army **troops**.",
+        "tr": "Ordu **birlikleri**."
+    },
+    "trouble": {
+        "ex": "Big **trouble**.",
+        "tr": "Büyük **bela**."
+    },
+    "truck": {
+        "ex": "Fire **truck**.",
+        "tr": "İtfaiye **kamyonu**."
+    },
+    "true": {
+        "ex": "It's **true**.",
+        "tr": "Bu **doğru**."
+    },
+    "truly": {
+        "ex": "Yours **truly**.",
+        "tr": "Saygılarımla (**Gerçekten**)."
+    },
+    "trust": {
+        "ex": "**Trust** me.",
+        "tr": "Bana **güven**."
+    },
+    "truth": {
+        "ex": "Tell the **truth**.",
+        "tr": "**Gerçeği** söyle."
+    },
+    "try": {
+        "ex": "**Try** again.",
+        "tr": "Tekrar **dene**."
+    },
+    "tube": {
+        "ex": "Test **tube**.",
+        "tr": "Deney **tüpü**."
+    },
+    "tunnel": {
+        "ex": "Long **tunnel**.",
+        "tr": "Uzun **tünel**."
+    },
+    "turn": {
+        "ex": "**Turn** around.",
+        "tr": "Arkanı **dön**."
+    },
+    "TV": {
+        "ex": "Watch **TV**.",
+        "tr": "**TV** izle."
+    },
+    "twelve": {
+        "ex": "**Twelve** months.",
+        "tr": "**On iki** ay."
+    },
+    "twenty": {
+        "ex": "**Twenty** dollars.",
+        "tr": "**Yirmi** dolar."
+    },
+    "twice": {
+        "ex": "Think **twice**.",
+        "tr": "**İki kez** düşün."
+    },
+    "twin": {
+        "ex": "**Twin** brother.",
+        "tr": "**İkiz** erkek kardeş."
+    },
+    "two": {
+        "ex": "**Two** cats.",
+        "tr": "**İki** kedi."
+    },
+    "type": {
+        "ex": "Blood **type**.",
+        "tr": "Kan **grubu (tipi)**."
+    },
+    "typical": {
+        "ex": "**Typical** day.",
+        "tr": "**Sıradan (tipik)** gün."
+    }
+}

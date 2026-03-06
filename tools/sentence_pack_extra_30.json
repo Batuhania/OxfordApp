@@ -1,0 +1,370 @@
+{
+    "obey": {
+        "ex": "**Obey** the law.",
+        "tr": "Yasaya **uy**."
+    },
+    "object": {
+        "ex": "Small **object**.",
+        "tr": "Küçük **nesne**."
+    },
+    "objection": {
+        "ex": "No **objection**.",
+        "tr": "**İtiraz** yok."
+    },
+    "objective": {
+        "ex": "Main **objective**.",
+        "tr": "Ana **hedef**."
+    },
+    "obligation": {
+        "ex": "Legal **obligation**.",
+        "tr": "Yasal **zorunluluk**."
+    },
+    "observation": {
+        "ex": "Close **observation**.",
+        "tr": "Yakın **gözlem**."
+    },
+    "observe": {
+        "ex": "**Observe** nature.",
+        "tr": "Doğayı **gözlemle**."
+    },
+    "observer": {
+        "ex": "Silent **observer**.",
+        "tr": "Sessiz **gözlemci**."
+    },
+    "obtain": {
+        "ex": "**Obtain** information.",
+        "tr": "Bilgi **edin**."
+    },
+    "obvious": {
+        "ex": "**Obvious** choice.",
+        "tr": "**Apaçık** seçim."
+    },
+    "obviously": {
+        "ex": "**Obviously** wrong.",
+        "tr": "**Açıkça** yanlış."
+    },
+    "occasion": {
+        "ex": "Special **occasion**.",
+        "tr": "Özel **durum (vesile)**."
+    },
+    "occasional": {
+        "ex": "**Occasional** rain.",
+        "tr": "**Ara sıra** yağmur."
+    },
+    "occasionally": {
+        "ex": "Visit **occasionally**.",
+        "tr": "**Ara sıra** ziyaret et."
+    },
+    "occupancy": {
+        "ex": "Full **occupancy**.",
+        "tr": "Tam **doluluk**."
+    },
+    "occupation": {
+        "ex": "Choose an **occupation**.",
+        "tr": "Bir **meslek** seç."
+    },
+    "occupy": {
+        "ex": "**Occupy** space.",
+        "tr": "Alan **işgal et (kapla)**."
+    },
+    "occur": {
+        "ex": "Errors **occur**.",
+        "tr": "Hatalar **oluşur**."
+    },
+    "ocean": {
+        "ex": "Blue **ocean**.",
+        "tr": "Mavi **okyanus**."
+    },
+    "odd": {
+        "ex": "**Odd** number.",
+        "tr": "**Tek** sayı (veya garip)."
+    },
+    "odds": {
+        "ex": "Against the **odds**.",
+        "tr": "**İhtimallere** karşı."
+    },
+    "of": {
+        "ex": "Piece **of** cake.",
+        "tr": "Kek **parçası** (Çok kolay)."
+    },
+    "off": {
+        "ex": "Turn **off**.",
+        "tr": "**Kapat**."
+    },
+    "offense": {
+        "ex": "Serious **offense**.",
+        "tr": "Ciddi **suç**."
+    },
+    "offensive": {
+        "ex": "**Offensive** language.",
+        "tr": "**Saldırgan (hakaret içeren)** dil."
+    },
+    "offer": {
+        "ex": "Make an **offer**.",
+        "tr": "Bir **teklif** yap."
+    },
+    "office": {
+        "ex": "Post **office**.",
+        "tr": "Posta **ofisi (postane)**."
+    },
+    "officer": {
+        "ex": "Police **officer**.",
+        "tr": "Polis **memuru**."
+    },
+    "official": {
+        "ex": "**Official** website.",
+        "tr": "**Resmi** web sitesi."
+    },
+    "often": {
+        "ex": "I **often** swim.",
+        "tr": "**Sık sık** yüzerim."
+    },
+    "oh": {
+        "ex": "**Oh** no!",
+        "tr": "**Oh** hayır!"
+    },
+    "oil": {
+        "ex": "Olive **oil**.",
+        "tr": "Zeytin **yağı**."
+    },
+    "ok": {
+        "ex": "It's **ok**.",
+        "tr": "**Tamam**."
+    },
+    "old": {
+        "ex": "**Old** man.",
+        "tr": "**Yaşlı** adam."
+    },
+    "olive": {
+        "ex": "Black **olive**.",
+        "tr": "Siyah **zeytin**."
+    },
+    "olympic": {
+        "ex": "**Olympic** games.",
+        "tr": "**Olimpiyat** oyunları."
+    },
+    "on": {
+        "ex": "**On** the table.",
+        "tr": "Masanın **üzerinde**."
+    },
+    "once": {
+        "ex": "**Once** a week.",
+        "tr": "Haftada **bir kez**."
+    },
+    "one": {
+        "ex": "**One** apple.",
+        "tr": "**Bir** elma."
+    },
+    "onion": {
+        "ex": "Chop the **onion**.",
+        "tr": "**Soğanı** doğra."
+    },
+    "only": {
+        "ex": "**Only** you.",
+        "tr": "**Sadece** sen."
+    },
+    "open": {
+        "ex": "**Open** result.",
+        "tr": "**Açık** sonuç."
+    },
+    "opening": {
+        "ex": "Grand **opening**.",
+        "tr": "Büyük **açılış**."
+    },
+    "opera": {
+        "ex": "Watch an **opera**.",
+        "tr": "Bir **opera** izle."
+    },
+    "operate": {
+        "ex": "**Operate** machine.",
+        "tr": "Makineyi **çalıştır**."
+    },
+    "operation": {
+        "ex": "Rescue **operation**.",
+        "tr": "Kurtarma **operasyonu**."
+    },
+    "operator": {
+        "ex": "Machine **operator**.",
+        "tr": "Makine **operatörü**."
+    },
+    "opinion": {
+        "ex": "My **opinion**.",
+        "tr": "Benim **fikrim**."
+    },
+    "opponent": {
+        "ex": "Strong **opponent**.",
+        "tr": "Güçlü **rakip**."
+    },
+    "opportunity": {
+        "ex": "Missed **opportunity**.",
+        "tr": "Kaçırılan **fırsat**."
+    },
+    "oppose": {
+        "ex": "**Oppose** the war.",
+        "tr": "Savaşa **karşı çık**."
+    },
+    "opposite": {
+        "ex": "**Opposite** side.",
+        "tr": "**Karşı** taraf."
+    },
+    "opposition": {
+        "ex": "Political **opposition**.",
+        "tr": "Siyasi **muhalefet**."
+    },
+    "optimist": {
+        "ex": "Be an **optimist**.",
+        "tr": "Bir **iyimser** ol."
+    },
+    "option": {
+        "ex": "Best **option**.",
+        "tr": "En iyi **seçenek**."
+    },
+    "or": {
+        "ex": "Tea **or** coffee?",
+        "tr": "Çay **veya** kahve?"
+    },
+    "orange": {
+        "ex": "**Orange** juice.",
+        "tr": "**Portakal** suyu."
+    },
+    "orchestra": {
+        "ex": "Symphony **orchestra**.",
+        "tr": "Senfoni **orkestrası**."
+    },
+    "order": {
+        "ex": "Out of **order**.",
+        "tr": "Hizmet **dışı (arızalı)**."
+    },
+    "ordinary": {
+        "ex": "**Ordinary** people.",
+        "tr": "**Sıradan** insanlar."
+    },
+    "organ": {
+        "ex": "Vital **organs**.",
+        "tr": "Hayati **organlar**."
+    },
+    "organic": {
+        "ex": "**Organic** food.",
+        "tr": "**Organik** gıda."
+    },
+    "organization": {
+        "ex": "Non-profit **organization**.",
+        "tr": "Kâr amacı gütmeyen **organizasyon**."
+    },
+    "organize": {
+        "ex": "**Organize** a meeting.",
+        "tr": "Bir toplantı **organize et**."
+    },
+    "organized": {
+        "ex": "Well **organized**.",
+        "tr": "İyi **organize edilmiş**."
+    },
+    "origin": {
+        "ex": "Country of **origin**.",
+        "tr": "**Menşei** (köken) ülke."
+    },
+    "original": {
+        "ex": "**Original** idea.",
+        "tr": "**Orijinal** fikir."
+    },
+    "originally": {
+        "ex": "**Originally** planned.",
+        "tr": "**Başlangıçta** planlanan."
+    },
+    "other": {
+        "ex": "**Other** side.",
+        "tr": "**Diğer** taraf."
+    },
+    "otherwise": {
+        "ex": "Do it, **otherwise** leave.",
+        "tr": "Yap, **aksi takdirde** git."
+    },
+    "ought": {
+        "ex": "You **ought** to go.",
+        "tr": "Gitsen **iyi edersin (melisin)**."
+    },
+    "our": {
+        "ex": "**Our** house.",
+        "tr": "**Bizim** evimiz."
+    },
+    "out": {
+        "ex": "Go **out**.",
+        "tr": "**Dışarı** çık."
+    },
+    "outcome": {
+        "ex": "Final **outcome**.",
+        "tr": "Nihai **sonuç**."
+    },
+    "outdoor": {
+        "ex": "**Outdoor** activities.",
+        "tr": "**Açık hava** aktiviteleri."
+    },
+    "outer": {
+        "ex": "**Outer** space.",
+        "tr": "**Dış** uzay."
+    },
+    "outlet": {
+        "ex": "Power **outlet**.",
+        "tr": "Güç **prizi**."
+    },
+    "outline": {
+        "ex": "**Outline** the plan.",
+        "tr": "Planın **ana hatlarını çiz**."
+    },
+    "output": {
+        "ex": "High **output**.",
+        "tr": "Yüksek **çıktı**."
+    },
+    "outside": {
+        "ex": "Wait **outside**.",
+        "tr": "**Dışarıda** bekle."
+    },
+    "outstanding": {
+        "ex": "**Outstanding** performance.",
+        "tr": "**Olağanüstü** performans."
+    },
+    "oven": {
+        "ex": "Hot **oven**.",
+        "tr": "Sıcak **fırın**."
+    },
+    "over": {
+        "ex": "Game **over**.",
+        "tr": "Oyun **bitti**."
+    },
+    "overall": {
+        "ex": "**Overall** effect.",
+        "tr": "**Genel** etki."
+    },
+    "overcome": {
+        "ex": "**Overcome** fear.",
+        "tr": "Korkuyu **yen**."
+    },
+    "overlook": {
+        "ex": "**Overlook** the mistake.",
+        "tr": "Hatayı **görmezden gel**."
+    },
+    "overseas": {
+        "ex": "Travel **overseas**.",
+        "tr": "**Denizaşırı** (yurt dışına) seyahat et."
+    },
+    "owe": {
+        "ex": "I **owe** you.",
+        "tr": "Sana **borçluyum**."
+    },
+    "own": {
+        "ex": "My **own** car.",
+        "tr": "Kendi **kendi** arabam."
+    },
+    "owner": {
+        "ex": "Business **owner**.",
+        "tr": "İş **sahibi**."
+    },
+    "ownership": {
+        "ex": "Private **ownership**.",
+        "tr": "Özel **mülkiyet**."
+    },
+    "oxygen": {
+        "ex": "Need **oxygen**.",
+        "tr": "**Oksijene** ihtiyaç var."
+    }
+}

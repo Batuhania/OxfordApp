@@ -1,0 +1,202 @@
+{
+    "coverage": {
+        "ex": "Insurance **coverage**.",
+        "tr": "Sigorta **kapsamı**."
+    },
+    "cow": {
+        "ex": "Dairy **cow**.",
+        "tr": "Süt **ineği**."
+    },
+    "crack": {
+        "ex": "**Crack** in the wall.",
+        "tr": "Duvardaki **çatlak**."
+    },
+    "craft": {
+        "ex": "Arts and **crafts**.",
+        "tr": "Sanat ve **el işleri**."
+    },
+    "crash": {
+        "ex": "Car **crash**.",
+        "tr": "Araba **kazası**."
+    },
+    "crawl": {
+        "ex": "Baby **crawls**.",
+        "tr": "Bebek **emekliyor**."
+    },
+    "crazy": {
+        "ex": "That's **crazy**!",
+        "tr": "Bu **çılgınca**!"
+    },
+    "cream": {
+        "ex": "Ice **cream**.",
+        "tr": "Dondurma (**krema**)."
+    },
+    "create": {
+        "ex": "**Create** art.",
+        "tr": "Sanat **yarat**."
+    },
+    "creation": {
+        "ex": "New **creation**.",
+        "tr": "Yeni **yaratım**."
+    },
+    "creative": {
+        "ex": "Very **creative**.",
+        "tr": "Çok **yaratıcı**."
+    },
+    "creativity": {
+        "ex": "Boost **creativity**.",
+        "tr": "**Yaratıcılığı** artır."
+    },
+    "creature": {
+        "ex": "Strange **creature**.",
+        "tr": "Garip **yaratık**."
+    },
+    "credit": {
+        "ex": "Take **credit**.",
+        "tr": "**Krediyi** al."
+    },
+    "credibility": {
+        "ex": "Lose **credibility**.",
+        "tr": "**Güvenilirliğini** kaybet."
+    },
+    "creek": {
+        "ex": "Small **creek**.",
+        "tr": "Küçük **dere**."
+    },
+    "crew": {
+        "ex": "Film **crew**.",
+        "tr": "Film **ekibi**."
+    },
+    "cricket": {
+        "ex": "Play **cricket**.",
+        "tr": "**Kriket** oyna."
+    },
+    "crime": {
+        "ex": "Serious **crime**.",
+        "tr": "Ciddi **suç**."
+    },
+    "criminal": {
+        "ex": "**Criminal** record.",
+        "tr": "**Sabıka** kaydı."
+    },
+    "crisis": {
+        "ex": "Economic **crisis**.",
+        "tr": "Ekonomik **kriz**."
+    },
+    "crisp": {
+        "ex": "**Crisp** morning.",
+        "tr": "**Serin** sabah."
+    },
+    "criterion": {
+        "ex": "Selection **criteria**.",
+        "tr": "Seçim **kriterleri**."
+    },
+    "critic": {
+        "ex": "Film **critic**.",
+        "tr": "Film **eleştirmeni**."
+    },
+    "critical": {
+        "ex": "**Critical** thinking.",
+        "tr": "**Eleştirel** düşünce."
+    },
+    "criticism": {
+        "ex": "Constructive **criticism**.",
+        "tr": "Yapıcı **eleştiri**."
+    },
+    "criticize": {
+        "ex": "Don't **criticize**.",
+        "tr": "**Eleştirme**."
+    },
+    "crop": {
+        "ex": "**Crop** harvest.",
+        "tr": "**Ürün** hasadı."
+    },
+    "cross": {
+        "ex": "**Cross** the street.",
+        "tr": "Caddeden **karşıya geç**."
+    },
+    "crossing": {
+        "ex": "Pedestrian **crossing**.",
+        "tr": "Yaya **geçidi**."
+    },
+    "crowd": {
+        "ex": "Large **crowd**.",
+        "tr": "Büyük **kalabalık**."
+    },
+    "crowded": {
+        "ex": "Very **crowded**.",
+        "tr": "Çok **kalabalık**."
+    },
+    "crown": {
+        "ex": "King's **crown**.",
+        "tr": "Kralın **tacı**."
+    },
+    "crucial": {
+        "ex": "**Crucial** decision.",
+        "tr": "**Kritik** karar."
+    },
+    "cruel": {
+        "ex": "**Cruel** treatment.",
+        "tr": "**Zalimce** muamele."
+    },
+    "cruise": {
+        "ex": "Caribbean **cruise**.",
+        "tr": "Karayip **turu**."
+    },
+    "crush": {
+        "ex": "**Crush** the can.",
+        "tr": "Kutuyu **ez**."
+    },
+    "cry": {
+        "ex": "Don't **cry**.",
+        "tr": "**Ağlama**."
+    },
+    "crystal": {
+        "ex": "**Crystal** clear.",
+        "tr": "**Kristal** netliğinde."
+    },
+    "cube": {
+        "ex": "Ice **cube**.",
+        "tr": "Buz **küpü**."
+    },
+    "cuisine": {
+        "ex": "Italian **cuisine**.",
+        "tr": "İtalyan **mutfağı**."
+    },
+    "cult": {
+        "ex": "**Cult** classic.",
+        "tr": "**Kült** klasik."
+    },
+    "cultural": {
+        "ex": "**Cultural** heritage.",
+        "tr": "**Kültürel** miras."
+    },
+    "culture": {
+        "ex": "Pop **culture**.",
+        "tr": "Pop **kültürü**."
+    },
+    "cup": {
+        "ex": "Coffee **cup**.",
+        "tr": "Kahve **fincanı**."
+    },
+    "cupboard": {
+        "ex": "Kitchen **cupboard**.",
+        "tr": "Mutfak **dolabı**."
+    },
+    "cure": {
+        "ex": "Find a **cure**.",
+        "tr": "Bir **tedavi** bul."
+    },
+    "curiosity": {
+        "ex": "Natural **curiosity**.",
+        "tr": "Doğal **merak**."
+    },
+    "curious": {
+        "ex": "Very **curious**.",
+        "tr": "Çok **meraklı**."
+    },
+    "currency": {
+        "ex": "Foreign **currency**.",
+        "tr": "Yabancı **para birimi**."
+    }
+}

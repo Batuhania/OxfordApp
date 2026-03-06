@@ -1,0 +1,290 @@
+{
+    "fabric": {
+        "ex": "Cotton **fabric**.",
+        "tr": "Pamuklu **kumaş**."
+    },
+    "face": {
+        "ex": "Wash your **face**.",
+        "tr": "**Yüzünü** yıka."
+    },
+    "facility": {
+        "ex": "Sports **facility**.",
+        "tr": "Spor **tesisi**."
+    },
+    "fact": {
+        "ex": "Matter of **fact**.",
+        "tr": "**Gerçek** şu ki."
+    },
+    "factor": {
+        "ex": "Key **factor**.",
+        "tr": "Temel **faktör**."
+    },
+    "factory": {
+        "ex": "Car **factory**.",
+        "tr": "Araba **fabrikası**."
+    },
+    "fade": {
+        "ex": "Colors **fade**.",
+        "tr": "Renkler **solar**."
+    },
+    "fail": {
+        "ex": "**Fail** the exam.",
+        "tr": "Sınavdan **kal** (başarısız ol)."
+    },
+    "failure": {
+        "ex": "System **failure**.",
+        "tr": "Sistem **hatası/arızası**."
+    },
+    "faint": {
+        "ex": "**Faint** smell.",
+        "tr": "**Hafif** koku."
+    },
+    "fair": {
+        "ex": "It's not **fair**.",
+        "tr": "Bu **adil** değil."
+    },
+    "faith": {
+        "ex": "Have **faith**.",
+        "tr": "**İnançlı** ol (inancın olsun)."
+    },
+    "fake": {
+        "ex": "**Fake** news.",
+        "tr": "**Sahte** haber."
+    },
+    "fall": {
+        "ex": "**Fall** down.",
+        "tr": "**Düşmek**."
+    },
+    "false": {
+        "ex": "**False** alarm.",
+        "tr": "**Yanlış** alarm."
+    },
+    "fame": {
+        "ex": "Money and **fame**.",
+        "tr": "Para ve **şöhret**."
+    },
+    "familiar": {
+        "ex": "**Familiar** face.",
+        "tr": "**Tanıdık** yüz."
+    },
+    "family": {
+        "ex": "Big **family**.",
+        "tr": "Büyük **aile**."
+    },
+    "famous": {
+        "ex": "**Famous** singer.",
+        "tr": "**Ünlü** şarkıcı."
+    },
+    "fan": {
+        "ex": "Football **fan**.",
+        "tr": "Futbol **hayranı**."
+    },
+    "fancy": {
+        "ex": "**Fancy** dress.",
+        "tr": "**Süslü** elbise."
+    },
+    "far": {
+        "ex": "How **far**?",
+        "tr": "Ne kadar **uzak**?"
+    },
+    "farm": {
+        "ex": "Working on a **farm**.",
+        "tr": "**Çiftlikte** çalışıyor."
+    },
+    "farmer": {
+        "ex": "Dairy **farmer**.",
+        "tr": "Süt **çiftçisi**."
+    },
+    "farming": {
+        "ex": "Organic **farming**.",
+        "tr": "Organik **tarım**."
+    },
+    "fashion": {
+        "ex": "Latest **fashion**.",
+        "tr": "Son **moda**."
+    },
+    "fast": {
+        "ex": "Run **fast**.",
+        "tr": "**Hızlı** koş."
+    },
+    "fat": {
+        "ex": "**Fat** cat.",
+        "tr": "**Şişman** kedi."
+    },
+    "fate": {
+        "ex": "Twist of **fate**.",
+        "tr": "**Kaderin** cilvesi."
+    },
+    "father": {
+        "ex": "My **father**.",
+        "tr": "Benim **babam**."
+    },
+    "fault": {
+        "ex": "It's my **fault**.",
+        "tr": "Benim **hatam**."
+    },
+    "favor": {
+        "ex": "Do me a **favor**.",
+        "tr": "Bana bir **iyilik** yap."
+    },
+    "favorite": {
+        "ex": "**Favorite** color.",
+        "tr": "**Favori** renk."
+    },
+    "fear": {
+        "ex": "No **fear**.",
+        "tr": "**Korku** yok."
+    },
+    "feather": {
+        "ex": "Light as a **feather**.",
+        "tr": "**Tüy** gibi hafif."
+    },
+    "feature": {
+        "ex": "Main **feature**.",
+        "tr": "Ana **özellik**."
+    },
+    "federal": {
+        "ex": "**Federal** government.",
+        "tr": "**Federal** hükümet."
+    },
+    "fee": {
+        "ex": "Entrance **fee**.",
+        "tr": "Giriş **ücreti**."
+    },
+    "feed": {
+        "ex": "**Feed** the dog.",
+        "tr": "Köpeği **besle**."
+    },
+    "feel": {
+        "ex": "I **feel** good.",
+        "tr": "İyi **hissediyorum**."
+    },
+    "feeling": {
+        "ex": "Bad **feeling**.",
+        "tr": "Kötü **his**."
+    },
+    "fellow": {
+        "ex": "**Fellow** citizens.",
+        "tr": "**Vatandaş** arkadaşlar."
+    },
+    "female": {
+        "ex": "**Female** voice.",
+        "tr": "**Kadın** sesi."
+    },
+    "fence": {
+        "ex": "White **fence**.",
+        "tr": "Beyaz **çit**."
+    },
+    "festival": {
+        "ex": "Music **festival**.",
+        "tr": "Müzik **festivali**."
+    },
+    "fever": {
+        "ex": "High **fever**.",
+        "tr": "Yüksek **ateş**."
+    },
+    "few": {
+        "ex": "A **few** minutes.",
+        "tr": "**Birkaç** dakika."
+    },
+    "fiber": {
+        "ex": "**Fiber** optic.",
+        "tr": "**Fiber** optik."
+    },
+    "fiction": {
+        "ex": "Science **fiction**.",
+        "tr": "Bilim **kurgu**."
+    },
+    "field": {
+        "ex": "Football **field**.",
+        "tr": "Futbol **sahası**."
+    },
+    "fierce": {
+        "ex": "**Fierce** competition.",
+        "tr": "**Şiddetli** rekabet."
+    },
+    "fight": {
+        "ex": "**Fight** for rights.",
+        "tr": "Haklar için **savaş**."
+    },
+    "figure": {
+        "ex": "Public **figure**.",
+        "tr": "Kamuya mal olmuş **kişi** (figür)."
+    },
+    "file": {
+        "ex": "Open the **file**.",
+        "tr": "**Dosyayı** aç."
+    },
+    "fill": {
+        "ex": "**Fill** the glass.",
+        "tr": "Bardağı **doldur**."
+    },
+    "film": {
+        "ex": "Action **film**.",
+        "tr": "Aksiyon **filmi**."
+    },
+    "filter": {
+        "ex": "Coffee **filter**.",
+        "tr": "Kahve **filtresi**."
+    },
+    "final": {
+        "ex": "**Final** decision.",
+        "tr": "**Son** karar."
+    },
+    "finally": {
+        "ex": "**Finally** home.",
+        "tr": "**Sonunda** evde."
+    },
+    "finance": {
+        "ex": "Personal **finance**.",
+        "tr": "Kişisel **finans**."
+    },
+    "financial": {
+        "ex": "**Financial** crisis.",
+        "tr": "**Finansal** kriz."
+    },
+    "find": {
+        "ex": "**Find** a job.",
+        "tr": "Bir iş **bul**."
+    },
+    "fine": {
+        "ex": "I am **fine**.",
+        "tr": "**İyiyim**."
+    },
+    "finger": {
+        "ex": "Ring **finger**.",
+        "tr": "Yüzük **parmağı**."
+    },
+    "finish": {
+        "ex": "**Finish** the work.",
+        "tr": "İşi **bitir**."
+    },
+    "fire": {
+        "ex": "**Fire** alarm.",
+        "tr": "Yangın **alarmı**."
+    },
+    "firm": {
+        "ex": "Law **firm**.",
+        "tr": "Hukuk **firması**."
+    },
+    "first": {
+        "ex": "**First** place.",
+        "tr": "**Birinci** sıra."
+    },
+    "fish": {
+        "ex": "Fresh **fish**.",
+        "tr": "Taze **balık**."
+    },
+    "fit": {
+        "ex": "Does it **fit**?",
+        "tr": "**Uyuyor** mu?"
+    },
+    "fix": {
+        "ex": "**Fix** the car.",
+        "tr": "Arabayı **tamir et**."
+    },
+    "flag": {
+        "ex": "National **flag**.",
+        "tr": "Ulusal **bayrak**."
+    }
+}

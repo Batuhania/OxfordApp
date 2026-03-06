@@ -1,0 +1,242 @@
+{
+    "enemy": {
+        "ex": "Public **enemy**.",
+        "tr": "Halk **düşmanı**."
+    },
+    "energy": {
+        "ex": "Solar **energy**.",
+        "tr": "Güneş **enerjisi**."
+    },
+    "enforce": {
+        "ex": "**Enforce** the law.",
+        "tr": "Yasayı **uygula**."
+    },
+    "engage": {
+        "ex": "**Engage** in conversation.",
+        "tr": "Sohbete **dahil ol**."
+    },
+    "engine": {
+        "ex": "Car **engine**.",
+        "tr": "Araba **motoru**."
+    },
+    "engineer": {
+        "ex": "Civil **engineer**.",
+        "tr": "İnşaat **mühendisi**."
+    },
+    "engineering": {
+        "ex": "Software **engineering**.",
+        "tr": "Yazılım **mühendisliği**."
+    },
+    "enhance": {
+        "ex": "**Enhance** performance.",
+        "tr": "Performansı **artır**."
+    },
+    "enjoy": {
+        "ex": "**Enjoy** your meal.",
+        "tr": "Yemeğinin **tadını çıkar**."
+    },
+    "enormous": {
+        "ex": "**Enormous** house.",
+        "tr": "**Kocaman** ev."
+    },
+    "enough": {
+        "ex": "Good **enough**.",
+        "tr": "Yeterince **iyi**."
+    },
+    "ensure": {
+        "ex": "**Ensure** safety.",
+        "tr": "Güvenliği **sağla**."
+    },
+    "enter": {
+        "ex": "**Enter** the room.",
+        "tr": "Odaya **gir**."
+    },
+    "enterprise": {
+        "ex": "Private **enterprise**.",
+        "tr": "Özel **girişim**."
+    },
+    "entertain": {
+        "ex": "**Entertain** guests.",
+        "tr": "Misafirleri **eğlendir/ağırla**."
+    },
+    "entertainment": {
+        "ex": "Live **entertainment**.",
+        "tr": "Canlı **eğlence**."
+    },
+    "enthusiasm": {
+        "ex": "Great **enthusiasm**.",
+        "tr": "Büyük **coşku**."
+    },
+    "enthusiastic": {
+        "ex": "**Enthusiastic** fan.",
+        "tr": "**Hevesli** hayran."
+    },
+    "entire": {
+        "ex": "**Entire** world.",
+        "tr": "**Tüm** dünya."
+    },
+    "entrance": {
+        "ex": "Main **entrance**.",
+        "tr": "Ana **giriş**."
+    },
+    "entry": {
+        "ex": "No **entry**.",
+        "tr": "**Giriş** yok."
+    },
+    "envelope": {
+        "ex": "Open the **envelope**.",
+        "tr": "**Zarfı** aç."
+    },
+    "environment": {
+        "ex": "Protect the **environment**.",
+        "tr": "**Çevreyi** koru."
+    },
+    "environmental": {
+        "ex": "**Environmental** issues.",
+        "tr": "**Çevresel** sorunlar."
+    },
+    "episode": {
+        "ex": "Next **episode**.",
+        "tr": "Gelecek **bölüm**."
+    },
+    "equal": {
+        "ex": "**Equal** rights.",
+        "tr": "**Eşit** haklar."
+    },
+    "equality": {
+        "ex": "Gender **equality**.",
+        "tr": "Cinsiyet **eşitliği**."
+    },
+    "equipment": {
+        "ex": "Sports **equipment**.",
+        "tr": "Spor **ekipmanı**."
+    },
+    "era": {
+        "ex": "Victorian **era**.",
+        "tr": "Viktorya **dönemi**."
+    },
+    "error": {
+        "ex": "System **error**.",
+        "tr": "Sistem **hatası**."
+    },
+    "escape": {
+        "ex": "**Escape** route.",
+        "tr": "**Kaçış** yolu."
+    },
+    "especially": {
+        "ex": "**Especially** true.",
+        "tr": "**Özellikle** doğru."
+    },
+    "essay": {
+        "ex": "Write an **essay**.",
+        "tr": "Bir **makale (deneme)** yaz."
+    },
+    "essential": {
+        "ex": "**Essential** oils.",
+        "tr": "**Esansiyel/gerekli** yağlar."
+    },
+    "establish": {
+        "ex": "**Establish** a company.",
+        "tr": "Bir şirket **kur**."
+    },
+    "estate": {
+        "ex": "Real **estate**.",
+        "tr": "Gayrimenkul (**Emlak**)."
+    },
+    "estimate": {
+        "ex": "Rough **estimate**.",
+        "tr": "Kaba **tahmin**."
+    },
+    "ethical": {
+        "ex": "**Ethical** behavior.",
+        "tr": "**Etik** davranış."
+    },
+    "ethnic": {
+        "ex": "**Ethnic** group.",
+        "tr": "**Etnik** grup."
+    },
+    "evaluate": {
+        "ex": "**Evaluate** results.",
+        "tr": "Sonuçları **değerlendir**."
+    },
+    "even": {
+        "ex": "**Even** better.",
+        "tr": "**Daha da** iyi."
+    },
+    "evening": {
+        "ex": "Good **evening**.",
+        "tr": "İyi **akşamlar**."
+    },
+    "event": {
+        "ex": "Social **event**.",
+        "tr": "Sosyal **etkinlik**."
+    },
+    "eventually": {
+        "ex": "**Eventually** died.",
+        "tr": "**Sonunda** öldü."
+    },
+    "ever": {
+        "ex": "Best **ever**.",
+        "tr": "**Gelmiş geçmiş** en iyi."
+    },
+    "every": {
+        "ex": "**Every** day.",
+        "tr": "**Her** gün."
+    },
+    "everyone": {
+        "ex": "**Everyone** knows.",
+        "tr": "**Herkes** bilir."
+    },
+    "everything": {
+        "ex": "**Everything** is fine.",
+        "tr": "**Her şey** yolunda."
+    },
+    "evidence": {
+        "ex": "Hard **evidence**.",
+        "tr": "Kesin **kanıt**."
+    },
+    "evil": {
+        "ex": "**Evil** spirit.",
+        "tr": "**Kötü** ruh."
+    },
+    "evolution": {
+        "ex": "Human **evolution**.",
+        "tr": "İnsan **evrimi**."
+    },
+    "exact": {
+        "ex": "**Exact** time.",
+        "tr": "**Tam** zaman."
+    },
+    "exactly": {
+        "ex": "**Exactly** right.",
+        "tr": "**Tamamen** doğru."
+    },
+    "exam": {
+        "ex": "Final **exam**.",
+        "tr": "Final **sınavı**."
+    },
+    "examination": {
+        "ex": "Medical **examination**.",
+        "tr": "Tıbbi **muayene**."
+    },
+    "examine": {
+        "ex": "**Examine** carefully.",
+        "tr": "Dikkatlice **incele**."
+    },
+    "example": {
+        "ex": "For **example**.",
+        "tr": "**Örneğin**."
+    },
+    "exceed": {
+        "ex": "**Exceed** expectations.",
+        "tr": "Beklentileri **aş**."
+    },
+    "excellent": {
+        "ex": "**Excellent** job.",
+        "tr": "**Mükemmel** iş."
+    },
+    "except": {
+        "ex": "Everyone **except** me.",
+        "tr": "Ben **hariç** herkes."
+    }
+}

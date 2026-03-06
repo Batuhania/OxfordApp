@@ -1,0 +1,202 @@
+{
+    "defensive": {
+        "ex": "**Defensive** strategy.",
+        "tr": "**Savunma** stratejisi."
+    },
+    "deficit": {
+        "ex": "Budget **deficit**.",
+        "tr": "Bütçe **açığı**."
+    },
+    "definitely": {
+        "ex": "**Definitely** yes.",
+        "tr": "**Kesinlikle** evet."
+    },
+    "definition": {
+        "ex": "Clear **definition**.",
+        "tr": "Net **tanım**."
+    },
+    "delay": {
+        "ex": "Without **delay**.",
+        "tr": "**Gecikme** olmadan."
+    },
+    "delegate": {
+        "ex": "**Delegate** tasks.",
+        "tr": "Görevleri **devret**."
+    },
+    "delegation": {
+        "ex": "Chinese **delegation**.",
+        "tr": "Çin **heyeti**."
+    },
+    "delete": {
+        "ex": "**Delete** the file.",
+        "tr": "Dosyayı **sil**."
+    },
+    "deliberate": {
+        "ex": "**Deliberate** action.",
+        "tr": "**Kasıtlı** eylem."
+    },
+    "deliberately": {
+        "ex": "**Deliberately** done.",
+        "tr": "**Kasten** yapıldı."
+    },
+    "delicate": {
+        "ex": "**Delicate** matter.",
+        "tr": "**Hassas** konu."
+    },
+    "delight": {
+        "ex": "Pure **delight**.",
+        "tr": "Saf **zevk**."
+    },
+    "delighted": {
+        "ex": "**Delighted** to meet you.",
+        "tr": "Tanıştığıma **memnun oldum**."
+    },
+    "democracy": {
+        "ex": "Modern **democracy**.",
+        "tr": "Modern **demokrasi**."
+    },
+    "democrat": {
+        "ex": "**Democrat** party.",
+        "tr": "**Demokrat** parti."
+    },
+    "democratic": {
+        "ex": "**Democratic** process.",
+        "tr": "**Demokratik** süreç."
+    },
+    "demographic": {
+        "ex": "**Demographic** data.",
+        "tr": "**Demografik** veri."
+    },
+    "demonstrate": {
+        "ex": "**Demonstrate** skills.",
+        "tr": "Yetenekleri **göster**."
+    },
+    "demonstration": {
+        "ex": "Street **demonstration**.",
+        "tr": "Sokak **gösterisi**."
+    },
+    "denial": {
+        "ex": "Complete **denial**.",
+        "tr": "Tam **inkar**."
+    },
+    "dense": {
+        "ex": "**Dense** forest.",
+        "tr": "**Yoğun** orman."
+    },
+    "density": {
+        "ex": "Population **density**.",
+        "tr": "Nüfus **yoğunluğu**."
+    },
+    "dental": {
+        "ex": "**Dental** care.",
+        "tr": "**Diş** bakımı."
+    },
+    "depart": {
+        "ex": "**Depart** at noon.",
+        "tr": "Öğlen **hareket et**."
+    },
+    "departure": {
+        "ex": "**Departure** time.",
+        "tr": "**Kalkış** saati."
+    },
+    "depend": {
+        "ex": "**Depends** on you.",
+        "tr": "Sana **bağlı**."
+    },
+    "dependence": {
+        "ex": "Drug **dependence**.",
+        "tr": "Uyuşturucu **bağımlılığı**."
+    },
+    "dependent": {
+        "ex": "**Dependent** variable.",
+        "tr": "**Bağımlı** değişken."
+    },
+    "depict": {
+        "ex": "**Depicts** life.",
+        "tr": "Hayatı **tasvir eder**."
+    },
+    "deploy": {
+        "ex": "**Deploy** troops.",
+        "tr": "Askerleri **konuşlandır**."
+    },
+    "deployment": {
+        "ex": "Military **deployment**.",
+        "tr": "Askeri **konuşlandırma**."
+    },
+    "deposit": {
+        "ex": "Bank **deposit**.",
+        "tr": "Banka **depozito**."
+    },
+    "depressed": {
+        "ex": "Feeling **depressed**.",
+        "tr": "**Depresif** hissediyorum."
+    },
+    "depression": {
+        "ex": "Economic **depression**.",
+        "tr": "Ekonomik **bunalım**."
+    },
+    "depth": {
+        "ex": "In **depth**.",
+        "tr": "**Derinlemesine**."
+    },
+    "deputy": {
+        "ex": "**Deputy** director.",
+        "tr": "**Müdür yardımcısı**."
+    },
+    "derive": {
+        "ex": "**Derived** from Latin.",
+        "tr": "Latinceden **türetilmiş**."
+    },
+    "descend": {
+        "ex": "**Descend** the stairs.",
+        "tr": "Merdivenden **in**."
+    },
+    "descent": {
+        "ex": "Steep **descent**.",
+        "tr": "Dik **iniş**."
+    },
+    "description": {
+        "ex": "Job **description**.",
+        "tr": "İş **tanımı**."
+    },
+    "desert": {
+        "ex": "Sahara **Desert**.",
+        "tr": "Sahra **Çölü**."
+    },
+    "deserve": {
+        "ex": "You **deserve** it.",
+        "tr": "Bunu **hak ediyorsun**."
+    },
+    "designer": {
+        "ex": "Fashion **designer**.",
+        "tr": "Moda **tasarımcısı**."
+    },
+    "desirable": {
+        "ex": "Most **desirable**.",
+        "tr": "En **arzu edilen**."
+    },
+    "desire": {
+        "ex": "Strong **desire**.",
+        "tr": "Güçlü **arzu**."
+    },
+    "desktop": {
+        "ex": "**Desktop** computer.",
+        "tr": "**Masaüstü** bilgisayar."
+    },
+    "desperate": {
+        "ex": "**Desperate** need.",
+        "tr": "**Çaresiz** ihtiyaç."
+    },
+    "desperately": {
+        "ex": "**Desperately** needed.",
+        "tr": "**Acilen** gerekli."
+    },
+    "despite": {
+        "ex": "**Despite** the rain.",
+        "tr": "Yağmura **rağmen**."
+    },
+    "destination": {
+        "ex": "Final **destination**.",
+        "tr": "Son **varış noktası**."
+    }
+}

@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#0f0f11">
+    <meta name="description"
+        content="Master Oxford 3000/5000 English vocabulary with Spaced Repetition (SRS) and Gamification. Study English smartly.">
+    <meta property="og:title" content="Oxford Vocabulary Mastery">
+    <meta property="og:description" content="Master English Vocabulary. Gamified. Effective. Free.">
+    <meta property="og:image" content="https://cdn-icons-png.flaticon.com/512/3409/3409587.png">
+    <title>Oxford Mastery V14.2 - Perfect Flow</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/3409/3409587.png">
+    <link rel="stylesheet" href="css/style.css?v=15.0">
+</head>
+
+<body>
+
+    <!-- Skip to content for accessibility -->
+    <a href="#grid" class="skip-link" tabindex="0">İçeriğe atla</a>
+
+    <canvas id="confetti-canvas"></canvas>
+
+    <div id="loadingScreen" class="loading-screen">
+        <div class="spinner"></div>
+        <div style="font-size:0.9rem; color:#888; font-weight:500">Sözlük Yükleniyor...</div>
+    </div>
+    <div class="toast" id="toast"></div>
+
+    <!-- ONBOARDING OVERLAY -->
+    <div class="overlay onboarding-overlay" id="onboardingOverlay">
+        <div class="onboarding-container">
+            <!-- Step 1: Welcome -->
+            <div class="onboarding-step active" id="onboardingStep1">
+                <div class="onboarding-icon">📚</div>
+                <h1 class="onboarding-title">Oxford Mastery'ye<br>Hoş Geldin!</h1>
+                <p class="onboarding-desc">3000+ kelimeyi oyunlaştırılmış yöntemlerle öğren. Her gün biraz İngilizce,
+                    büyük farklar yaratır.</p>
+                <button class="btn btn-primary onboarding-btn" onclick="Onboarding.nextStep(1)">Başlayalım! 🚀</button>
+            </div>
+
+            <!-- Step 2: Goal Selection -->
+            <div class="onboarding-step" id="onboardingStep2">
+                <div class="onboarding-icon" style="animation:none; margin-bottom:10px;">
+                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <circle cx="12" cy="12" r="6"></circle>
+                        <circle cx="12" cy="12" r="2"></circle>
+                    </svg>
+                </div>
+                <h1 class="onboarding-title">Günlük Hedef</h1>
+                <p class="onboarding-desc">Küçük adımlar, büyük sonuçlar. Sana uygun bir tempo seç.</p>
+                <div class="goal-options">
+                    <button class="goal-btn" onclick="Onboarding.complete(5)">
+                        <span class="goal-time">5 dk</span>
+                        <span class="goal-label">Rahat</span>
+                    </button>
+                    <button class="goal-btn recommended" onclick="Onboarding.complete(10)">
+                        <span class="goal-time">10 dk</span>
+                        <span class="goal-label">Önerilen ⭐</span>
+                    </button>
+                    <button class="goal-btn" onclick="Onboarding.complete(15)">
+                        <span class="goal-time">15 dk</span>
+                        <span class="goal-label">Yoğun</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="appContainer" style="display:none">
+        <div class="header" id="mainHeader">
+            <div class="top-row">
+                <h1>Oxford V14.2</h1>
+                <div style="display:flex; gap:10px; align-items:center;">
+                    <div
+                        style="background:#27272a; padding:6px 12px; border-radius:10px; font-size:0.8rem; font-weight:700; color:var(--text-muted); border:1px solid var(--border);">
+                        <span id="levelDisplay">LVL 1</span>
+                    </div>
+                    <div
+                        style="background:#27272a; padding:6px 12px; border-radius:10px; font-size:0.8rem; font-weight:700; color:#a78bfa; border:1px solid var(--border); display:flex; align-items:center; gap:6px;">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                            </polygon>
+                        </svg>
+                        <span id="xpDisplay">0</span>
+                    </div>
+                    <div
+                        style="background:#27272a; padding:6px 12px; border-radius:10px; font-size:0.8rem; font-weight:700; color:#ef4444; border:1px solid var(--border); display:flex; align-items:center; gap:6px;">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+                            <path
+                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                            </path>
+                        </svg>
+                        <span id="heartDisplay">5</span>
+                    </div>
+                    <button class="btn btn-icon" style="background:transparent; border:none; color:#a1a1aa"
+                        onclick="openSettings()" aria-label="Ayarlar" role="button">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="3"></circle>
+                            <path
+                                d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z">
+                            </path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="stats-wrapper">
+                <div class="stats-bar">
+                    <div class="stat-item c-red" style="font-weight:600; font-size:0.9rem;">
+                        <div
+                            style="width:8px; height:8px; background:#ef4444; border-radius:50%; box-shadow:0 0 8px rgba(239,68,68,0.4)">
+                        </div>
+                        <span id="c-red" class="s-val">0</span>
+                    </div>
+                    <div class="stat-item c-yellow" style="font-weight:600; font-size:0.9rem;">
+                        <div
+                            style="width:8px; height:8px; background:#eab308; border-radius:50%; box-shadow:0 0 8px rgba(234,179,8,0.4)">
+                        </div>
+                        <span id="c-yellow" class="s-val">0</span>
+                    </div>
+                    <div class="stat-item c-green" style="font-weight:600; font-size:0.9rem;">
+                        <div
+                            style="width:8px; height:8px; background:#22c55e; border-radius:50%; box-shadow:0 0 8px rgba(34,197,94,0.4)">
+                        </div>
+                        <span id="c-green" class="s-val">0</span>
+                    </div>
+                </div>
+                <div class="progress-track" style="height:6px; background:#27272a; border-radius:4px;">
+                    <div id="prog-green" class="prog-green" style="width:0%; border-radius:4px;"></div>
+                    <div id="prog-yellow" class="prog-yellow" style="width:0%"></div>
+                    <div id="prog-red" class="prog-red" style="width:0%"></div>
+                </div>
+            </div>
+
+            <div class="action-row">
+                <button class="btn btn-pro" onclick="openProModal()" aria-label="Pro">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                        </path>
+                    </svg>
+                    PRO
+                </button>
+                <button class="btn btn-primary" onclick="startFlashcardMode()" aria-label="Flashcard">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                        </path>
+                        <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                        <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                    </svg>
+                    Kartlar
+                </button>
+                <button class="btn btn-random" onclick="startRandomMode()" aria-label="Rastgele">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                        <line x1="8" y1="21" x2="16" y2="21"></line>
+                        <line x1="12" y1="17" x2="12" y2="21"></line>
+                    </svg>
+                    Egzersiz
+                </button>
+                <button class="btn btn-yokdil" onclick="openYokdilMenu()" aria-label="YÖKDİL">
+                    🎓 YÖKDİL
+                </button>
+                <button class="btn" style="background:#27272a;" onclick="Achievements.showModal()"
+                    aria-label="Başarımlar">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="8" r="7"></circle>
+                        <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                    </svg>
+                </button>
+            </div>
+
+            <input type="text" class="search-box" id="searchInput" placeholder="Kelime ara..." aria-label="Kelime ara"
+                autocomplete="off">
+
+            <!-- FILTERS -->
+            <!-- STATUS FILTERS (ROW 1) -->
+            <div class="filters" id="statusFilters" style="margin-top:10px; margin-bottom:5px;">
+                <div class="chip active" data-group="color" data-val="ALL" onclick="setColorFilter('ALL', this)">Tümü
+                </div>
+                <div class="chip" data-group="color" data-val="0" onclick="setColorFilter(0, this)">🔴</div>
+                <div class="chip" data-group="color" data-val="1" onclick="setColorFilter(1, this)">🟡</div>
+                <div class="chip" data-group="color" data-val="2" onclick="setColorFilter(2, this)">🟢</div>
+            </div>
+
+            <!-- LEVEL FILTERS (ROW 2) -->
+            <div class="filters" id="levelFilters" style="margin-bottom:5px;">
+                <div class="chip" data-group="cefr" data-level="A1" onclick="setFilter('A1', this)">A1 <span id="cnt-A1"
+                        style="font-size:0.7em;opacity:0.7"></span></div>
+                <div class="chip" data-group="cefr" data-level="A2" onclick="setFilter('A2', this)">A2 <span id="cnt-A2"
+                        style="font-size:0.7em;opacity:0.7"></span></div>
+                <div class="chip" data-group="cefr" data-level="B1" onclick="setFilter('B1', this)">B1 <span id="cnt-B1"
+                        style="font-size:0.7em;opacity:0.7"></span></div>
+                <div class="chip" data-group="cefr" data-level="B2" onclick="setFilter('B2', this)">B2 <span id="cnt-B2"
+                        style="font-size:0.7em;opacity:0.7"></span></div>
+                <div class="chip" data-group="cefr" data-level="C1" onclick="setFilter('C1', this)">C1 <span id="cnt-C1"
+                        style="font-size:0.7em;opacity:0.7"></span></div>
+            </div>
+        </div>
+
+        <div class="grid" id="grid"></div>
+        <div class="load-more-container" id="loadMoreContainer">
+            <button class="btn-load" onclick="loadMore()">Daha Fazla Göster ↓</button>
+        </div>
+    </div>
+
+    <div class="ad-banner" id="adBanner" style="display:none"><span class="ad-text">🚀 Reklamsız deneyim ve +2500
+            kelime</span><button class="ad-btn" onclick="openProModal()">YÜKSELT</button></div>
+
+    <div class="rnd-wrapper" id="randomView">
+        <div class="rnd-header">
+            <button class="btn" style="border:none; background:transparent" onclick="stopRandomMode()">✕ Bitir</button>
+            <div style="font-weight:bold; color:#666" id="rndCounter">Soru 1</div>
+        </div>
+        <div class="rnd-card">
+            <div class="rnd-word" id="rndWord">Word</div>
+            <div class="rnd-opts" id="rndOpts"></div>
+            <div class="rnd-status" id="rndStatus">
+                <div class="rnd-status-title">Bu kelimeyi biliyor musun?</div>
+                <div class="rnd-actions">
+                    <button class="s-btn act-0" onclick="rateRandomCard(0)">🔴 Hayır</button>
+                    <button class="s-btn act-1" onclick="rateRandomCard(1)">🟡 Emin Değilim</button>
+                    <button class="s-btn act-2" id="btnRndGreen" onclick="rateRandomCard(2)">🟢 Biliyorum</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="fc-container" id="flashcardView">
+        <div style="width:100%; display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+            <button class="btn" style="border:none; background:transparent" onclick="stopFlashcardMode()">✕
+                Kapat</button>
+            <div style="font-size:0.9rem; color:#666; font-weight:bold" id="fcCounter">1 / 10</div>
+        </div>
+        <div class="fc-card" onclick="flipCard()">
+            <div class="fc-word" id="fcWord">Word</div>
+            <div style="font-size: 0.9rem; color:#555; margin-bottom: 20px; font-weight:500">(Önce aklından söyle, sonra
+                tıkla)</div>
+            <button class="tool-btn" style="margin:0 auto"
+                onclick="event.stopPropagation(); speakText(document.getElementById('fcWord').innerText)">🔊</button>
+            <div class="fc-meaning" id="fcMeaning">Anlamı</div>
+            <div class="fc-answer" id="fcAnswer">
+                <p id="fcNote" style="font-style: italic; color: #888; margin-top:10px">Notların...</p>
+            </div>
+        </div>
+        <div class="fc-controls" id="fcControls">
+            <button class="s-btn act-0" style="flex:1" onclick="rateCard(0)">BİLMİYORUM 🔴</button>
+            <button class="s-btn act-1" style="flex:1" onclick="rateCard(1)">ÇALIŞIYORUM 🟡</button>
+            <button class="s-btn act-2" style="flex:1" onclick="rateCard(2)">BİLİYORUM 🟢</button>
+        </div>
+    </div>
+
+    <div id="grindOverlay" class="grind-overlay">
+        <div class="grind-header">
+            <button class="btn" style="background:rgba(255,255,255,0.1); border:none; color:white"
+                onclick="stopGrindMode()">✕ Çıkış</button>
+            <div class="grind-streak">🔥 <span id="grindStreakVal">0</span></div>
+            <div style="color:rgba(255,255,255,0.5); font-size:0.9rem" id="grindLeft">Kalan: 20</div>
+        </div>
+        <div class="grind-progress-bg">
+            <div class="grind-progress-fill" id="grindProgress"></div>
+        </div>
+        <div class="grind-card-container">
+            <div class="grind-card" id="grindCard">
+                <div class="swipe-overlay nope">HARD</div>
+                <div class="swipe-overlay yeah">EASY</div>
+                <div class="grind-front">
+                    <div class="grind-word" id="grindWord">Word</div>
+                    <div class="grind-hint">Dokun = Çevir</div>
+                </div>
+                <div class="grind-back">
+                    <div class="grind-meaning" id="grindMeaning">Anlam</div>
+                </div>
+            </div>
+        </div>
+        <div class="grind-actions">
+            <button class="btn-yellow-grind" onclick="rateGrind(1)">🟡 Emin Değilim</button>
+        </div>
+        <div class="grind-guide">
+            ⬅️ Bilmiyorum &nbsp;&nbsp;&nbsp;&nbsp; Biliyorum ➡️
+        </div>
+    </div>
+
+    <div class="overlay" id="modalOverlay" onclick="if(event.target===this) closeModal()">
+        <div class="modal">
+            <div class="m-header">
+                <div style="flex:1">
+                    <div class="m-word-row">
+                        <div class="m-word" id="mWord">Word</div>
+                        <span class="m-ipa" id="mIpa"></span>
+                        <span class="m-pos" id="mPos" style="display:none"></span>
+                    </div>
+                    <div class="m-desc" id="mDesc"></div>
+                    <div style="margin-top:5px"><span class="cefr-badge cefr-unknown" id="mCefr">A1</span></div>
+
+                    <div class="m-context-box" id="mContextBox">
+                        <div class="m-ex-en" id="mExEn"></div>
+                        <div class="m-ex-tr" id="mExTr"></div>
+                    </div>
+                </div>
+                <button class="close-btn" onclick="closeModal()">×</button>
+            </div>
+            <div class="m-tools">
+                <button class="tool-btn" onclick="speakModal()">🔊</button><button class="tool-btn"
+                    onclick="openLink('google')">G</button><button class="tool-btn"
+                    onclick="openLink('tureng')">T</button>
+            </div>
+            <div class="quiz-area" id="quizArea">
+                <div class="quiz-q">Doğru anlamı hangisi?</div>
+                <div class="quiz-opts" id="quizOpts"></div>
+            </div>
+            <div class="status-area" id="statusArea">
+                <div
+                    style="text-align:center; color:#666; font-size:0.8rem; margin-bottom:10px; font-weight:600; letter-spacing:1px; text-transform:uppercase">
+                    Durum Güncelle</div>
+                <div class="status-grid">
+                    <button class="s-btn" id="btnRed" onclick="setStatus(0)">🔴 BİLMİYORUM</button><button class="s-btn"
+                        id="btnYellow" onclick="setStatus(1)">🟡 ÇALIŞIYORUM</button><button class="s-btn" id="btnGreen"
+                        onclick="setStatus(2)">🟢 BİLİYORUM</button>
+                </div>
+                <textarea id="mNotes" placeholder="Kendine notlar al..."></textarea>
+                <button class="btn btn-primary" style="width:100%; padding:15px; border-radius:12px"
+                    onclick="saveAndClose()">KAYDET</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="overlay" id="settingsModalOverlay" onclick="if(event.target===this) closeSettings()">
+        <div class="modal">
+            <h2 style="color:white; margin-bottom:25px;">Ayarlar</h2>
+            <div style="margin-bottom:20px;"><label
+                    style="color:#aaa; font-size:0.9rem; display:block; margin-bottom:8px">Yazı Boyutu</label>
+                <div style="display:flex; gap:10px"><button class="btn" style="flex:1"
+                        onclick="setFontSize(14)">Küçük</button><button class="btn" style="flex:1"
+                        onclick="setFontSize(16)">Orta</button><button class="btn" style="flex:1"
+                        onclick="setFontSize(18)">Büyük</button></div>
+            </div>
+            <div style="margin-bottom:20px; display:flex; justify-content:space-between; align-items:center"><label
+                    style="color:#aaa; font-size:0.9rem;">Otomatik Seslendirme</label><button class="btn"
+                    id="btnAutoAudio" onclick="toggleAutoAudio()" style="width:80px">KAPALI</button></div>
+            <hr style="border:0; border-top:1px solid #333; margin:20px 0"><button class="btn" onclick="exportData()"
+                style="width:100%; margin-bottom:10px; justify-content:center">📥 Yedeği İndir</button><button
+                class="btn" onclick="importData()"
+                style="width:100%; margin-bottom:10px; justify-content:center; background:rgba(59, 130, 246, 0.15); color:#3b82f6; border:1px solid #3b82f6">📤
+                Yedekten Geri Yükle</button><button class="btn" onclick="resetAllData()"
+                style="width:100%; background:rgba(239, 68, 68, 0.2); color:#ef4444; border:1px solid #ef4444; justify-content:center">⚠️
+                Her Şeyi Sıfırla</button>
+        </div>
+    </div>
+
+    <!-- ACHIEVEMENT OVERLAY -->
+    <div class="overlay" id="achievementOverlay" onclick="if(event.target===this) Achievements.closeModal()">
+        <div class="modal" style="max-height:80vh">
+            <div class="m-header">
+                <div style="flex:1">
+                    <h2 style="margin:0; color:white;">🏆 Başarımlar</h2>
+                </div>
+                <button class="close-btn" onclick="Achievements.closeModal()">×</button>
+            </div>
+            <div id="achievementList" style="display:flex; flex-direction:column; gap:10px; margin-top:15px;"></div>
+        </div>
+    </div>
+
+    <div class="overlay" id="proModalOverlay" onclick="if(event.target===this) closeProModal()">
+        <div class="modal modal-pro">
+            <div class="pro-title">Oxford Mastery <span
+                    style="background:var(--gold); color:black; font-size:0.4em; vertical-align:middle; padding:3px 6px; border-radius:6px; letter-spacing:0">PRO</span>
+            </div>
+            <div class="pro-hook">"B2 bilen çok, C1 bilen azdır."</div>
+            <ul class="pro-list">
+                <li><strong>+2700 İleri Seviye Kelime</strong> (C1 & C2)</li>
+                <li>🔥 <strong>Grind Mode</strong> (Hızlı Tekrar)</li>
+                <li>Reklamsız Kesintisiz Deneyim</li>
+                <li>Akademik İngilizce</li>
+            </ul>
+            <div class="price-tag">Sadece <span>₺149.99</span> / Ömür Boyu</div><button class="btn btn-pro"
+                style="width:100%; padding:16px; font-size:1.1rem; box-shadow: 0 10px 30px rgba(250, 204, 21, 0.2);"
+                onclick="upgradeToPro()">HEMEN YÜKSELT</button><button class="btn"
+                style="width:100%; margin-top:15px; border:none; background:transparent; color:#666"
+                onclick="closeProModal()">Belki Sonra</button>
+        </div>
+    </div>
+
+    <!-- YOKDIL MODE SELECTOR -->
+    <div id="yokdilMenuOverlay" class="overlay" onclick="if(event.target===this)closeYokdilMenu()">
+        <div class="modal" style="max-width:440px;padding:0;overflow:hidden;border:1px solid rgba(124,58,237,0.3)">
+            <!-- Header -->
+            <div
+                style="background:linear-gradient(135deg,#1e1b4b,#312e81);padding:20px 24px;position:sticky;top:0;z-index:1">
+                <div style="display:flex;justify-content:space-between;align-items:center">
+                    <div>
+                        <h2 style="margin:0;font-size:1.4rem;color:white">🎓 YÖKDİL Modları</h2>
+                        <div style="color:#a78bfa;font-size:0.8rem;margin-top:4px">13 interaktif çalışma modu</div>
+                    </div>
+                    <button class="close-btn" onclick="closeYokdilMenu()"
+                        style="background:#3730a3;border:none;color:white;width:36px;height:36px;border-radius:50%;font-size:1.2rem;cursor:pointer;display:flex;align-items:center;justify-content:center">×</button>
+                </div>
+            </div>
+            <!-- Body -->
+            <div style="padding:16px 20px;display:flex;flex-direction:column;gap:10px;max-height:65vh;overflow-y:auto">
+                <!-- ZAYıF NOKTALARIM (öncelikli) -->
+                <button class="yokdil-mode-btn" onclick="openWeaknessScreen()"
+                    style="border-color:#dc2626;background:linear-gradient(135deg,#1a0505,#2a0a0a)">
+                    <div class="yokdil-mode-icon">📊</div>
+                    <div class="yokdil-mode-info">
+                        <div class="yokdil-mode-title" style="color:#f87171">Zayıf Noktalarım</div>
+                        <div class="yokdil-mode-desc">Yanlışlarını gör, tekrar çöz, ustalaş</div>
+                    </div>
+                    <div class="yokdil-mode-tag" style="background:linear-gradient(135deg,#991b1b,#dc2626)">TEKRAR</div>
+                </button>
+                <div style="border-top:1px solid #333;margin:4px 0"></div>
+                <!-- TEMEL -->
+                <div style="color:#a1a1aa;font-size:0.7rem;text-transform:uppercase;letter-spacing:1.5px;padding:4px 0">
+                    📚 Temel</div>
+                <button class="yokdil-mode-btn" onclick="startContextMode()">
+                    <div class="yokdil-mode-icon">📖</div>
+                    <div class="yokdil-mode-info">
+                        <div class="yokdil-mode-title">Bağlamdan Tahmin</div>
+                        <div class="yokdil-mode-desc">Cümledeki boşluğa uygun kelimeyi bul</div>
+                    </div>
+                    <div class="yokdil-mode-tag">YENİ</div>
+                </button>
+                <button class="yokdil-mode-btn" onclick="startReverseMode()">
+                    <div class="yokdil-mode-icon">🔄</div>
+                    <div class="yokdil-mode-info">
+                        <div class="yokdil-mode-title">Ters Quiz (TR → EN)</div>
+                        <div class="yokdil-mode-desc">Türkçe anlamdan İngilizce kelimeyi bul</div>
+                    </div>
+                    <div class="yokdil-mode-tag">YENİ</div>
+                </button>
+                <button class="yokdil-mode-btn" onclick="startWordFamilyMode()">
+                    <div class="yokdil-mode-icon">👨‍👩‍👧</div>
+                    <div class="yokdil-mode-info">
+                        <div class="yokdil-mode-title">Kelime Ailesi</div>
+                        <div class="yokdil-mode-desc">Kelimenin doğru türev formunu bul</div>
+                    </div>
+                    <div class="yokdil-mode-tag">YENİ</div>
+                </button>
+                <!-- SINAV ODAKLI -->
+                <div style="border-top:1px solid #333;margin:4px 0"></div>
+                <div style="color:#a855f7;font-size:0.7rem;text-transform:uppercase;letter-spacing:1.5px;padding:4px 0">
+                    🎯 Sınav Odaklı</div>
+                <button class="yokdil-mode-btn" onclick="startClozeMode()">
+                    <div class="yokdil-mode-icon">🧩</div>
+                    <div class="yokdil-mode-info">
+                        <div class="yokdil-mode-title">Cloze Test</div>
+                        <div class="yokdil-mode-desc">Paragraftaki 5 boşluğu doldur (sınav formatı)</div>
+                    </div>
+                    <div class="yokdil-mode-tag" style="background:linear-gradient(135deg,#059669,#10b981)">SINAV</div>
+                </button>
+                <button class="yokdil-mode-btn" onclick="startCompletionMode()">
+                    <div class="yokdil-mode-icon">📝</div>
+                    <div class="yokdil-mode-info">
+                        <div class="yokdil-mode-title">Cümle Tamamlama</div>
+                        <div class="yokdil-mode-desc">Bağlaç ve gramer yapıları (11 soru tipi)</div>
+                    </div>
+                    <div class="yokdil-mode-tag" style="background:linear-gradient(135deg,#059669,#10b981)">SINAV</div>
+                </button>
+                <button class="yokdil-mode-btn" onclick="startTranslationMode()">
+                    <div class="yokdil-mode-icon">🔄</div>
+                    <div class="yokdil-mode-info">
+                        <div class="yokdil-mode-title">Çeviri (EN↔TR)</div>
+                        <div class="yokdil-mode-desc">Tam cümle çevirisi (12 soru tipi)</div>
+                    </div>
+                    <div class="yokdil-mode-tag" style="background:linear-gradient(135deg,#059669,#10b981)">SINAV</div>
+                </button>
+                <button class="yokdil-mode-btn" onclick="startCollocationMode()">
+                    <div class="yokdil-mode-icon">🔗</div>
+                    <div class="yokdil-mode-info">
+                        <div class="yokdil-mode-title">Collocation Quiz</div>
+                        <div class="yokdil-mode-desc">Kelime+edat eşleşmesi (depend ON, adapt TO...)</div>
+                    </div>
+                    <div class="yokdil-mode-tag" style="background:linear-gradient(135deg,#059669,#10b981)">SINAV</div>
+                </button>
+                <!-- FULL ÇEKME -->
+                <div style="border-top:1px solid #333;margin:4px 0"></div>
+                <div style="color:#fbbf24;font-size:0.7rem;text-transform:uppercase;letter-spacing:1.5px;padding:4px 0">
+                    🏆 Full Çekme</div>
+                <button class="yokdil-mode-btn" onclick="startConnectorMode()">
+                    <div class="yokdil-mode-icon">⚡</div>
+                    <div class="yokdil-mode-info">
+                        <div class="yokdil-mode-title">Bağlaç Ustası</div>
+                        <div class="yokdil-mode-desc">70+ bağlaç, sıklık verisi, sınav matematiği</div>
+                    </div>
+                    <div class="yokdil-mode-tag" style="background:linear-gradient(135deg,#b45309,#f59e0b)">KRİTİK</div>
+                </button>
+                <button class="yokdil-mode-btn" onclick="startPhrasalVerbMode()">
+                    <div class="yokdil-mode-icon">💬</div>
+                    <div class="yokdil-mode-info">
+                        <div class="yokdil-mode-title">Phrasal Verb</div>
+                        <div class="yokdil-mode-desc">Sınavda en çok çıkan deyimsel fiiller</div>
+                    </div>
+                    <div class="yokdil-mode-tag" style="background:linear-gradient(135deg,#b45309,#f59e0b)">KRİTİK</div>
+                </button>
+                <button class="yokdil-mode-btn" onclick="startExamBankMode()">
+                    <div class="yokdil-mode-icon">📋</div>
+                    <div class="yokdil-mode-info">
+                        <div class="yokdil-mode-title">Çıkmış Sorular</div>
+                        <div class="yokdil-mode-desc">Gerçek YÖKDİL soruları, çözümlü + taktik</div>
+                    </div>
+                    <div class="yokdil-mode-tag" style="background:linear-gradient(135deg,#dc2626,#ef4444)">GERÇEK</div>
+                </button>
+                <!-- ÖĞRENME TEKNİKLERİ -->
+                <div style="border-top:1px solid #333;margin:4px 0"></div>
+                <div style="color:#22c55e;font-size:0.7rem;text-transform:uppercase;letter-spacing:1.5px;padding:4px 0">
+                    🧠 Öğrenme Teknikleri</div>
+                <button class="yokdil-mode-btn" onclick="startSynonymMode()">
+                    <div class="yokdil-mode-icon">🧩</div>
+                    <div class="yokdil-mode-info">
+                        <div class="yokdil-mode-title">Eş Anlam Kümeleri</div>
+                        <div class="yokdil-mode-desc">Kelime kümelerini eşle, kalıcı hafızaya at</div>
+                    </div>
+                    <div class="yokdil-mode-tag" style="background:linear-gradient(135deg,#059669,#10b981)">AKTİF</div>
+                </button>
+                <button class="yokdil-mode-btn" onclick="startPolarityMode()">
+                    <div class="yokdil-mode-icon">⚡</div>
+                    <div class="yokdil-mode-info">
+                        <div class="yokdil-mode-title">Polarite (+/-) Quiz</div>
+                        <div class="yokdil-mode-desc">Hızlı karar: kelime olumlu mu olumsuz mu?</div>
+                    </div>
+                    <div class="yokdil-mode-tag" style="background:linear-gradient(135deg,#059669,#10b981)">AKTİF</div>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- YOKDIL GAME VIEW -->
+    <div id="yokdilView" class="yokdil-view">
+        <div class="yokdil-header">
+            <button class="yokdil-exit-btn" onclick="exitYokdilMode()">✕ Çık</button>
+            <span id="yokdilCounter" class="yokdil-counter">1 / 30</span>
+            <span id="yokdilScore" class="yokdil-score">✅ 0</span>
+        </div>
+        <div id="yokdilContent" class="yokdil-content"></div>
+    </div>
+
+    <!-- SCRIPTS LOAD ORDER IS IMPORTANT -->
+    <script src="js/user.js?v=17.0"></script>
+    <script src="js/utils.js?v=17.0"></script>
+    <script src="js/core.js?v=17.0"></script>
+    <script src="js/engine.js?v=17.0"></script>
+    <script src="js/data.js?v=17.0"></script>
+    <script src="js/packs.js?v=17.0"></script>
+    <script src="js/achievements.js?v=17.0"></script>
+    <script src="js/games.js?v=18.0"></script>
+    <script src="js/yokdil_words.js?v=20.0"></script>
+    <script src="js/yokdil_exam_bank.js?v=20.0"></script>
+    <script src="js/yokdil.js?v=20.0"></script>
+    <script src="js/onboarding.js?v=18.0"></script>
+    <script src="js/app.js?v=18.0"></script>
+    <script>
+        // Init App
+        document.addEventListener("DOMContentLoaded", () => {
+            window.init();
+
+            // Register PWA Service Worker
+            if ('serviceWorker' in navigator) {
+                window.addEventListener('load', () => {
+                    navigator.serviceWorker.register('./service-worker.js').then(registration => {
+                        console.log('SW registered: ', registration);
+                    }).catch(registrationError => {
+                        console.log('SW registration failed: ', registrationError);
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

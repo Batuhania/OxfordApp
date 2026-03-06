@@ -1,0 +1,202 @@
+{
+    "convince": {
+        "ex": "**Convince** me.",
+        "tr": "Beni **ikna et**."
+    },
+    "cook": {
+        "ex": "**Cook** dinner.",
+        "tr": "Akşam yemeği **pişir**."
+    },
+    "cookie": {
+        "ex": "Chocolate **cookie**.",
+        "tr": "Çikolatalı **kurabiye**."
+    },
+    "cooperation": {
+        "ex": "International **cooperation**.",
+        "tr": "Uluslararası **işbirliği**."
+    },
+    "cooperative": {
+        "ex": "Very **cooperative**.",
+        "tr": "Çok **işbirlikçi**."
+    },
+    "coordinate": {
+        "ex": "**Coordinate** efforts.",
+        "tr": "Çabaları **koordine et**."
+    },
+    "coordination": {
+        "ex": "Better **coordination**.",
+        "tr": "Daha iyi **koordinasyon**."
+    },
+    "cop": {
+        "ex": "Street **cop**.",
+        "tr": "Sokak **polisi**."
+    },
+    "cope": {
+        "ex": "**Cope** with stress.",
+        "tr": "Stresle **başa çık**."
+    },
+    "copper": {
+        "ex": "**Copper** wire.",
+        "tr": "**Bakır** tel."
+    },
+    "copyright": {
+        "ex": "**Copyright** protected.",
+        "tr": "**Telif hakkı** korumalı."
+    },
+    "core": {
+        "ex": "Earth's **core**.",
+        "tr": "Dünyanın **çekirdeği**."
+    },
+    "corn": {
+        "ex": "Sweet **corn**.",
+        "tr": "Tatlı **mısır**."
+    },
+    "corner": {
+        "ex": "Around the **corner**.",
+        "tr": "**Köşenin** ötesinde."
+    },
+    "corporate": {
+        "ex": "**Corporate** culture.",
+        "tr": "**Kurumsal** kültür."
+    },
+    "corporation": {
+        "ex": "Large **corporation**.",
+        "tr": "Büyük **şirket**."
+    },
+    "correct": {
+        "ex": "**Correct** answer.",
+        "tr": "**Doğru** cevap."
+    },
+    "correction": {
+        "ex": "Make a **correction**.",
+        "tr": "**Düzeltme** yap."
+    },
+    "correctly": {
+        "ex": "Answer **correctly**.",
+        "tr": "**Doğru** cevapla."
+    },
+    "correlation": {
+        "ex": "Strong **correlation**.",
+        "tr": "Güçlü **korelasyon**."
+    },
+    "correspond": {
+        "ex": "**Corresponds** to.",
+        "tr": "İle **uyuşur**."
+    },
+    "correspondence": {
+        "ex": "Official **correspondence**.",
+        "tr": "Resmi **yazışma**."
+    },
+    "correspondent": {
+        "ex": "War **correspondent**.",
+        "tr": "Savaş **muhabiri**."
+    },
+    "corresponding": {
+        "ex": "**Corresponding** value.",
+        "tr": "**Karşılık gelen** değer."
+    },
+    "corrupt": {
+        "ex": "**Corrupt** politician.",
+        "tr": "**Yolsuz** politikacı."
+    },
+    "corruption": {
+        "ex": "Fight **corruption**.",
+        "tr": "**Yolsuzlukla** mücadele et."
+    },
+    "costly": {
+        "ex": "Very **costly**.",
+        "tr": "Çok **maliyetli**."
+    },
+    "costume": {
+        "ex": "Halloween **costume**.",
+        "tr": "Cadılar Bayramı **kostümü**."
+    },
+    "cottage": {
+        "ex": "Country **cottage**.",
+        "tr": "Kır **evi**."
+    },
+    "cotton": {
+        "ex": "**Cotton** shirt.",
+        "tr": "**Pamuk** gömlek."
+    },
+    "couch": {
+        "ex": "Sit on the **couch**.",
+        "tr": "**Kanepeye** otur."
+    },
+    "cough": {
+        "ex": "Bad **cough**.",
+        "tr": "Kötü **öksürük**."
+    },
+    "council": {
+        "ex": "City **council**.",
+        "tr": "Şehir **meclisi**."
+    },
+    "counsel": {
+        "ex": "Legal **counsel**.",
+        "tr": "Hukuki **danışman**."
+    },
+    "counseling": {
+        "ex": "Marriage **counseling**.",
+        "tr": "Evlilik **danışmanlığı**."
+    },
+    "counselor": {
+        "ex": "School **counselor**.",
+        "tr": "Okul **danışmanı**."
+    },
+    "count": {
+        "ex": "**Count** to ten.",
+        "tr": "Ona kadar **say**."
+    },
+    "counter": {
+        "ex": "Kitchen **counter**.",
+        "tr": "Mutfak **tezgahı**."
+    },
+    "counterpart": {
+        "ex": "Foreign **counterpart**.",
+        "tr": "Yabancı **meslektaş**."
+    },
+    "countless": {
+        "ex": "**Countless** times.",
+        "tr": "**Sayısız** kez."
+    },
+    "countryside": {
+        "ex": "Beautiful **countryside**.",
+        "tr": "Güzel **kırsal**."
+    },
+    "county": {
+        "ex": "Orange **County**.",
+        "tr": "Orange **İlçesi**."
+    },
+    "coup": {
+        "ex": "Military **coup**.",
+        "tr": "Askeri **darbe**."
+    },
+    "courage": {
+        "ex": "Have **courage**.",
+        "tr": "**Cesaretin** olsun."
+    },
+    "courageous": {
+        "ex": "Very **courageous**.",
+        "tr": "Çok **cesur**."
+    },
+    "course": {
+        "ex": "Training **course**.",
+        "tr": "Eğitim **kursu**."
+    },
+    "court": {
+        "ex": "Go to **court**.",
+        "tr": "**Mahkemeye** git."
+    },
+    "courtesy": {
+        "ex": "Common **courtesy**.",
+        "tr": "Ortak **nezaket**."
+    },
+    "courtyard": {
+        "ex": "Inner **courtyard**.",
+        "tr": "İç **avlu**."
+    },
+    "cousin": {
+        "ex": "My **cousin**.",
+        "tr": "Benim **kuzenim**."
+    }
+}

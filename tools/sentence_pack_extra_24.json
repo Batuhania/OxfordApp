@@ -1,0 +1,430 @@
+{
+    "gym": {
+        "ex": "Go to the **gym**.",
+        "tr": "**Spor salonuna** git."
+    },
+    "habit": {
+        "ex": "Bad **habit**.",
+        "tr": "Kötü **alışkanlık**."
+    },
+    "habitat": {
+        "ex": "Natural **habitat**.",
+        "tr": "Doğal **yaşam alanı**."
+    },
+    "hair": {
+        "ex": "Long **hair**.",
+        "tr": "Uzun **saç**."
+    },
+    "half": {
+        "ex": "**Half** an hour.",
+        "tr": "**Yarım** saat."
+    },
+    "hall": {
+        "ex": "Town **hall**.",
+        "tr": "Belediye **binası/salonu**."
+    },
+    "halt": {
+        "ex": "Come to a **halt**.",
+        "tr": "**Durma** noktasına gel."
+    },
+    "hammer": {
+        "ex": "Hit with a **hammer**.",
+        "tr": "**Çekiçle** vur."
+    },
+    "hand": {
+        "ex": "Hold my **hand**.",
+        "tr": "**Elimi** tut."
+    },
+    "handle": {
+        "ex": "**Handle** with care.",
+        "tr": "Dikkatle **ele al**."
+    },
+    "handsome": {
+        "ex": "**Handsome** man.",
+        "tr": "**Yakışıklı** adam."
+    },
+    "hang": {
+        "ex": "**Hang** the picture.",
+        "tr": "Resmi **as**."
+    },
+    "happen": {
+        "ex": "What **happened**?",
+        "tr": "Ne **oldu**?"
+    },
+    "happiness": {
+        "ex": "Pursuit of **happiness**.",
+        "tr": "**Mutluluk** arayışı."
+    },
+    "happy": {
+        "ex": "Be **happy**.",
+        "tr": "**Mutlu** ol."
+    },
+    "harbor": {
+        "ex": "Safe **harbor**.",
+        "tr": "Güvenli **liman**."
+    },
+    "hard": {
+        "ex": "Work **hard**.",
+        "tr": "**Sıkı** çalış."
+    },
+    "hardly": {
+        "ex": "I can **hardly** hear.",
+        "tr": "**Zorlukla** duyabiliyorum."
+    },
+    "harm": {
+        "ex": "Do no **harm**.",
+        "tr": "**Zarar** verme."
+    },
+    "harmful": {
+        "ex": "**Harmful** effects.",
+        "tr": "**Zararlı** etkiler."
+    },
+    "harmony": {
+        "ex": "Live in **harmony**.",
+        "tr": "**Uyum** içinde yaşa."
+    },
+    "hat": {
+        "ex": "Wear a **hat**.",
+        "tr": "Bir **şapka** tak."
+    },
+    "hate": {
+        "ex": "I **hate** waiting.",
+        "tr": "Beklemekten **nefret ederim**."
+    },
+    "hatred": {
+        "ex": "Full of **hatred**.",
+        "tr": "**Nefret** dolu."
+    },
+    "haul": {
+        "ex": "**Haul** the cargo.",
+        "tr": "Yükü **taşı (çek)**."
+    },
+    "have": {
+        "ex": "I **have** a car.",
+        "tr": "Bir arabam **var**."
+    },
+    "hazard": {
+        "ex": "Fire **hazard**.",
+        "tr": "Yangın **tehlikesi**."
+    },
+    "head": {
+        "ex": "Shake your **head**.",
+        "tr": "**Başını** salla."
+    },
+    "headache": {
+        "ex": "Bad **headache**.",
+        "tr": "Kötü **baş ağrısı**."
+    },
+    "heal": {
+        "ex": "Wounds **heal**.",
+        "tr": "Yaralar **iyileşir**."
+    },
+    "health": {
+        "ex": "Good **health**.",
+        "tr": "İyi **sağlık**."
+    },
+    "healthy": {
+        "ex": "**Healthy** food.",
+        "tr": "**Sağlıklı** yiyecek."
+    },
+    "hear": {
+        "ex": "Did you **hear**?",
+        "tr": "**Duydun** mu?"
+    },
+    "hearing": {
+        "ex": "**Hearing** aid.",
+        "tr": "**İşitme** cihazı."
+    },
+    "heart": {
+        "ex": "Broken **heart**.",
+        "tr": "Kırık **kalp**."
+    },
+    "heat": {
+        "ex": "Turn up the **heat**.",
+        "tr": "**Isıyı** aç."
+    },
+    "heaven": {
+        "ex": "Go to **heaven**.",
+        "tr": "**Cennete** git."
+    },
+    "heavy": {
+        "ex": "**Heavy** rain.",
+        "tr": "**Şiddetli (ağır)** yağmur."
+    },
+    "heel": {
+        "ex": "High **heels**.",
+        "tr": "Yüksek **topuklar**."
+    },
+    "height": {
+        "ex": "Great **height**.",
+        "tr": "Büyük **yükseklik**."
+    },
+    "helicopter": {
+        "ex": "Police **helicopter**.",
+        "tr": "Polis **helikopteri**."
+    },
+    "hell": {
+        "ex": "Go to **hell**.",
+        "tr": "**Cehenneme** git."
+    },
+    "hello": {
+        "ex": "Say **hello**.",
+        "tr": "**Merhaba** de."
+    },
+    "helmet": {
+        "ex": "Wear a **helmet**.",
+        "tr": "Bir **kask** tak."
+    },
+    "help": {
+        "ex": "Need **help**?",
+        "tr": "**Yardıma** ihtiyacın var mı?"
+    },
+    "helpful": {
+        "ex": "Very **helpful**.",
+        "tr": "Çok **yardımcı**."
+    },
+    "her": {
+        "ex": "It's **her** bag.",
+        "tr": "Bu **onun** çantası."
+    },
+    "here": {
+        "ex": "Come **here**.",
+        "tr": "**Buraya** gel."
+    },
+    "hero": {
+        "ex": "Local **hero**.",
+        "tr": "Yerel **kahraman**."
+    },
+    "hidden": {
+        "ex": "**Hidden** treasure.",
+        "tr": "**Gizli** hazine."
+    },
+    "hide": {
+        "ex": "**Hide** and seek.",
+        "tr": "**Saklan**baç."
+    },
+    "high": {
+        "ex": "**High** school.",
+        "tr": "**Lise** (Yüksek okul)."
+    },
+    "highlight": {
+        "ex": "**Highlight** text.",
+        "tr": "Metni **vurgula**."
+    },
+    "highway": {
+        "ex": "Take the **highway**.",
+        "tr": "**Otoyolu** kullan."
+    },
+    "hill": {
+        "ex": "Up the **hill**.",
+        "tr": "**Tepenin** yukarısına."
+    },
+    "hire": {
+        "ex": "**Hire** a car.",
+        "tr": "Araba **kirala**."
+    },
+    "historian": {
+        "ex": "Art **historian**.",
+        "tr": "Sanat **tarihçisi**."
+    },
+    "historic": {
+        "ex": "**Historic** event.",
+        "tr": "**Tarihi** olay."
+    },
+    "history": {
+        "ex": "World **history**.",
+        "tr": "Dünya **tarihi**."
+    },
+    "hit": {
+        "ex": "**Hit** the ball.",
+        "tr": "Topa **vur**."
+    },
+    "hobby": {
+        "ex": "My **hobby**.",
+        "tr": "Benim **hobim**."
+    },
+    "hold": {
+        "ex": "**Hold** on.",
+        "tr": "**Bekle** (tut)."
+    },
+    "hole": {
+        "ex": "Deep **hole**.",
+        "tr": "Derin **delik**."
+    },
+    "holiday": {
+        "ex": "Summer **holiday**.",
+        "tr": "Yaz **tatili**."
+    },
+    "holy": {
+        "ex": "**Holy** water.",
+        "tr": "**Kutsal** su."
+    },
+    "home": {
+        "ex": "Go **home**.",
+        "tr": "**Eve** git."
+    },
+    "homework": {
+        "ex": "Do **homework**.",
+        "tr": "**Ev ödevi** yap."
+    },
+    "honest": {
+        "ex": "Be **honest**.",
+        "tr": "**Dürüst** ol."
+    },
+    "honesty": {
+        "ex": "Best policy is **honesty**.",
+        "tr": "En iyi politika **dürüstlüktür**."
+    },
+    "honey": {
+        "ex": "Sweet **honey**.",
+        "tr": "Tatlı **bal**."
+    },
+    "honor": {
+        "ex": "Guard of **honor**.",
+        "tr": "**Onur** kıtası."
+    },
+    "hope": {
+        "ex": "Lose **hope**.",
+        "tr": "**Umudunu** kaybet."
+    },
+    "hopeful": {
+        "ex": "Feel **hopeful**.",
+        "tr": "**Umutlu** hisset."
+    },
+    "horizon": {
+        "ex": "On the **horizon**.",
+        "tr": "**Ufukta**."
+    },
+    "horn": {
+        "ex": "Car **horn**.",
+        "tr": "Araba **kornası**."
+    },
+    "horror": {
+        "ex": "**Horror** movie.",
+        "tr": "**Korku** filmi."
+    },
+    "horse": {
+        "ex": "Ride a **horse**.",
+        "tr": "Bir **ata** bin."
+    },
+    "hospital": {
+        "ex": "Go to **hospital**.",
+        "tr": "**Hastaneye** git."
+    },
+    "host": {
+        "ex": "TV **host**.",
+        "tr": "TV **sunucusu**."
+    },
+    "hostage": {
+        "ex": "Held **hostage**.",
+        "tr": "**Rehine** tutuldu."
+    },
+    "hot": {
+        "ex": "**Hot** water.",
+        "tr": "**Sıcak** su."
+    },
+    "hotel": {
+        "ex": "Book a **hotel**.",
+        "tr": "Bir **otel** ayırt."
+    },
+    "hour": {
+        "ex": "One **hour**.",
+        "tr": "Bir **saat**."
+    },
+    "house": {
+        "ex": "Big **house**.",
+        "tr": "Büyük **ev**."
+    },
+    "household": {
+        "ex": "**Household** items.",
+        "tr": "**Ev** eşyaları."
+    },
+    "housing": {
+        "ex": "Public **housing**.",
+        "tr": "Toplu **konut**."
+    },
+    "how": {
+        "ex": "**How** are you?",
+        "tr": "**Nasılsın**?"
+    },
+    "however": {
+        "ex": "**However**, I tried.",
+        "tr": "**Ancak**, denedim."
+    },
+    "huge": {
+        "ex": "**Huge** success.",
+        "tr": "**Devasa** başarı."
+    },
+    "human": {
+        "ex": "**Human** rights.",
+        "tr": "**İnsan** hakları."
+    },
+    "humor": {
+        "ex": "Sense of **humor**.",
+        "tr": "**Mizah** anlayışı."
+    },
+    "hundred": {
+        "ex": "One **hundred**.",
+        "tr": "**Yüz**."
+    },
+    "hungry": {
+        "ex": "I am **hungry**.",
+        "tr": "**Açım**."
+    },
+    "hunt": {
+        "ex": "**Hunt** for food.",
+        "tr": "Yiyecek **avla**."
+    },
+    "hurricane": {
+        "ex": "**Hurricane** warning.",
+        "tr": "**Kasırga** uyarısı."
+    },
+    "hurry": {
+        "ex": "In a **hurry**.",
+        "tr": "**Acele** içinde."
+    },
+    "hurt": {
+        "ex": "It **hurts**.",
+        "tr": "**Acıyor**."
+    },
+    "husband": {
+        "ex": "My **husband**.",
+        "tr": "Benim **kocam**."
+    },
+    "hydrogen": {
+        "ex": "**Hydrogen** bomb.",
+        "tr": "**Hidrojen** bombası."
+    },
+    "ice": {
+        "ex": "**Ice** cream.",
+        "tr": "**Dondurma (Buz)**."
+    },
+    "idea": {
+        "ex": "Good **idea**.",
+        "tr": "İyi **fikir**."
+    },
+    "ideal": {
+        "ex": "**Ideal** candidate.",
+        "tr": "**İdeal** aday."
+    },
+    "identical": {
+        "ex": "**Identical** twins.",
+        "tr": "**Tek yumurta** ikizleri."
+    },
+    "identify": {
+        "ex": "**Identify** the problem.",
+        "tr": "Sorunu **tanımla**."
+    },
+    "identity": {
+        "ex": "**Identity** card.",
+        "tr": "**Kimlik** kartı."
+    },
+    "if": {
+        "ex": "**If** you go.",
+        "tr": "**Eğer** gidersen."
+    },
+    "ignore": {
+        "ex": "**Ignore** him.",
+        "tr": "Onu **görmezden gel**."
+    }
+}

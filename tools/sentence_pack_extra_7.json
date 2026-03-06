@@ -1,0 +1,202 @@
+{
+    "challenge": {
+        "ex": "Accept the **challenge**.",
+        "tr": "**Meydan okumayı** kabul et."
+    },
+    "chamber": {
+        "ex": "Secret **chamber**.",
+        "tr": "Gizli **oda**."
+    },
+    "champion": {
+        "ex": "World **champion**.",
+        "tr": "Dünya **şampiyonu**."
+    },
+    "championship": {
+        "ex": "Win the **championship**.",
+        "tr": "**Şampiyonluğu** kazan."
+    },
+    "chaos": {
+        "ex": "Complete **chaos**.",
+        "tr": "Tam bir **kaos**."
+    },
+    "chapter": {
+        "ex": "First **chapter**.",
+        "tr": "İlk **bölüm**."
+    },
+    "characteristic": {
+        "ex": "Key **characteristic**.",
+        "tr": "Temel **özellik**."
+    },
+    "characterize": {
+        "ex": "**Characterized** by.",
+        "tr": "İle **karakterize edilen**."
+    },
+    "charity": {
+        "ex": "Donate to **charity**.",
+        "tr": "**Hayır kurumuna** bağışla."
+    },
+    "charm": {
+        "ex": "Natural **charm**.",
+        "tr": "Doğal **çekicilik**."
+    },
+    "charter": {
+        "ex": "Company **charter**.",
+        "tr": "Şirket **tüzüğü**."
+    },
+    "chase": {
+        "ex": "**Chase** the thief.",
+        "tr": "Hırsızı **kovala**."
+    },
+    "chat": {
+        "ex": "Friendly **chat**.",
+        "tr": "Dostça **sohbet**."
+    },
+    "cheat": {
+        "ex": "Don't **cheat**.",
+        "tr": "**Kopya çekme**."
+    },
+    "checkout": {
+        "ex": "At the **checkout**.",
+        "tr": "**Kasada**."
+    },
+    "cheek": {
+        "ex": "Rosy **cheeks**.",
+        "tr": "Pembe **yanaklar**."
+    },
+    "cheer": {
+        "ex": "**Cheer** for the team.",
+        "tr": "Takımı **destekle**."
+    },
+    "cheerful": {
+        "ex": "**Cheerful** mood.",
+        "tr": "**Neşeli** ruh hali."
+    },
+    "chef": {
+        "ex": "Master **chef**.",
+        "tr": "Usta **şef**."
+    },
+    "chemical": {
+        "ex": "**Chemical** reaction.",
+        "tr": "**Kimyasal** tepkime."
+    },
+    "chemistry": {
+        "ex": "Study **chemistry**.",
+        "tr": "**Kimya** çalış."
+    },
+    "chest": {
+        "ex": "Treasure **chest**.",
+        "tr": "Hazine **sandığı**."
+    },
+    "chew": {
+        "ex": "**Chew** slowly.",
+        "tr": "Yavaş **çiğne**."
+    },
+    "chief": {
+        "ex": "Police **chief**.",
+        "tr": "Polis **şefi**."
+    },
+    "childhood": {
+        "ex": "Happy **childhood**.",
+        "tr": "Mutlu **çocukluk**."
+    },
+    "chill": {
+        "ex": "**Chill** out.",
+        "tr": "**Rahatla**."
+    },
+    "chin": {
+        "ex": "Double **chin**.",
+        "tr": "Çift **çene**."
+    },
+    "chip": {
+        "ex": "Potato **chips**.",
+        "tr": "Patates **cipsi**."
+    },
+    "chocolate": {
+        "ex": "Dark **chocolate**.",
+        "tr": "Bitter **çikolata**."
+    },
+    "choir": {
+        "ex": "Church **choir**.",
+        "tr": "Kilise **korosu**."
+    },
+    "choke": {
+        "ex": "Don't **choke**.",
+        "tr": "**Boğulma**."
+    },
+    "cholesterol": {
+        "ex": "High **cholesterol**.",
+        "tr": "Yüksek **kolesterol**."
+    },
+    "chord": {
+        "ex": "Guitar **chord**.",
+        "tr": "Gitar **akoru**."
+    },
+    "chore": {
+        "ex": "Household **chores**.",
+        "tr": "Ev **işleri**."
+    },
+    "chronic": {
+        "ex": "**Chronic** pain.",
+        "tr": "**Kronik** ağrı."
+    },
+    "chunk": {
+        "ex": "**Chunk** of meat.",
+        "tr": "Et **parçası**."
+    },
+    "circuit": {
+        "ex": "Electric **circuit**.",
+        "tr": "Elektrik **devresi**."
+    },
+    "circular": {
+        "ex": "**Circular** motion.",
+        "tr": "**Dairesel** hareket."
+    },
+    "circulate": {
+        "ex": "**Circulate** air.",
+        "tr": "Havayı **dolaştır**."
+    },
+    "circulation": {
+        "ex": "Blood **circulation**.",
+        "tr": "Kan **dolaşımı**."
+    },
+    "circumstance": {
+        "ex": "Under the **circumstances**.",
+        "tr": "Bu **koşullar** altında."
+    },
+    "cite": {
+        "ex": "**Cite** sources.",
+        "tr": "Kaynakları **alıntıla**."
+    },
+    "citizen": {
+        "ex": "Good **citizen**.",
+        "tr": "İyi **vatandaş**."
+    },
+    "citizenship": {
+        "ex": "Dual **citizenship**.",
+        "tr": "Çifte **vatandaşlık**."
+    },
+    "civic": {
+        "ex": "**Civic** duty.",
+        "tr": "**Vatandaşlık** görevi."
+    },
+    "civilian": {
+        "ex": "**Civilian** casualties.",
+        "tr": "**Sivil** kayıplar."
+    },
+    "civilization": {
+        "ex": "Ancient **civilization**.",
+        "tr": "Antik **uygarlık**."
+    },
+    "claim": {
+        "ex": "**Claim** rights.",
+        "tr": "Haklarını **talep et**."
+    },
+    "clarify": {
+        "ex": "Please **clarify**.",
+        "tr": "Lütfen **açıkla**."
+    },
+    "clarity": {
+        "ex": "Need **clarity**.",
+        "tr": "**Netlik** gerekli."
+    }
+}

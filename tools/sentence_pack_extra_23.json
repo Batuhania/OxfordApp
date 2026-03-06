@@ -1,0 +1,394 @@
+{
+    "gap": {
+        "ex": "Mind the **gap**.",
+        "tr": "**Boşluğa** dikkat et."
+    },
+    "garage": {
+        "ex": "Park in the **garage**.",
+        "tr": "**Garaja** park et."
+    },
+    "garbage": {
+        "ex": "Take out the **garbage**.",
+        "tr": "**Çöpü** dışarı çıkar."
+    },
+    "garden": {
+        "ex": "Flower **garden**.",
+        "tr": "Çiçek **bahçesi**."
+    },
+    "gas": {
+        "ex": "Natural **gas**.",
+        "tr": "Doğal **gaz**."
+    },
+    "gasoline": {
+        "ex": "Fill up with **gasoline**.",
+        "tr": "**Benzinle** doldur."
+    },
+    "gate": {
+        "ex": "Iron **gate**.",
+        "tr": "Demir **kapı**."
+    },
+    "gather": {
+        "ex": "**Gather** flowers.",
+        "tr": "Çiçek **topla**."
+    },
+    "gathering": {
+        "ex": "Family **gathering**.",
+        "tr": "Aile **toplantısı**."
+    },
+    "gear": {
+        "ex": "Camping **gear**.",
+        "tr": "Kamp **ekipmanı**."
+    },
+    "gender": {
+        "ex": "**Gender** equality.",
+        "tr": "**Cinsiyet** eşitliği."
+    },
+    "gene": {
+        "ex": "Human **genes**.",
+        "tr": "İnsan **genleri**."
+    },
+    "general": {
+        "ex": "**General** idea.",
+        "tr": "**Genel** fikir."
+    },
+    "generally": {
+        "ex": "**Generally** speaking.",
+        "tr": "**Genel** olarak konuşursak."
+    },
+    "generate": {
+        "ex": "**Generate** electricity.",
+        "tr": "Elektrik **üret**."
+    },
+    "generation": {
+        "ex": "New **generation**.",
+        "tr": "Yeni **nesil**."
+    },
+    "generous": {
+        "ex": "**Generous** offer.",
+        "tr": "**Cömert** teklif."
+    },
+    "genius": {
+        "ex": "He is a **genius**.",
+        "tr": "O bir **dahi**."
+    },
+    "gentle": {
+        "ex": "**Gentle** breeze.",
+        "tr": "**Hafif** esinti."
+    },
+    "gentleman": {
+        "ex": "Ladies and **gentlemen**.",
+        "tr": "Bayanlar ve **baylar**."
+    },
+    "genuine": {
+        "ex": "**Genuine** leather.",
+        "tr": "**Gerçek** deri."
+    },
+    "geography": {
+        "ex": "Study **geography**.",
+        "tr": "**Coğrafya** çalış."
+    },
+    "gesture": {
+        "ex": "Nice **gesture**.",
+        "tr": "Güzel **jest**."
+    },
+    "get": {
+        "ex": "**Get** ready.",
+        "tr": "Hazır **ol**."
+    },
+    "ghost": {
+        "ex": "Believe in **ghosts**.",
+        "tr": "**Hayaletlere** inan."
+    },
+    "giant": {
+        "ex": "**Giant** steps.",
+        "tr": "**Dev** adımlar."
+    },
+    "gift": {
+        "ex": "Birthday **gift**.",
+        "tr": "Doğum günü **hediyesi**."
+    },
+    "girl": {
+        "ex": "Little **girl**.",
+        "tr": "Küçük **kız**."
+    },
+    "girlfriend": {
+        "ex": "His **girlfriend**.",
+        "tr": "Onun **kız arkadaşı**."
+    },
+    "give": {
+        "ex": "**Give** me.",
+        "tr": "Bana **ver**."
+    },
+    "glad": {
+        "ex": "I am **glad**.",
+        "tr": "**Memnunum**."
+    },
+    "glance": {
+        "ex": "Quick **glance**.",
+        "tr": "Hızlı **bakış**."
+    },
+    "glass": {
+        "ex": "Water **glass**.",
+        "tr": "Su **bardağı**."
+    },
+    "global": {
+        "ex": "**Global** warming.",
+        "tr": "**Küresel** ısınma."
+    },
+    "globe": {
+        "ex": "Around the **globe**.",
+        "tr": "**Dünya** çapında."
+    },
+    "glory": {
+        "ex": "For **glory**.",
+        "tr": "**Zafer/an** için."
+    },
+    "glove": {
+        "ex": "Boxing **gloves**.",
+        "tr": "Boks **eldivenleri**."
+    },
+    "glow": {
+        "ex": "Soft **glow**.",
+        "tr": "Yumuşak **parıltı**."
+    },
+    "glue": {
+        "ex": "Super **glue**.",
+        "tr": "Japon **yapıştırıcısı**."
+    },
+    "go": {
+        "ex": "**Go** home.",
+        "tr": "Eve **git**."
+    },
+    "goal": {
+        "ex": "Score a **goal**.",
+        "tr": "Bir **gol** at."
+    },
+    "goat": {
+        "ex": "Mountain **goat**.",
+        "tr": "Dağ **keçisi**."
+    },
+    "god": {
+        "ex": "Pray to **God**.",
+        "tr": "**Tanrı'ya** dua et."
+    },
+    "gold": {
+        "ex": "**Gold** medal.",
+        "tr": "**Altın** madalya."
+    },
+    "golden": {
+        "ex": "**Golden** opportunity.",
+        "tr": "**Altın** fırsat."
+    },
+    "golf": {
+        "ex": "Play **golf**.",
+        "tr": "**Golf** oyna."
+    },
+    "good": {
+        "ex": "Very **good**.",
+        "tr": "Çok **iyi**."
+    },
+    "goodbye": {
+        "ex": "Say **goodbye**.",
+        "tr": "**Hoşça kal** de."
+    },
+    "goods": {
+        "ex": "Consumer **goods**.",
+        "tr": "Tüketim **malları**."
+    },
+    "govern": {
+        "ex": "**Govern** the country.",
+        "tr": "Ülkeyi **yönet**."
+    },
+    "government": {
+        "ex": "Local **government**.",
+        "tr": "Yerel **yönetim/hükümet**."
+    },
+    "governor": {
+        "ex": "State **governor**.",
+        "tr": "Eyalet **valisi**."
+    },
+    "grab": {
+        "ex": "**Grab** a bite.",
+        "tr": "Bir şeyler **atıştır/kap**."
+    },
+    "grace": {
+        "ex": "With **grace**.",
+        "tr": "**Zarafetle**."
+    },
+    "grade": {
+        "ex": "High **grade**.",
+        "tr": "Yüksek **not**."
+    },
+    "gradual": {
+        "ex": "**Gradual** change.",
+        "tr": "**Kademeli** değişim."
+    },
+    "graduate": {
+        "ex": "College **graduate**.",
+        "tr": "Üniversite **mezunu**."
+    },
+    "grain": {
+        "ex": "**Grain** of sand.",
+        "tr": "Kum **tanesi**."
+    },
+    "grammar": {
+        "ex": "English **grammar**.",
+        "tr": "İngilizce **dilbilgisi**."
+    },
+    "grand": {
+        "ex": "**Grand** opening.",
+        "tr": "**Büyük** açılış."
+    },
+    "grandfather": {
+        "ex": "My **grandfather**.",
+        "tr": "Benim **büyükbabam (dedem)**."
+    },
+    "grandmother": {
+        "ex": "My **grandmother**.",
+        "tr": "Benim **büyükannem (ninem)**."
+    },
+    "grandparent": {
+        "ex": "Visit **grandparents**.",
+        "tr": "**Büyükanne ve büyükbabayı** ziyaret et."
+    },
+    "grant": {
+        "ex": "**Grant** permission.",
+        "tr": "İzin **ver**."
+    },
+    "grape": {
+        "ex": "Sour **grapes**.",
+        "tr": "Ekşi **üzümler**."
+    },
+    "grasp": {
+        "ex": "**Grasp** the concept.",
+        "tr": "Kavramı **kavra**."
+    },
+    "grass": {
+        "ex": "Green **grass**.",
+        "tr": "Yeşil **çim**."
+    },
+    "grateful": {
+        "ex": "I am **grateful**.",
+        "tr": "**Minnettarım**."
+    },
+    "grave": {
+        "ex": "Dig a **grave**.",
+        "tr": "Bir **mezar** kaz."
+    },
+    "gravity": {
+        "ex": "Zero **gravity**.",
+        "tr": "Sıfır **yerçekimi**."
+    },
+    "gray": {
+        "ex": "**Gray** hair.",
+        "tr": "**Gri** saç."
+    },
+    "great": {
+        "ex": "**Great** job.",
+        "tr": "**Harika** iş."
+    },
+    "greed": {
+        "ex": "Motivated by **greed**.",
+        "tr": "**Açgözlülükle** motive edilmiş."
+    },
+    "green": {
+        "ex": "**Green** light.",
+        "tr": "**Yeşil** ışık."
+    },
+    "greet": {
+        "ex": "**Greet** guests.",
+        "tr": "Misafirleri **selamla**."
+    },
+    "greeting": {
+        "ex": "Warm **greeting**.",
+        "tr": "Sıcak **karşılama**."
+    },
+    "grey": {
+        "ex": "**Grey** sky.",
+        "tr": "**Gri** gökyüzü."
+    },
+    "grid": {
+        "ex": "Power **grid**.",
+        "tr": "Güç **şebekesi**."
+    },
+    "grief": {
+        "ex": "Deep **grief**.",
+        "tr": "Derin **keder**."
+    },
+    "grill": {
+        "ex": "**Grill** the meat.",
+        "tr": "Eti **ızgara yap**."
+    },
+    "grin": {
+        "ex": "Big **grin**.",
+        "tr": "Büyük **sırıtış**."
+    },
+    "grip": {
+        "ex": "Firm **grip**.",
+        "tr": "Sıkı **kavrayış**."
+    },
+    "grocery": {
+        "ex": "**Grocery** store.",
+        "tr": "**Bakkal/market**."
+    },
+    "ground": {
+        "ex": "On the **ground**.",
+        "tr": "**Yerde**."
+    },
+    "group": {
+        "ex": "Small **group**.",
+        "tr": "Küçük **grup**."
+    },
+    "grow": {
+        "ex": "Plants **grow**.",
+        "tr": "Bitkiler **büyür**."
+    },
+    "growth": {
+        "ex": "Economic **growth**.",
+        "tr": "Ekonomik **büyüme**."
+    },
+    "guarantee": {
+        "ex": "Money back **guarantee**.",
+        "tr": "Para iade **garantisi**."
+    },
+    "guard": {
+        "ex": "Security **guard**.",
+        "tr": "Güvenlik **görevlisi**."
+    },
+    "guess": {
+        "ex": "**Guess** what?",
+        "tr": "**Tahmin et** ne oldu?"
+    },
+    "guest": {
+        "ex": "Special **guest**.",
+        "tr": "Özel **konuk**."
+    },
+    "guidance": {
+        "ex": "Need **guidance**.",
+        "tr": "**Rehberliğe** ihtiyaç var."
+    },
+    "guide": {
+        "ex": "Tour **guide**.",
+        "tr": "Tur **rehberi**."
+    },
+    "guilt": {
+        "ex": "Feel **guilt**.",
+        "tr": "**Suçluluk** hisset."
+    },
+    "guilty": {
+        "ex": "Found **guilty**.",
+        "tr": "**Suçlu** bulundu."
+    },
+    "guitar": {
+        "ex": "Play **guitar**.",
+        "tr": "**Gitar** çal."
+    },
+    "gun": {
+        "ex": "Machine **gun**.",
+        "tr": "Makineli **tüfek**."
+    },
+    "guy": {
+        "ex": "Nice **guy**.",
+        "tr": "İyi **adam**."
+    }
+}

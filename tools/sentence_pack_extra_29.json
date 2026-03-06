@@ -1,0 +1,326 @@
+{
+    "nail": {
+        "ex": "Finger **nail**.",
+        "tr": "Parmak **tırnağı**."
+    },
+    "naked": {
+        "ex": "Stark **naked**.",
+        "tr": "Çırıl **çıplak**."
+    },
+    "name": {
+        "ex": "My **name**.",
+        "tr": "Benim **adım**."
+    },
+    "narrow": {
+        "ex": "**Narrow** road.",
+        "tr": "**Dar** yol."
+    },
+    "nation": {
+        "ex": "Whole **nation**.",
+        "tr": "Tüm **ulus (millet)**."
+    },
+    "national": {
+        "ex": "**National** anthem.",
+        "tr": "**Ulusal** marş."
+    },
+    "native": {
+        "ex": "**Native** speaker.",
+        "tr": "**Ana** dili konuşan."
+    },
+    "natural": {
+        "ex": "**Natural** beauty.",
+        "tr": "**Doğal** güzellik."
+    },
+    "naturally": {
+        "ex": "Act **naturally**.",
+        "tr": "**Doğal** davran."
+    },
+    "nature": {
+        "ex": "Mother **nature**.",
+        "tr": "**Doğa** ana."
+    },
+    "naval": {
+        "ex": "**Naval** base.",
+        "tr": "**Deniz** üssü."
+    },
+    "navigation": {
+        "ex": "Satellite **navigation**.",
+        "tr": "Uydu **navigasyonu**."
+    },
+    "near": {
+        "ex": "**Near** the house.",
+        "tr": "Evin **yakınında**."
+    },
+    "nearby": {
+        "ex": "**Nearby** shop.",
+        "tr": "**Yakındaki** dükkan."
+    },
+    "nearly": {
+        "ex": "**Nearly** finished.",
+        "tr": "**Neredeyse** bitti."
+    },
+    "neat": {
+        "ex": "**Neat** and tidy.",
+        "tr": "**Düzenli** ve tertipli."
+    },
+    "necessarily": {
+        "ex": "Not **necessarily**.",
+        "tr": "**Zorunlu** (şart) değil."
+    },
+    "necessary": {
+        "ex": "**Necessary** steps.",
+        "tr": "**Gerekli** adımlar."
+    },
+    "neck": {
+        "ex": "Pain in the **neck**.",
+        "tr": "**Boyun** ağrısı (Deyim: Baş belası)."
+    },
+    "need": {
+        "ex": "I **need** help.",
+        "tr": "Yardıma **ihtiyacım** var."
+    },
+    "needle": {
+        "ex": "Thread the **needle**.",
+        "tr": "**İğneye** iplik geçir."
+    },
+    "negative": {
+        "ex": "**Negative** result.",
+        "tr": "**Negatif (olumsuz)** sonuç."
+    },
+    "neglect": {
+        "ex": "**Neglect** duty.",
+        "tr": "Görevi **ihmal et**."
+    },
+    "negotiate": {
+        "ex": "**Negotiate** a deal.",
+        "tr": "Bir anlaşma **müzakere et**."
+    },
+    "negotiation": {
+        "ex": "Peace **negotiations**.",
+        "tr": "Barış **müzakereleri**."
+    },
+    "neighbor": {
+        "ex": "Next door **neighbor**.",
+        "tr": "Kapı **komşusu**."
+    },
+    "neighborhood": {
+        "ex": "Safe **neighborhood**.",
+        "tr": "Güvenli **mahalle**."
+    },
+    "neither": {
+        "ex": "**Neither** one.",
+        "tr": "**Hiçbiri** (ne o ne bu)."
+    },
+    "nephew": {
+        "ex": "My **nephew**.",
+        "tr": "Benim **yeğenim** (erkek)."
+    },
+    "nerve": {
+        "ex": "Lose your **nerve**.",
+        "tr": "**Cesaretini** kaybet."
+    },
+    "nervous": {
+        "ex": "Feel **nervous**.",
+        "tr": "**Gergin** hisset."
+    },
+    "nest": {
+        "ex": "Bird **nest**.",
+        "tr": "Kuş **yuvası**."
+    },
+    "net": {
+        "ex": "Fishing **net**.",
+        "tr": "Balık **ağı**."
+    },
+    "network": {
+        "ex": "Computer **network**.",
+        "tr": "Bilgisayar **ağı**."
+    },
+    "neutral": {
+        "ex": "**Neutral** ground.",
+        "tr": "**Tarafsız** bölge."
+    },
+    "never": {
+        "ex": "**Never** give up.",
+        "tr": "**Asla** pes etme."
+    },
+    "nevertheless": {
+        "ex": "**Nevertheless**, I went.",
+        "tr": "**Yine de** gittim."
+    },
+    "new": {
+        "ex": "**New** car.",
+        "tr": "**Yeni** araba."
+    },
+    "newly": {
+        "ex": "**Newly** built.",
+        "tr": "**Yeni** inşa edilmiş."
+    },
+    "news": {
+        "ex": "Good **news**.",
+        "tr": "İyi **haber**."
+    },
+    "newspaper": {
+        "ex": "Read the **newspaper**.",
+        "tr": "**Gazete** oku."
+    },
+    "next": {
+        "ex": "**Next** week.",
+        "tr": "**Gelecek** hafta."
+    },
+    "nice": {
+        "ex": "**Nice** to meet you.",
+        "tr": "Tanıştığımıza **memnun oldum**."
+    },
+    "night": {
+        "ex": "Good **night**.",
+        "tr": "İyi **geceler**."
+    },
+    "nightmare": {
+        "ex": "Bad **nightmare**.",
+        "tr": "Kötü **kabus**."
+    },
+    "nine": {
+        "ex": "**Nine** o'clock.",
+        "tr": "Saat **dokuz**."
+    },
+    "no": {
+        "ex": "**No** problem.",
+        "tr": "Sorun **yok (hayır)**."
+    },
+    "nobody": {
+        "ex": "**Nobody** knows.",
+        "tr": "**Kimse** bilmez."
+    },
+    "nod": {
+        "ex": "**Nod** your head.",
+        "tr": "Başını **salla** (evet anlamında)."
+    },
+    "noise": {
+        "ex": "Loud **noise**.",
+        "tr": "Yüksek **gürültü**."
+    },
+    "noisy": {
+        "ex": "**Noisy** neighbors.",
+        "tr": "**Gürültülü** komşular."
+    },
+    "nominate": {
+        "ex": "**Nominate** a candidate.",
+        "tr": "Bir aday **göster**."
+    },
+    "nomination": {
+        "ex": "Accept **nomination**.",
+        "tr": "**Adaylığı** kabul et."
+    },
+    "none": {
+        "ex": "**None** of them.",
+        "tr": "Onların **hiçbiri**."
+    },
+    "nonsense": {
+        "ex": "Complete **nonsense**.",
+        "tr": "Tamamen **saçmalık**."
+    },
+    "noon": {
+        "ex": "At **noon**.",
+        "tr": "**Öğlen**."
+    },
+    "nor": {
+        "ex": "Neither rich **nor** poor.",
+        "tr": "Ne zengin **ne de** fakir."
+    },
+    "norm": {
+        "ex": "Social **norm**.",
+        "tr": "Sosyal **norm**."
+    },
+    "normal": {
+        "ex": "**Normal** life.",
+        "tr": "**Normal** hayat."
+    },
+    "normally": {
+        "ex": "**Normally** open.",
+        "tr": "**Normalde** açık."
+    },
+    "north": {
+        "ex": "Go **north**.",
+        "tr": "**Kuzeye** git."
+    },
+    "northern": {
+        "ex": "**Northern** lights.",
+        "tr": "**Kuzey** ışıkları."
+    },
+    "nose": {
+        "ex": "Runny **nose**.",
+        "tr": "Burun **akıntısı**."
+    },
+    "not": {
+        "ex": "**Not** ready.",
+        "tr": "Hazır **değil**."
+    },
+    "note": {
+        "ex": "Take **notes**.",
+        "tr": "**Not** al."
+    },
+    "nothing": {
+        "ex": "**Nothing** happened.",
+        "tr": "**Hiçbir şey** olmadı."
+    },
+    "notice": {
+        "ex": "**Notice** the sign.",
+        "tr": "İşareti **fark et**."
+    },
+    "noticeable": {
+        "ex": "**Noticeable** difference.",
+        "tr": "**Fark edilir** değişiklik."
+    },
+    "notion": {
+        "ex": "Vague **notion**.",
+        "tr": "Muğlak **kavram**."
+    },
+    "noun": {
+        "ex": "Common **noun**.",
+        "tr": "Cins **isim**."
+    },
+    "novel": {
+        "ex": "Write a **novel**.",
+        "tr": "Bir **roman** yaz."
+    },
+    "november": {
+        "ex": "In **November**.",
+        "tr": "**Kasım** ayında."
+    },
+    "now": {
+        "ex": "Right **now**.",
+        "tr": "Tam **şu an**."
+    },
+    "nowhere": {
+        "ex": "Go **nowhere**.",
+        "tr": "**Hiçbir yere** gitme."
+    },
+    "nuclear": {
+        "ex": "**Nuclear** energy.",
+        "tr": "**Nükleer** enerji."
+    },
+    "number": {
+        "ex": "Phone **number**.",
+        "tr": "Telefon **numarası**."
+    },
+    "numerous": {
+        "ex": "**Numerous** times.",
+        "tr": "**Sayısız** kez."
+    },
+    "nurse": {
+        "ex": "School **nurse**.",
+        "tr": "Okul **hemşiresi**."
+    },
+    "nursery": {
+        "ex": "Plant **nursery**.",
+        "tr": "Bitki **fidanlığı** (veya kreş)."
+    },
+    "nut": {
+        "ex": "Hard to crack a **nut**.",
+        "tr": "**Fındığı** kırmak zordur."
+    },
+    "nutrition": {
+        "ex": "Good **nutrition**.",
+        "tr": "İyi **beslenme**."
+    }
+}

@@ -1,0 +1,394 @@
+{
+    "pace": {
+        "ex": "Slow **pace**.",
+        "tr": "Yavaş **hız/tempo**."
+    },
+    "pack": {
+        "ex": "**Pack** your bags.",
+        "tr": "Çantalarını **topla**."
+    },
+    "package": {
+        "ex": "Mail **package**.",
+        "tr": "Posta **paketi**."
+    },
+    "page": {
+        "ex": "Turn the **page**.",
+        "tr": "**Sayfayı** çevir."
+    },
+    "pain": {
+        "ex": "Feel **pain**.",
+        "tr": "**Acı** hisset."
+    },
+    "painful": {
+        "ex": "**Painful** memory.",
+        "tr": "**Acı verici** anı."
+    },
+    "paint": {
+        "ex": "Wet **paint**.",
+        "tr": "Yaş **boya**."
+    },
+    "painter": {
+        "ex": "Famous **painter**.",
+        "tr": "Ünlü **ressam**."
+    },
+    "painting": {
+        "ex": "Oil **painting**.",
+        "tr": "Yağlı **boya tablo**."
+    },
+    "pair": {
+        "ex": "**Pair** of shoes.",
+        "tr": "Bir **çift** ayakkabı."
+    },
+    "palace": {
+        "ex": "Royal **palace**.",
+        "tr": "Kraliyet **sarayı**."
+    },
+    "pale": {
+        "ex": "**Pale** skin.",
+        "tr": "**Soluk** cilt."
+    },
+    "pan": {
+        "ex": "Frying **pan**.",
+        "tr": "Kızartma **tavası**."
+    },
+    "panel": {
+        "ex": "Control **panel**.",
+        "tr": "Kontrol **paneli**."
+    },
+    "panic": {
+        "ex": "Don't **panic**.",
+        "tr": "**Panik** yapma."
+    },
+    "pants": {
+        "ex": "Wear **pants**.",
+        "tr": "**Pantolon** giy."
+    },
+    "paper": {
+        "ex": "White **paper**.",
+        "tr": "Beyaz **kağıt**."
+    },
+    "parade": {
+        "ex": "Victory **parade**.",
+        "tr": "Zafer **geçit töreni**."
+    },
+    "paragraph": {
+        "ex": "First **paragraph**.",
+        "tr": "İlk **paragraf**."
+    },
+    "parallel": {
+        "ex": "**Parallel** lines.",
+        "tr": "**Paralel** çizgiler."
+    },
+    "parent": {
+        "ex": "Single **parent**.",
+        "tr": "Tek **ebeveyn**."
+    },
+    "park": {
+        "ex": "City **park**.",
+        "tr": "Şehir **parkı**."
+    },
+    "parliament": {
+        "ex": "Member of **parliament**.",
+        "tr": "**Parlamento** üyesi."
+    },
+    "part": {
+        "ex": "First **part**.",
+        "tr": "İlk **bölüm/kısım**."
+    },
+    "participate": {
+        "ex": "**Participate** in sports.",
+        "tr": "Sporlara **katıl**."
+    },
+    "participation": {
+        "ex": "Active **participation**.",
+        "tr": "Aktif **katılım**."
+    },
+    "particular": {
+        "ex": "**Particular** interest.",
+        "tr": "**Özel** ilgi."
+    },
+    "particularly": {
+        "ex": "**Particularly** good.",
+        "tr": "**Özellikle** iyi."
+    },
+    "partly": {
+        "ex": "**Partly** cloudy.",
+        "tr": "**Parçalı** bulutlu."
+    },
+    "partner": {
+        "ex": "Business **partner**.",
+        "tr": "İş **ortağı**."
+    },
+    "partnership": {
+        "ex": "In **partnership**.",
+        "tr": "**Ortaklık** içinde."
+    },
+    "party": {
+        "ex": "Birthday **party**.",
+        "tr": "Doğum günü **partisi**."
+    },
+    "pass": {
+        "ex": "**Pass** the salt.",
+        "tr": "Tuzu **uzat (geçir)**."
+    },
+    "passage": {
+        "ex": "Narrow **passage**.",
+        "tr": "Dar **geçit**."
+    },
+    "passenger": {
+        "ex": "Train **passenger**.",
+        "tr": "Tren **yolcusu**."
+    },
+    "passion": {
+        "ex": "Great **passion**.",
+        "tr": "Büyük **tutku**."
+    },
+    "passport": {
+        "ex": "Show **passport**.",
+        "tr": "**Pasaport** göster."
+    },
+    "past": {
+        "ex": "In the **past**.",
+        "tr": "**Geçmişte**."
+    },
+    "patch": {
+        "ex": "Vegetable **patch**.",
+        "tr": "Sebze **bahçesi (yaması)**."
+    },
+    "path": {
+        "ex": "Narrow **path**.",
+        "tr": "Dar **yol (patika)**."
+    },
+    "patience": {
+        "ex": "Have **patience**.",
+        "tr": "**Sabırlı** ol (sabrın olsun)."
+    },
+    "patient": {
+        "ex": "Be **patient**.",
+        "tr": "**Sabırlı** ol."
+    },
+    "patrol": {
+        "ex": "Police **patrol**.",
+        "tr": "Polis **devriyesi**."
+    },
+    "pattern": {
+        "ex": "Floral **pattern**.",
+        "tr": "Çiçekli **desen**."
+    },
+    "pause": {
+        "ex": "Brief **pause**.",
+        "tr": "Kısa **duraklama**."
+    },
+    "pay": {
+        "ex": "**Pay** the bill.",
+        "tr": "Hesabı **öde**."
+    },
+    "payment": {
+        "ex": "Make a **payment**.",
+        "tr": "Bir **ödeme** yap."
+    },
+    "peace": {
+        "ex": "World **peace**.",
+        "tr": "Dünya **barışı**."
+    },
+    "peaceful": {
+        "ex": "**Peaceful** protest.",
+        "tr": "**Barışçıl** protesto."
+    },
+    "peak": {
+        "ex": "Mountain **peak**.",
+        "tr": "Dağ **zirvesi**."
+    },
+    "pen": {
+        "ex": "Blue **pen**.",
+        "tr": "Mavi **tükenmez kalem**."
+    },
+    "penalty": {
+        "ex": "Death **penalty**.",
+        "tr": "Ölüm **cezası**."
+    },
+    "pencil": {
+        "ex": "Sharpen the **pencil**.",
+        "tr": "**Kurşun kalemi** aç."
+    },
+    "people": {
+        "ex": "Many **people**.",
+        "tr": "Birçok **insan**."
+    },
+    "pepper": {
+        "ex": "Black **pepper**.",
+        "tr": "Kara **biber**."
+    },
+    "per": {
+        "ex": "Miles **per** hour.",
+        "tr": "Saat **başına** mil."
+    },
+    "perceive": {
+        "ex": "**Perceive** danger.",
+        "tr": "Tehlikeyi **algıla**."
+    },
+    "percentage": {
+        "ex": "Small **percentage**.",
+        "tr": "Küçük **yüzde**."
+    },
+    "perception": {
+        "ex": "Visual **perception**.",
+        "tr": "Görsel **algı**."
+    },
+    "perfect": {
+        "ex": "**Perfect** day.",
+        "tr": "**Mükemmel** gün."
+    },
+    "perform": {
+        "ex": "**Perform** on stage.",
+        "tr": "Sahnede **performans sergile**."
+    },
+    "performance": {
+        "ex": "Live **performance**.",
+        "tr": "Canlı **performans**."
+    },
+    "perhaps": {
+        "ex": "**Perhaps** so.",
+        "tr": "**Belki** öyledir."
+    },
+    "period": {
+        "ex": "Short **period**.",
+        "tr": "Kısa **dönem**."
+    },
+    "permanent": {
+        "ex": "**Permanent** job.",
+        "tr": "**Kalıcı (daimi)** iş."
+    },
+    "permission": {
+        "ex": "Ask **permission**.",
+        "tr": "**İzin** iste."
+    },
+    "permit": {
+        "ex": "Work **permit**.",
+        "tr": "Çalışma **izni**."
+    },
+    "person": {
+        "ex": "Nice **person**.",
+        "tr": "İyi **insan (kişi)**."
+    },
+    "personal": {
+        "ex": "**Personal** trainer.",
+        "tr": "**Kişisel** antrenör."
+    },
+    "personality": {
+        "ex": "Strong **personality**.",
+        "tr": "Güçlü **kişilik**."
+    },
+    "personally": {
+        "ex": "I **personally** think.",
+        "tr": "**Şahsen** düşünüyorum."
+    },
+    "perspective": {
+        "ex": "New **perspective**.",
+        "tr": "Yeni **bakış açısı**."
+    },
+    "persuade": {
+        "ex": "**Persuade** him.",
+        "tr": "Onu **ikna et**."
+    },
+    "pet": {
+        "ex": "Family **pet**.",
+        "tr": "Aile **evcil hayvanı**."
+    },
+    "phase": {
+        "ex": "Initial **phase**.",
+        "tr": "Başlangıç **aşaması**."
+    },
+    "philosophy": {
+        "ex": "Moral **philosophy**.",
+        "tr": "Ahlak **felsefesi**."
+    },
+    "phone": {
+        "ex": "Mobile **phone**.",
+        "tr": "Cep **telefonu**."
+    },
+    "photo": {
+        "ex": "Take a **photo**.",
+        "tr": "Bir **fotoğraf** çek."
+    },
+    "photograph": {
+        "ex": "Old **photograph**.",
+        "tr": "Eski **fotoğraf**."
+    },
+    "photographer": {
+        "ex": "Professional **photographer**.",
+        "tr": "Profesyonel **fotoğrafçı**."
+    },
+    "phrase": {
+        "ex": "Common **phrase**.",
+        "tr": "Yaygın **ifade**."
+    },
+    "physical": {
+        "ex": "**Physical** fitness.",
+        "tr": "**Fiziksel** uygunluk."
+    },
+    "physics": {
+        "ex": "Laws of **physics**.",
+        "tr": "**Fizik** kuralları."
+    },
+    "piano": {
+        "ex": "Play **piano**.",
+        "tr": "**Piyano** çal."
+    },
+    "pick": {
+        "ex": "**Pick** a card.",
+        "tr": "Bir kart **seç**."
+    },
+    "picture": {
+        "ex": "Paint a **picture**.",
+        "tr": "Bir **resim** yap."
+    },
+    "piece": {
+        "ex": "**Piece** of paper.",
+        "tr": "Kağıt **parçası**."
+    },
+    "pig": {
+        "ex": "Fat **pig**.",
+        "tr": "Şişman **domuz**."
+    },
+    "pile": {
+        "ex": "**Pile** of books.",
+        "tr": "Kitap **yığını**."
+    },
+    "pill": {
+        "ex": "Take a **pill**.",
+        "tr": "Bir **hap** al."
+    },
+    "pilot": {
+        "ex": "Airline **pilot**.",
+        "tr": "Havayolu **pilotu**."
+    },
+    "pin": {
+        "ex": "Safety **pin**.",
+        "tr": "Çengelli **iğne**."
+    },
+    "pine": {
+        "ex": "**Pine** tree.",
+        "tr": "**Çam** ağacı."
+    },
+    "pink": {
+        "ex": "**Pink** dress.",
+        "tr": "**Pembe** elbise."
+    },
+    "pipe": {
+        "ex": "Water **pipe**.",
+        "tr": "Su **borusu**."
+    },
+    "pitch": {
+        "ex": "Football **pitch**.",
+        "tr": "Futbol **sahası**."
+    },
+    "pity": {
+        "ex": "What a **pity**.",
+        "tr": "Ne **yazık**."
+    },
+    "place": {
+        "ex": "Nice **place**.",
+        "tr": "Güzel **yer**."
+    }
+}

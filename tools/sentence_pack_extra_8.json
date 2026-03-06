@@ -1,0 +1,202 @@
+{
+    "clash": {
+        "ex": "Culture **clash**.",
+        "tr": "Kültür **çatışması**."
+    },
+    "classic": {
+        "ex": "**Classic** car.",
+        "tr": "**Klasik** araba."
+    },
+    "classical": {
+        "ex": "**Classical** music.",
+        "tr": "**Klasik** müzik."
+    },
+    "classification": {
+        "ex": "Data **classification**.",
+        "tr": "Veri **sınıflandırması**."
+    },
+    "classify": {
+        "ex": "**Classify** documents.",
+        "tr": "Belgeleri **sınıflandır**."
+    },
+    "classroom": {
+        "ex": "Empty **classroom**.",
+        "tr": "Boş **sınıf**."
+    },
+    "clause": {
+        "ex": "Contract **clause**.",
+        "tr": "Sözleşme **maddesi**."
+    },
+    "clay": {
+        "ex": "Model with **clay**.",
+        "tr": "**Kil** ile modelle."
+    },
+    "cleaner": {
+        "ex": "Vacuum **cleaner**.",
+        "tr": "Elektrik **süpürgesi**."
+    },
+    "cleanup": {
+        "ex": "Beach **cleanup**.",
+        "tr": "Sahil **temizliği**."
+    },
+    "clergy": {
+        "ex": "Local **clergy**.",
+        "tr": "Yerel **din adamları**."
+    },
+    "clerk": {
+        "ex": "Office **clerk**.",
+        "tr": "Ofis **memuru**."
+    },
+    "clever": {
+        "ex": "Very **clever**.",
+        "tr": "Çok **zeki**."
+    },
+    "click": {
+        "ex": "**Click** the button.",
+        "tr": "Düğmeye **tıkla**."
+    },
+    "client": {
+        "ex": "Important **client**.",
+        "tr": "Önemli **müşteri**."
+    },
+    "cliff": {
+        "ex": "High **cliff**.",
+        "tr": "Yüksek **uçurum**."
+    },
+    "climate": {
+        "ex": "**Climate** change.",
+        "tr": "**İklim** değişikliği."
+    },
+    "climb": {
+        "ex": "**Climb** the mountain.",
+        "tr": "Dağa **tırman**."
+    },
+    "clinic": {
+        "ex": "Medical **clinic**.",
+        "tr": "Tıbbi **klinik**."
+    },
+    "clinical": {
+        "ex": "**Clinical** trial.",
+        "tr": "**Klinik** deneme."
+    },
+    "clip": {
+        "ex": "Video **clip**.",
+        "tr": "Video **klip**."
+    },
+    "cloak": {
+        "ex": "Dark **cloak**.",
+        "tr": "Karanlık **pelerin**."
+    },
+    "clone": {
+        "ex": "**Clone** the sheep.",
+        "tr": "Koyunu **klonla**."
+    },
+    "closure": {
+        "ex": "Need **closure**.",
+        "tr": "**Kapanış** gerekli."
+    },
+    "cloth": {
+        "ex": "Soft **cloth**.",
+        "tr": "Yumuşak **kumaş**."
+    },
+    "clothing": {
+        "ex": "Winter **clothing**.",
+        "tr": "Kış **giysileri**."
+    },
+    "clue": {
+        "ex": "Find a **clue**.",
+        "tr": "Bir **ipucu** bul."
+    },
+    "cluster": {
+        "ex": "Star **cluster**.",
+        "tr": "Yıldız **kümesi**."
+    },
+    "coach": {
+        "ex": "Football **coach**.",
+        "tr": "Futbol **koçu**."
+    },
+    "coal": {
+        "ex": "**Coal** mine.",
+        "tr": "**Kömür** madeni."
+    },
+    "coalition": {
+        "ex": "Political **coalition**.",
+        "tr": "Siyasi **koalisyon**."
+    },
+    "coastal": {
+        "ex": "**Coastal** area.",
+        "tr": "**Kıyı** bölgesi."
+    },
+    "cocktail": {
+        "ex": "Fruit **cocktail**.",
+        "tr": "Meyve **kokteyli**."
+    },
+    "code": {
+        "ex": "Dress **code**.",
+        "tr": "Kıyafet **kuralı**."
+    },
+    "cognitive": {
+        "ex": "**Cognitive** skills.",
+        "tr": "**Bilişsel** beceriler."
+    },
+    "coherent": {
+        "ex": "**Coherent** argument.",
+        "tr": "**Tutarlı** argüman."
+    },
+    "coin": {
+        "ex": "Gold **coin**.",
+        "tr": "Altın **sikke**."
+    },
+    "coincidence": {
+        "ex": "What a **coincidence**!",
+        "tr": "Ne **tesadüf**!"
+    },
+    "collaboration": {
+        "ex": "Team **collaboration**.",
+        "tr": "Takım **işbirliği**."
+    },
+    "collapse": {
+        "ex": "Building **collapse**.",
+        "tr": "Bina **çöküşü**."
+    },
+    "collar": {
+        "ex": "Shirt **collar**.",
+        "tr": "Gömlek **yakası**."
+    },
+    "colleague": {
+        "ex": "Work **colleague**.",
+        "tr": "İş **arkadaşı**."
+    },
+    "collective": {
+        "ex": "**Collective** action.",
+        "tr": "**Toplu** eylem."
+    },
+    "collector": {
+        "ex": "Art **collector**.",
+        "tr": "Sanat **koleksiyoncusu**."
+    },
+    "colonial": {
+        "ex": "**Colonial** era.",
+        "tr": "**Sömürge** dönemi."
+    },
+    "colony": {
+        "ex": "Ant **colony**.",
+        "tr": "Karınca **kolonisi**."
+    },
+    "column": {
+        "ex": "Stone **column**.",
+        "tr": "Taş **sütun**."
+    },
+    "combat": {
+        "ex": "**Combat** training.",
+        "tr": "**Savaş** eğitimi."
+    },
+    "combination": {
+        "ex": "Winning **combination**.",
+        "tr": "Kazanan **kombinasyon**."
+    },
+    "combine": {
+        "ex": "**Combine** efforts.",
+        "tr": "Çabaları **birleştir**."
+    }
+}

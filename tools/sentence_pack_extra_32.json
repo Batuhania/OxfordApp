@@ -1,0 +1,434 @@
+{
+    "plain": {
+        "ex": "**Plain** water.",
+        "tr": "**Sade** su."
+    },
+    "plan": {
+        "ex": "Make a **plan**.",
+        "tr": "Bir **plan** yap."
+    },
+    "plane": {
+        "ex": "Travel by **plane**.",
+        "tr": "**Uçakla** seyahat et."
+    },
+    "planet": {
+        "ex": "Blue **planet**.",
+        "tr": "Mavi **gezegen**."
+    },
+    "planning": {
+        "ex": "Urban **planning**.",
+        "tr": "Şehir **planlama**."
+    },
+    "plant": {
+        "ex": "Water the **plant**.",
+        "tr": "**Bitkiyi** sula."
+    },
+    "plastic": {
+        "ex": "**Plastic** bag.",
+        "tr": "**Plastik** poşet."
+    },
+    "plate": {
+        "ex": "Empty **plate**.",
+        "tr": "Boş **tabak**."
+    },
+    "platform": {
+        "ex": "Train **platform**.",
+        "tr": "Tren **platformu (peronu)**."
+    },
+    "play": {
+        "ex": "**Play** games.",
+        "tr": "Oyun **oyna**."
+    },
+    "player": {
+        "ex": "Football **player**.",
+        "tr": "Futbol **oyuncusu**."
+    },
+    "pleasant": {
+        "ex": "**Pleasant** surprise.",
+        "tr": "**Hoş** sürpriz."
+    },
+    "please": {
+        "ex": "**Please** help.",
+        "tr": "**Lütfen** yardım et."
+    },
+    "pleased": {
+        "ex": "I am **pleased**.",
+        "tr": "**Memnunum**."
+    },
+    "pleasure": {
+        "ex": "My **pleasure**.",
+        "tr": "Benim için **zevk**."
+    },
+    "plenty": {
+        "ex": "**Plenty** of time.",
+        "tr": "**Bol** zaman."
+    },
+    "plot": {
+        "ex": "Movie **plot**.",
+        "tr": "Film **konusu (kurgusu)**."
+    },
+    "plus": {
+        "ex": "Two **plus** two.",
+        "tr": "İki **artı** iki."
+    },
+    "pocket": {
+        "ex": "Empty **pocket**.",
+        "tr": "Boş **cep**."
+    },
+    "poem": {
+        "ex": "Write a **poem**.",
+        "tr": "Bir **şiir** yaz."
+    },
+    "poet": {
+        "ex": "Famous **poet**.",
+        "tr": "Ünlü **şair**."
+    },
+    "poetry": {
+        "ex": "Love **poetry**.",
+        "tr": "Aşk **şiiri**."
+    },
+    "point": {
+        "ex": "Good **point**.",
+        "tr": "İyi **nokta**."
+    },
+    "poison": {
+        "ex": "Rat **poison**.",
+        "tr": "Fare **zehiri**."
+    },
+    "police": {
+        "ex": "Call the **police**.",
+        "tr": "**Polisi** ara."
+    },
+    "policy": {
+        "ex": "Company **policy**.",
+        "tr": "Şirket **politikası**."
+    },
+    "polite": {
+        "ex": "Be **polite**.",
+        "tr": "**Kibar** ol."
+    },
+    "political": {
+        "ex": "**Political** party.",
+        "tr": "**Siyasi** parti."
+    },
+    "politician": {
+        "ex": "Local **politician**.",
+        "tr": "Yerel **politikacı**."
+    },
+    "politics": {
+        "ex": "Discuss **politics**.",
+        "tr": "**Siyaset** tartış."
+    },
+    "pollution": {
+        "ex": "Air **pollution**.",
+        "tr": "Hava **kirliliği**."
+    },
+    "pool": {
+        "ex": "Swimming **pool**.",
+        "tr": "Yüzme **havuzu**."
+    },
+    "poor": {
+        "ex": "**Poor** quality.",
+        "tr": "**Kötü (fakir)** kalite."
+    },
+    "pop": {
+        "ex": "**Pop** music.",
+        "tr": "**Pop** müzik."
+    },
+    "popular": {
+        "ex": "**Popular** song.",
+        "tr": "**Popüler** şarkı."
+    },
+    "population": {
+        "ex": "World **population**.",
+        "tr": "Dünya **nüfusu**."
+    },
+    "port": {
+        "ex": "Sea **port**.",
+        "tr": "Deniz **limanı**."
+    },
+    "portion": {
+        "ex": "Small **portion**.",
+        "tr": "Küçük **porsiyon**."
+    },
+    "portrait": {
+        "ex": "Family **portrait**.",
+        "tr": "Aile **portresi**."
+    },
+    "position": {
+        "ex": "High **position**.",
+        "tr": "Yüksek **pozisyon**."
+    },
+    "positive": {
+        "ex": "**Positive** attitude.",
+        "tr": "**Pozitif (olumlu)** tutum."
+    },
+    "possess": {
+        "ex": "**Possess** land.",
+        "tr": "Araziye **sahip ol**."
+    },
+    "possession": {
+        "ex": "Personal **possessions**.",
+        "tr": "Kişisel **eşyalar**."
+    },
+    "possibility": {
+        "ex": "No **possibility**.",
+        "tr": "**İhtimal** yok."
+    },
+    "possible": {
+        "ex": "Is it **possible**?",
+        "tr": "**Mümkün** mü?"
+    },
+    "possibly": {
+        "ex": "**Possibly** true.",
+        "tr": "**Muhtemelen** doğru."
+    },
+    "post": {
+        "ex": "**Post** a letter.",
+        "tr": "Bir mektup **postala**."
+    },
+    "pot": {
+        "ex": "Cooking **pot**.",
+        "tr": "Yemek **tenceresi**."
+    },
+    "potato": {
+        "ex": "Baked **potato**.",
+        "tr": "Fırınlanmış **patates**."
+    },
+    "potential": {
+        "ex": "Full **potential**.",
+        "tr": "Tam **potansiyel**."
+    },
+    "pound": {
+        "ex": "One **pound**.",
+        "tr": "Bir **sterlin (pound)**."
+    },
+    "pour": {
+        "ex": "**Pour** the water.",
+        "tr": "Suyu **dök**."
+    },
+    "poverty": {
+        "ex": "Fight **poverty**.",
+        "tr": "**Yoksullukla** savaş."
+    },
+    "powder": {
+        "ex": "White **powder**.",
+        "tr": "Beyaz **toz**."
+    },
+    "power": {
+        "ex": "Solar **power**.",
+        "tr": "Güneş **enerjisi (gücü)**."
+    },
+    "powerful": {
+        "ex": "**Powerful** engine.",
+        "tr": "**Güçlü** motor."
+    },
+    "practical": {
+        "ex": "**Practical** advice.",
+        "tr": "**Pratik** tavsiye."
+    },
+    "practice": {
+        "ex": "Daily **practice**.",
+        "tr": "Günlük **pratik (alıştırma)**."
+    },
+    "praise": {
+        "ex": "**Praise** God.",
+        "tr": "Tanrı'ya **şükret (öv)**."
+    },
+    "pray": {
+        "ex": "**Pray** for peace.",
+        "tr": "Barış için **dua et**."
+    },
+    "prayer": {
+        "ex": "Morning **prayer**.",
+        "tr": "Sabah **duası**."
+    },
+    "qualify": {
+        "ex": "**Qualify** for finals.",
+        "tr": "Finallere **hak kazan**."
+    },
+    "quality": {
+        "ex": "High **quality**.",
+        "tr": "Yüksek **kalite**."
+    },
+    "quantity": {
+        "ex": "Large **quantity**.",
+        "tr": "Büyük **miktar**."
+    },
+    "quarter": {
+        "ex": "First **quarter**.",
+        "tr": "İlk **çeyrek**."
+    },
+    "queen": {
+        "ex": "The **Queen**.",
+        "tr": "**Kraliçe**."
+    },
+    "question": {
+        "ex": "Ask a **question**.",
+        "tr": "Bir **soru** sor."
+    },
+    "quick": {
+        "ex": "**Quick** answer.",
+        "tr": "**Hızlı** cevap."
+    },
+    "quickly": {
+        "ex": "Run **quickly**.",
+        "tr": "**Hızlıca** koş."
+    },
+    "quiet": {
+        "ex": "Be **quiet**.",
+        "tr": "**Sessiz** ol."
+    },
+    "quite": {
+        "ex": "**Quite** good.",
+        "tr": "**Oldukça** iyi."
+    },
+    "quote": {
+        "ex": "Famous **quote**.",
+        "tr": "Ünlü **alıntı**."
+    },
+    "race": {
+        "ex": "Car **race**.",
+        "tr": "Araba **yarışı**."
+    },
+    "racial": {
+        "ex": "**Racial** equality.",
+        "tr": "**Irksal** eşitlik."
+    },
+    "radical": {
+        "ex": "**Radical** change.",
+        "tr": "**Radikal (köklü)** değişim."
+    },
+    "radio": {
+        "ex": "Listen to **radio**.",
+        "tr": "**Radyo** dinle."
+    },
+    "rail": {
+        "ex": "**Rail** travel.",
+        "tr": "**Demiryolu** seyahati."
+    },
+    "railway": {
+        "ex": "**Railway** station.",
+        "tr": "**Demiryolu** istasyonu."
+    },
+    "rain": {
+        "ex": "Heavy **rain**.",
+        "tr": "Şiddetli **yağmur**."
+    },
+    "raise": {
+        "ex": "**Raise** your hand.",
+        "tr": "Elini **kaldır**."
+    },
+    "range": {
+        "ex": "Price **range**.",
+        "tr": "Fiyat **aralığı**."
+    },
+    "rank": {
+        "ex": "High **rank**.",
+        "tr": "Yüksek **rütbe**."
+    },
+    "rapid": {
+        "ex": "**Rapid** growth.",
+        "tr": "**Hızlı** büyüme."
+    },
+    "rare": {
+        "ex": "**Rare** species.",
+        "tr": "**Nadir** türler."
+    },
+    "rarely": {
+        "ex": "I **rarely** go.",
+        "tr": "**Nadiren** giderim."
+    },
+    "rate": {
+        "ex": "Interest **rate**.",
+        "tr": "Faiz **oranı**."
+    },
+    "rather": {
+        "ex": "I'd **rather** stay.",
+        "tr": "Kalmayı **tercih ederim**."
+    },
+    "raw": {
+        "ex": "**Raw** meat.",
+        "tr": "**Çiğ** et."
+    },
+    "reach": {
+        "ex": "**Reach** the top.",
+        "tr": "Zirveye **ulaş**."
+    },
+    "react": {
+        "ex": "**React** quickly.",
+        "tr": "Hızlı **tepki ver**."
+    },
+    "reaction": {
+        "ex": "Chemical **reaction**.",
+        "tr": "Kimyasal **reaksiyon**."
+    },
+    "read": {
+        "ex": "**Read** a book.",
+        "tr": "Bir kitap **oku**."
+    },
+    "reader": {
+        "ex": " avid **reader**.",
+        "tr": "Hevesli **okuyucu**."
+    },
+    "reading": {
+        "ex": "Love **reading**.",
+        "tr": "**Okumayı** severim."
+    },
+    "ready": {
+        "ex": "Are you **ready**?",
+        "tr": "**Hazır** mısın?"
+    },
+    "real": {
+        "ex": "**Real** world.",
+        "tr": "**Gerçek** dünya."
+    },
+    "realistic": {
+        "ex": "**Realistic** goal.",
+        "tr": "**Gerçekçi** hedef."
+    },
+    "reality": {
+        "ex": "Face **reality**.",
+        "tr": "**Gerçekle** yüzleş."
+    },
+    "realize": {
+        "ex": "**Realize** the truth.",
+        "tr": "Gerçeği **fark et**."
+    },
+    "really": {
+        "ex": "**Really** good.",
+        "tr": "**Gerçekten** iyi."
+    },
+    "reason": {
+        "ex": "Good **reason**.",
+        "tr": "İyi **sebep**."
+    },
+    "reasonable": {
+        "ex": "**Reasonable** price.",
+        "tr": "**Makul** fiyat."
+    },
+    "recall": {
+        "ex": "**Recall** memories.",
+        "tr": "Anıları **hatırla**."
+    },
+    "receipt": {
+        "ex": "Keep the **receipt**.",
+        "tr": "**Fişi** sakla."
+    },
+    "receive": {
+        "ex": "**Receive** a letter.",
+        "tr": "Bir mektup **al**."
+    },
+    "recent": {
+        "ex": "**Recent** events.",
+        "tr": "**Son** olaylar."
+    },
+    "recently": {
+        "ex": "Met **recently**.",
+        "tr": "**Yakın zamanda** tanıştık."
+    },
+    "reception": {
+        "ex": "Wedding **reception**.",
+        "tr": "Düğün **resopsiyonu**."
+    }
+}

@@ -1,0 +1,454 @@
+{
+    "machine": {
+        "ex": "Washing **machine**.",
+        "tr": "Çamaşır **makinesi**."
+    },
+    "machinery": {
+        "ex": "Heavy **machinery**.",
+        "tr": "Ağır **makine**."
+    },
+    "mad": {
+        "ex": "Are you **mad**?",
+        "tr": "**Deli** misin (kızgın mısın)?"
+    },
+    "magazine": {
+        "ex": "Fashion **magazine**.",
+        "tr": "Moda **dergisi**."
+    },
+    "magic": {
+        "ex": "Do **magic**.",
+        "tr": "**Sihir** yap."
+    },
+    "magnet": {
+        "ex": "Refrigerator **magnet**.",
+        "tr": "Buzdolabı **mıknatısı**."
+    },
+    "magnetic": {
+        "ex": "**Magnetic** field.",
+        "tr": "**Manyetik** alan."
+    },
+    "magnificent": {
+        "ex": "**Magnificent** view.",
+        "tr": "**Muhteşem** manzara."
+    },
+    "magnitude": {
+        "ex": "Order of **magnitude**.",
+        "tr": "**Büyüklük** mertebesi."
+    },
+    "mail": {
+        "ex": "Send **mail**.",
+        "tr": "**Posta** gönder."
+    },
+    "main": {
+        "ex": "**Main** street.",
+        "tr": "**Ana** cadde."
+    },
+    "mainly": {
+        "ex": "**Mainly** due to.",
+        "tr": "**Esas olarak** şundan dolayı."
+    },
+    "maintain": {
+        "ex": "**Maintain** speed.",
+        "tr": "Hızı **koru**."
+    },
+    "maintenance": {
+        "ex": "Car **maintenance**.",
+        "tr": "Araba **bakımı**."
+    },
+    "major": {
+        "ex": "**Major** problem.",
+        "tr": "**Büyük (ana)** sorun."
+    },
+    "majority": {
+        "ex": "Great **majority**.",
+        "tr": "Büyük **çoğunluk**."
+    },
+    "make": {
+        "ex": "**Make** coffee.",
+        "tr": "Kahve **yap**."
+    },
+    "maker": {
+        "ex": "Decision **maker**.",
+        "tr": "Karar **verici**."
+    },
+    "makeup": {
+        "ex": "Wear **makeup**.",
+        "tr": "**Makyaj** yap."
+    },
+    "male": {
+        "ex": "**Male** voice.",
+        "tr": "**Erkek** sesi."
+    },
+    "mall": {
+        "ex": "Shopping **mall**.",
+        "tr": "Alışveriş **merkezi**."
+    },
+    "man": {
+        "ex": "Tall **man**.",
+        "tr": "Uzun **adam**."
+    },
+    "manage": {
+        "ex": "**Manage** time.",
+        "tr": "Zamanı **yönet**."
+    },
+    "management": {
+        "ex": "Project **management**.",
+        "tr": "Proje **yönetimi**."
+    },
+    "manager": {
+        "ex": "Bank **manager**.",
+        "tr": "Banka **müdürü**."
+    },
+    "manner": {
+        "ex": "In a respectful **manner**.",
+        "tr": "Saygılı bir **tarzda**."
+    },
+    "manufacture": {
+        "ex": "**Manufacture** cars.",
+        "tr": "Araba **üret**."
+    },
+    "manufacturing": {
+        "ex": "**Manufacturing** plant.",
+        "tr": "**Üretim** tesisi."
+    },
+    "many": {
+        "ex": "**Many** thanks.",
+        "tr": "**Çok** teşekkürler."
+    },
+    "map": {
+        "ex": "Road **map**.",
+        "tr": "Yol **haritası**."
+    },
+    "marathon": {
+        "ex": "Run a **marathon**.",
+        "tr": "Bir **maraton** koş."
+    },
+    "marble": {
+        "ex": "**Marble** floor.",
+        "tr": "**Mermer** zemin."
+    },
+    "march": {
+        "ex": "In **March**.",
+        "tr": "**Mart** ayında."
+    },
+    "margin": {
+        "ex": "Profit **margin**.",
+        "tr": "Kâr **marjı**."
+    },
+    "marine": {
+        "ex": "**Marine** life.",
+        "tr": "**Deniz** yaşamı."
+    },
+    "mark": {
+        "ex": "**Mark** the date.",
+        "tr": "Tarihi **işaretle**."
+    },
+    "market": {
+        "ex": "Stock **market**.",
+        "tr": "Borsa (**Piyasa**)."
+    },
+    "marketing": {
+        "ex": "Digital **marketing**.",
+        "tr": "Dijital **pazarlama**."
+    },
+    "marriage": {
+        "ex": "Happy **marriage**.",
+        "tr": "Mutlu **evlilik**."
+    },
+    "married": {
+        "ex": "Get **married**.",
+        "tr": "**Evlen**."
+    },
+    "marry": {
+        "ex": "**Marry** me.",
+        "tr": "Benimle **evlen**."
+    },
+    "marvelous": {
+        "ex": "**Marvelous** idea.",
+        "tr": "**Harika** fikir."
+    },
+    "mask": {
+        "ex": "Wear a **mask**.",
+        "tr": "Bir **maske** tak."
+    },
+    "mass": {
+        "ex": "**Mass** media.",
+        "tr": "**Kitle** iletişim araçları."
+    },
+    "massive": {
+        "ex": "**Massive** attack.",
+        "tr": "**Büyük (devasa)** saldırı."
+    },
+    "master": {
+        "ex": "**Master** of arts.",
+        "tr": "Sanat **ustası**."
+    },
+    "match": {
+        "ex": "Football **match**.",
+        "tr": "Futbol **maçı**."
+    },
+    "mate": {
+        "ex": "Class **mate**.",
+        "tr": "Sınıf **arkadaşı**."
+    },
+    "material": {
+        "ex": "Raw **material**.",
+        "tr": "Ham **madde**."
+    },
+    "math": {
+        "ex": "Do **math**.",
+        "tr": "**Matematik** yap."
+    },
+    "mathematics": {
+        "ex": "Study **mathematics**.",
+        "tr": "**Matematik** çalış."
+    },
+    "matter": {
+        "ex": "It doesn't **matter**.",
+        "tr": "**Fark etmez** (Önemli değil)."
+    },
+    "maximum": {
+        "ex": "**Maximum** speed.",
+        "tr": "**Maksimum** hız."
+    },
+    "may": {
+        "ex": "**May** I come in?",
+        "tr": "İçeri girebilir **miyim**?"
+    },
+    "maybe": {
+        "ex": "**Maybe** later.",
+        "tr": "**Belki** sonra."
+    },
+    "mayor": {
+        "ex": "Elect a **mayor**.",
+        "tr": "Bir **belediye başkanı** seç."
+    },
+    "me": {
+        "ex": "Help **me**.",
+        "tr": "**Bana** yardım et."
+    },
+    "meal": {
+        "ex": "Hot **meal**.",
+        "tr": "Sıcak **öğün (yemek)**."
+    },
+    "mean": {
+        "ex": "What do you **mean**?",
+        "tr": "Ne **demek** istiyorsun?"
+    },
+    "meaning": {
+        "ex": "Hidden **meaning**.",
+        "tr": "Gizli **anlam**."
+    },
+    "meaningful": {
+        "ex": "**Meaningful** conversation.",
+        "tr": "**Anlamlı** sohbet."
+    },
+    "means": {
+        "ex": "**Means** of transport.",
+        "tr": "Ulaşım **araçları**."
+    },
+    "measure": {
+        "ex": "**Measure** the length.",
+        "tr": "Uzunluğu **ölç**."
+    },
+    "measurement": {
+        "ex": "Take **measurements**.",
+        "tr": "**Ölçü** al."
+    },
+    "meat": {
+        "ex": "Red **meat**.",
+        "tr": "Kırmızı **et**."
+    },
+    "mechanic": {
+        "ex": "Car **mechanic**.",
+        "tr": "Araba **tamircisi**."
+    },
+    "mechanical": {
+        "ex": "**Mechanical** engineer.",
+        "tr": "**Makine** mühendisi."
+    },
+    "mechanism": {
+        "ex": "Defense **mechanism**.",
+        "tr": "Savunma **mekanizması**."
+    },
+    "medal": {
+        "ex": "Gold **medal**.",
+        "tr": "Altın **madalya**."
+    },
+    "media": {
+        "ex": "Social **media**.",
+        "tr": "Sosyal **medya**."
+    },
+    "medical": {
+        "ex": "**Medical** school.",
+        "tr": "**Tıp** fakültesi."
+    },
+    "medication": {
+        "ex": "Take **medication**.",
+        "tr": "**İlaç** al."
+    },
+    "medicine": {
+        "ex": "Study **medicine**.",
+        "tr": "**Tıp** oku."
+    },
+    "medium": {
+        "ex": "**Medium** size.",
+        "tr": "**Orta** boy."
+    },
+    "meet": {
+        "ex": "**Meet** friends.",
+        "tr": "Arkadaşlarla **buluş**."
+    },
+    "meeting": {
+        "ex": "Business **meeting**.",
+        "tr": "İş **toplantısı**."
+    },
+    "melt": {
+        "ex": "Ice **melts**.",
+        "tr": "Buz **erir**."
+    },
+    "member": {
+        "ex": "Club **member**.",
+        "tr": "Kulüp **üyesi**."
+    },
+    "membership": {
+        "ex": "Gym **membership**.",
+        "tr": "Spor salonu **üyeliği**."
+    },
+    "memory": {
+        "ex": "Good **memory**.",
+        "tr": "İyi **hafıza**."
+    },
+    "mental": {
+        "ex": "**Mental** health.",
+        "tr": "**Akıl** sağlığı."
+    },
+    "mention": {
+        "ex": "Don't **mention** it.",
+        "tr": "Lafı bile **olmaz** (değinme)."
+    },
+    "menu": {
+        "ex": "Lunch **menu**.",
+        "tr": "Öğle yemeği **menüsü**."
+    },
+    "mercy": {
+        "ex": "Show **mercy**.",
+        "tr": "**Merhamet** göster."
+    },
+    "mere": {
+        "ex": "A **mere** child.",
+        "tr": "**Sadece** bir çocuk."
+    },
+    "merely": {
+        "ex": "**Merely** a joke.",
+        "tr": "**Sadece** bir şaka."
+    },
+    "mess": {
+        "ex": "What a **mess**!",
+        "tr": "Ne **dağınıklık**!"
+    },
+    "message": {
+        "ex": "Text **message**.",
+        "tr": "Metin **mesajı**."
+    },
+    "metal": {
+        "ex": "Heavy **metal**.",
+        "tr": "Ağır **metal**."
+    },
+    "method": {
+        "ex": "Scientific **method**.",
+        "tr": "Bilimsel **yöntem**."
+    },
+    "metro": {
+        "ex": "Take the **metro**.",
+        "tr": "**Metroya** bin."
+    },
+    "middle": {
+        "ex": "In the **middle**.",
+        "tr": "**Ortada**."
+    },
+    "midnight": {
+        "ex": "At **midnight**.",
+        "tr": "**Gece yarısı**."
+    },
+    "might": {
+        "ex": "It **might** rain.",
+        "tr": "Yağmur **yağabilir**."
+    },
+    "migration": {
+        "ex": "Bird **migration**.",
+        "tr": "Kuş **göçü**."
+    },
+    "mild": {
+        "ex": "**Mild** flavor.",
+        "tr": "**Hafif** lezzet."
+    },
+    "mile": {
+        "ex": "One **mile**.",
+        "tr": "Bir **mil**."
+    },
+    "military": {
+        "ex": "**Military** base.",
+        "tr": "**Askeri** üs."
+    },
+    "milk": {
+        "ex": "Drink **milk**.",
+        "tr": "**Süt** iç."
+    },
+    "mill": {
+        "ex": "Wind **mill**.",
+        "tr": "Yel **değirmeni**."
+    },
+    "million": {
+        "ex": "One **million**.",
+        "tr": "Bir **milyon**."
+    },
+    "mind": {
+        "ex": "Open **mind**.",
+        "tr": "Açık **zihin**."
+    },
+    "mine": {
+        "ex": "It's **mine**.",
+        "tr": "O **benim**."
+    },
+    "mineral": {
+        "ex": "**Mineral** water.",
+        "tr": "**Maden** suyu."
+    },
+    "minimum": {
+        "ex": "**Minimum** wage.",
+        "tr": "**Asgari** ücret."
+    },
+    "minister": {
+        "ex": "Prime **Minister**.",
+        "tr": "Baş**bakan**."
+    },
+    "ministry": {
+        "ex": "**Ministry** of Education.",
+        "tr": "Eğitim **Bakanlığı**."
+    },
+    "minor": {
+        "ex": "**Minor** injury.",
+        "tr": "**Küçük** yaralanma."
+    },
+    "minority": {
+        "ex": "Ethnic **minority**.",
+        "tr": "Etnik **azınlık**."
+    },
+    "minute": {
+        "ex": "Wait a **minute**.",
+        "tr": "Bir **dakika** bekle."
+    },
+    "mirror": {
+        "ex": "Look in the **mirror**.",
+        "tr": "**Aynaya** bak."
+    },
+    "misery": {
+        "ex": "Life of **misery**.",
+        "tr": "**Sefalet** dolu bir hayat."
+    },
+    "miss": {
+        "ex": "**Miss** the bus.",
+        "tr": "Otobüsü **kaçır**."
+    }
+}

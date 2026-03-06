@@ -1,0 +1,298 @@
+{
+    "baby": {
+        "ex": "The **baby** is sleeping.",
+        "tr": "**Bebek** uyuyor."
+    },
+    "back": {
+        "ex": "I'll be **back** soon.",
+        "tr": "Yakında **geri** döneceğim."
+    },
+    "background": {
+        "ex": "What is your educational **background**?",
+        "tr": "Eğitim **geçmişin** nedir?"
+    },
+    "bad": {
+        "ex": "Smoking is **bad** for you.",
+        "tr": "Sigara içmek senin için **kötüdür**."
+    },
+    "bag": {
+        "ex": "I forgot my **bag**.",
+        "tr": "**Çantamı** unuttum."
+    },
+    "bake": {
+        "ex": "I will **bake** a cake.",
+        "tr": "Bir kek **pişireceğim**."
+    },
+    "balance": {
+        "ex": "Try to keep your **balance**.",
+        "tr": "**Dengeni** korumaya çalış."
+    },
+    "ball": {
+        "ex": "He threw the **ball**.",
+        "tr": "**Topu** fırlattı."
+    },
+    "ban": {
+        "ex": "Smoking is **banned** here.",
+        "tr": "Burada sigara içmek **yasak**."
+    },
+    "band": {
+        "ex": "They play in a rock **band**.",
+        "tr": "Bir rock **grubunda** çalıyorlar."
+    },
+    "bank": {
+        "ex": "I need to go to the **bank**.",
+        "tr": "**Bankaya** gitmem lazım."
+    },
+    "bar": {
+        "ex": "We met at a **bar**.",
+        "tr": "Bir **barda** buluştuk."
+    },
+    "barrier": {
+        "ex": "Fear is a **barrier** to success.",
+        "tr": "Korku başarıya bir **engeldir**."
+    },
+    "base": {
+        "ex": "The **base** of the pyramid is wide.",
+        "tr": "Piramidin **tabanı** geniştir."
+    },
+    "basic": {
+        "ex": "I know **basic** math.",
+        "tr": "**Temel** matematiği biliyorum."
+    },
+    "basically": {
+        "ex": "It's **basically** the same thing.",
+        "tr": "O **temelde** aynı şey."
+    },
+    "basis": {
+        "ex": "On a daily **basis**.",
+        "tr": "Günlük **bazda**."
+    },
+    "bath": {
+        "ex": "I'm taking a **bath**.",
+        "tr": "**Banyo** yapıyorum."
+    },
+    "bathroom": {
+        "ex": "Where is the **bathroom**?",
+        "tr": "**Tuvalet** nerede?"
+    },
+    "battery": {
+        "ex": "My phone **battery** is low.",
+        "tr": "Telefonumun **pili** az."
+    },
+    "battle": {
+        "ex": "The **battle** lasted for days.",
+        "tr": "**Savaş** günlerce sürdü."
+    },
+    "be": {
+        "ex": "Just **be** yourself.",
+        "tr": "Sadece kendin **ol**."
+    },
+    "beach": {
+        "ex": "Let's go to the **beach**.",
+        "tr": "**Plaja** gidelim."
+    },
+    "bean": {
+        "ex": "I like green **beans**.",
+        "tr": "Yeşil **fasulye** severim."
+    },
+    "bear": {
+        "ex": "I saw a **bear** in the forest.",
+        "tr": "Ormanda bir **ayı** gördüm."
+    },
+    "beautiful": {
+        "ex": "It's a **beautiful** day.",
+        "tr": "**Güzel** bir gün."
+    },
+    "beauty": {
+        "ex": "**Beauty** is subjective.",
+        "tr": "**Güzellik** özneldir."
+    },
+    "because": {
+        "ex": "I'm happy **because** of you.",
+        "tr": "Senin yüzünden **mutluyum**."
+    },
+    "become": {
+        "ex": "He wants to **become** a doctor.",
+        "tr": "Doktor **olmak** istiyor."
+    },
+    "bed": {
+        "ex": "Time for **bed**.",
+        "tr": "**Yatak** vakti."
+    },
+    "bedroom": {
+        "ex": "My **bedroom** is small.",
+        "tr": "**Yatak odam** küçük."
+    },
+    "beer": {
+        "ex": "Can I have a **beer**?",
+        "tr": "Bir **bira** alabilir miyim?"
+    },
+    "before": {
+        "ex": "Wash your hands **before** eating.",
+        "tr": "Yemekten **önce** ellerini yıka."
+    },
+    "begin": {
+        "ex": "Let's **begin**.",
+        "tr": "Hadi **başlayalım**."
+    },
+    "beginning": {
+        "ex": "In the **beginning**, it was hard.",
+        "tr": "**Başlangıçta** zordu."
+    },
+    "behave": {
+        "ex": "**Behave** yourself!",
+        "tr": "Uslu **dur**!"
+    },
+    "behavior": {
+        "ex": "His **behavior** was strange.",
+        "tr": "**Davranışı** garipti."
+    },
+    "behind": {
+        "ex": "Look **behind** you.",
+        "tr": "**Arkana** bak."
+    },
+    "believe": {
+        "ex": "I **believe** in you.",
+        "tr": "Sana **inanıyorum**."
+    },
+    "bell": {
+        "ex": "Ring the **bell**.",
+        "tr": "**Zili** çal."
+    },
+    "belong": {
+        "ex": "This bag **belongs** to me.",
+        "tr": "Bu çanta bana **ait**."
+    },
+    "below": {
+        "ex": "See the example **below**.",
+        "tr": "**Aşağıdaki** örneğe bak."
+    },
+    "belt": {
+        "ex": "Fasten your seat **belt**.",
+        "tr": "**Kemerini** bağla."
+    },
+    "bend": {
+        "ex": "**Bend** your knees.",
+        "tr": "Dizlerini **bük**."
+    },
+    "beneath": {
+        "ex": "The box is **beneath** the bed.",
+        "tr": "Kutu yatağın **altında**."
+    },
+    "benefit": {
+        "ex": "What is the **benefit** of this?",
+        "tr": "Bunun **faydası** nedir?"
+    },
+    "beside": {
+        "ex": "Sit **beside** me.",
+        "tr": "Yanıma **otur**."
+    },
+    "best": {
+        "ex": "Do your **best**.",
+        "tr": "**Elinden gelenin en iyisini** yap."
+    },
+    "bet": {
+        "ex": "I **bet** you can't jump that high.",
+        "tr": "O kadar yükseğe zıplayamayacağına **bahse girerim**."
+    },
+    "better": {
+        "ex": "I feel **better**.",
+        "tr": "Daha **iyi** hissediyorum."
+    },
+    "between": {
+        "ex": "Choose **between** red and blue.",
+        "tr": "Kırmızı ve mavi **arasında** seçim yap."
+    },
+    "beyond": {
+        "ex": "It is **beyond** my control.",
+        "tr": "O benim kontrolümün **ötesinde**."
+    },
+    "bicycle": {
+        "ex": "I ride my **bicycle** to work.",
+        "tr": "İşe **bisikletimle** giderim."
+    },
+    "big": {
+        "ex": "That is a **big** dog.",
+        "tr": "O **büyük** bir köpek."
+    },
+    "bike": {
+        "ex": "He fell off his **bike**.",
+        "tr": "**Bisikletinden** düştü."
+    },
+    "bill": {
+        "ex": "Can I have the **bill**, please?",
+        "tr": "**Hesabı** alabilir miyim lütfen?"
+    },
+    "billion": {
+        "ex": "There are billions of stars.",
+        "tr": "Milyarlarca yıldız var."
+    },
+    "bin": {
+        "ex": "Throw it in the **bin**.",
+        "tr": "Onu **çöpe** at."
+    },
+    "bird": {
+        "ex": "A **bird** is singing.",
+        "tr": "Bir **kuş** ötüyor."
+    },
+    "birth": {
+        "ex": "Date of **birth**.",
+        "tr": "**Doğum** tarihi."
+    },
+    "birthday": {
+        "ex": "Happy **birthday**!",
+        "tr": "Mutlu **yıllar**!"
+    },
+    "biscuit": {
+        "ex": "Have a **biscuit**.",
+        "tr": "Bir **bisküvi** al."
+    },
+    "bit": {
+        "ex": "Wait a **bit**.",
+        "tr": "Biraz **bekle**."
+    },
+    "bite": {
+        "ex": "Does your dog **bite**?",
+        "tr": "Köpeğin **ısırır** mı?"
+    },
+    "black": {
+        "ex": "I like **black** coffee.",
+        "tr": "**Siyah** kahve severim."
+    },
+    "blame": {
+        "ex": "Don't **blame** me.",
+        "tr": "Beni **suçlama**."
+    },
+    "blank": {
+        "ex": "Leave the page **blank**.",
+        "tr": "Sayfayı **boş** bırak."
+    },
+    "blind": {
+        "ex": "Love is **blind**.",
+        "tr": "Aşk **kördür**."
+    },
+    "block": {
+        "ex": "A falling rock **blocked** the road.",
+        "tr": "Düşen bir kaya yolu **kapattı**."
+    },
+    "blog": {
+        "ex": "She writes a food **blog**.",
+        "tr": "O bir yemek **bloğu** yazıyor."
+    },
+    "blonde": {
+        "ex": "She has **blonde** hair.",
+        "tr": "**Sarı** saçları var."
+    },
+    "blood": {
+        "ex": "**Blood** is red.",
+        "tr": "**Kan** kırmızıdır."
+    },
+    "blow": {
+        "ex": "The wind is **blowing**.",
+        "tr": "Rüzgar **esiyor**."
+    },
+    "blue": {
+        "ex": "The sky is **blue**.",
+        "tr": "Gökyüzü **mavi**."
+    }
+}

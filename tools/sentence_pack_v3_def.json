@@ -1,0 +1,738 @@
+{
+    "dad": {
+        "ex": "My **dad** works hard.",
+        "tr": "**Babam** çok çalışır."
+    },
+    "daily": {
+        "ex": "I read the **daily** news.",
+        "tr": "**Günlük** haberleri okurum."
+    },
+    "damage": {
+        "ex": "The storm caused a lot of **damage**.",
+        "tr": "Fırtına çok fazla **hasara** yol açtı."
+    },
+    "dance": {
+        "ex": "Do you like to **dance**?",
+        "tr": "**Dans etmeyi** sever misin?"
+    },
+    "danger": {
+        "ex": "Keep out of **danger**.",
+        "tr": "**Tehlikeden** uzak dur."
+    },
+    "dangerous": {
+        "ex": "It is **dangerous** to swim here.",
+        "tr": "Burada yüzmek **tehlikelidir**."
+    },
+    "dark": {
+        "ex": "It is getting **dark**.",
+        "tr": "Hava **kararıyor**."
+    },
+    "data": {
+        "ex": "The **data** is accurate.",
+        "tr": "**Veriler** doğru."
+    },
+    "date": {
+        "ex": "What is the **date** today?",
+        "tr": "Bugün **tarih** ne?"
+    },
+    "daughter": {
+        "ex": "She has one **daughter**.",
+        "tr": "Bir **kızı** var."
+    },
+    "day": {
+        "ex": "Have a nice **day**!",
+        "tr": "İyi **günler**!"
+    },
+    "dead": {
+        "ex": "The phone is **dead**.",
+        "tr": "Telefon **ölü** (çalışmıyor)."
+    },
+    "deal": {
+        "ex": "It's a **deal**.",
+        "tr": "Anlaştık (**Anlaşma** tamam)."
+    },
+    "dear": {
+        "ex": "My **dear** friend.",
+        "tr": "Benim **sevgili** arkadaşım."
+    },
+    "death": {
+        "ex": "**Death** is a part of life.",
+        "tr": "**Ölüm** hayatın bir parçasıdır."
+    },
+    "debate": {
+        "ex": "We had a long **debate**.",
+        "tr": "Uzun bir **tartışma** yaptık."
+    },
+    "debt": {
+        "ex": "I have no **debt**.",
+        "tr": "Hiç **borcum** yok."
+    },
+    "decide": {
+        "ex": "I can't **decide** what to wear.",
+        "tr": "Ne giyeceğime **karar veremiyorum**."
+    },
+    "decision": {
+        "ex": "It was a hard **decision**.",
+        "tr": "Zor bir **karardı**."
+    },
+    "deep": {
+        "ex": "The ocean is **deep**.",
+        "tr": "Okyanus **derindir**."
+    },
+    "defeat": {
+        "ex": "We simply acknowledged **defeat**.",
+        "tr": "Sadece **yenilgiyi** kabul ettik."
+    },
+    "defence": {
+        "ex": "The best **defence** is a good offence.",
+        "tr": "En iyi **savunma** iyi bir saldırıdır."
+    },
+    "defend": {
+        "ex": "He tried to **defend** himself.",
+        "tr": "Kendini **savunmaya** çalıştı."
+    },
+    "define": {
+        "ex": "Can you **define** this word?",
+        "tr": "Bu kelimeyi **tanımlayabilir** misin?"
+    },
+    "degree": {
+        "ex": "The temperature is 20 **degrees**.",
+        "tr": "Sıcaklık 20 **derece**."
+    },
+    "delicious": {
+        "ex": "This cake is **delicious**.",
+        "tr": "Bu kek **lezzetli**."
+    },
+    "deliver": {
+        "ex": "They **deliver** pizza.",
+        "tr": "Pizza **teslim ediyorlar**."
+    },
+    "demand": {
+        "ex": "The **demand** for oil is high.",
+        "tr": "Petrole **talep** yüksek."
+    },
+    "dentist": {
+        "ex": "I hate going to the **dentist**.",
+        "tr": "**Dişçiye** gitmekten nefret ederim."
+    },
+    "deny": {
+        "ex": "He **denied** the accusation.",
+        "tr": "Suçlamayı **reddetti**."
+    },
+    "department": {
+        "ex": "Shoe **department**.",
+        "tr": "Ayakkabı **bölümü**."
+    },
+    "describe": {
+        "ex": "Can you **describe** the thief?",
+        "tr": "Hırsızı **tarif edebilir** misin?"
+    },
+    "design": {
+        "ex": "I like the **design** of this house.",
+        "tr": "Bu evin **tasarımını** beğendim."
+    },
+    "desk": {
+        "ex": "My book is on the **desk**.",
+        "tr": "Kitabım **sıranın** üzerinde."
+    },
+    "destroy": {
+        "ex": "The fire **destroyed** the building.",
+        "tr": "Yangın binayı **yok etti**."
+    },
+    "detail": {
+        "ex": "Tell me every **detail**.",
+        "tr": "Bana her **detayı** anlat."
+    },
+    "develop": {
+        "ex": "We need to **develop** a plan.",
+        "tr": "Bir plan **geliştirmeliyiz**."
+    },
+    "dictionary": {
+        "ex": "Look it up in the **dictionary**.",
+        "tr": "**Sözlükte** ara."
+    },
+    "die": {
+        "ex": "Flowers **die** without water.",
+        "tr": "Çiçekler susuz **ölür**."
+    },
+    "difference": {
+        "ex": "What is the **difference**?",
+        "tr": "**Fark** nedir?"
+    },
+    "different": {
+        "ex": "We have **different** opinions.",
+        "tr": "**Farklı** fikirlerimiz var."
+    },
+    "difficult": {
+        "ex": "The exam was **difficult**.",
+        "tr": "Sınav **zordu**."
+    },
+    "dinner": {
+        "ex": "What's for **dinner**?",
+        "tr": "**Akşam yemeğinde** ne var?"
+    },
+    "direct": {
+        "ex": "He gave me a **direct** answer.",
+        "tr": "Bana **doğrudan** bir cevap verdi."
+    },
+    "direction": {
+        "ex": "In which **direction** did he go?",
+        "tr": "Hangi **yöne** gitti?"
+    },
+    "director": {
+        "ex": "He is a film **director**.",
+        "tr": "O bir film **yönetmeni**."
+    },
+    "dirt": {
+        "ex": "There is **dirt** on your shirt.",
+        "tr": "Gömleğinde **kir** var."
+    },
+    "dirty": {
+        "ex": "Your hands are **dirty**.",
+        "tr": "Ellerin **kirli**."
+    },
+    "discuss": {
+        "ex": "We need to **discuss** this.",
+        "tr": "Bunu **tartışmalıyız** (konuşmalıyız)."
+    },
+    "disease": {
+        "ex": "Cancer is a serious **disease**.",
+        "tr": "Kanser ciddi bir **hastalıktır**."
+    },
+    "dish": {
+        "ex": "This is a tasty **dish**.",
+        "tr": "Bu lezzetli bir **yemek**."
+    },
+    "distance": {
+        "ex": "Keep your **distance**.",
+        "tr": "**Mesafeni** koru."
+    },
+    "divide": {
+        "ex": "**Divide** the cake into 4 parts.",
+        "tr": "Keki 4 parçaya **böl**."
+    },
+    "do": {
+        "ex": "Just **do** it.",
+        "tr": "Sadece **yap**."
+    },
+    "doctor": {
+        "ex": "See a **doctor**.",
+        "tr": "Bir **doktora** görün."
+    },
+    "document": {
+        "ex": "Sign the **document**.",
+        "tr": "**Belgeyi** imzala."
+    },
+    "dog": {
+        "ex": "I have a **dog**.",
+        "tr": "Bir **köpeğim** var."
+    },
+    "door": {
+        "ex": "Close the **door**.",
+        "tr": "**Kapıyı** kapat."
+    },
+    "double": {
+        "ex": "A **double** bed.",
+        "tr": "**Çift** kişilik yatak."
+    },
+    "doubt": {
+        "ex": "I **doubt** it.",
+        "tr": "Bundan **şüpheliyim**."
+    },
+    "down": {
+        "ex": "Sit **down**.",
+        "tr": "**Aşağı** (yere) otur."
+    },
+    "draw": {
+        "ex": "He can **draw** well.",
+        "tr": "İyi **çizebilir**."
+    },
+    "dream": {
+        "ex": "I had a bad **dream**.",
+        "tr": "Kötü bir **rüya** gördüm."
+    },
+    "dress": {
+        "ex": "She wore a red **dress**.",
+        "tr": "Kırmızı bir **elbise** giydi."
+    },
+    "drink": {
+        "ex": "I want to **drink** water.",
+        "tr": "Su **içmek** istiyorum."
+    },
+    "drive": {
+        "ex": "Can you **drive**?",
+        "tr": "**Araba sürebilir** misin?"
+    },
+    "drop": {
+        "ex": "Don't **drop** it.",
+        "tr": "Onu **düşürme**."
+    },
+    "dry": {
+        "ex": "The towel is **dry**.",
+        "tr": "Havlu **kuru**."
+    },
+    "during": {
+        "ex": "Don't talk **during** the movie.",
+        "tr": "Film **sırasında** konuşma."
+    },
+    "dust": {
+        "ex": "The table is covered in **dust**.",
+        "tr": "Masa **tozla** kaplı."
+    },
+    "duty": {
+        "ex": "It is my **duty**.",
+        "tr": "Bu benim **görevim**."
+    },
+    "each": {
+        "ex": "**Each** person has a vote.",
+        "tr": "**Her** kişinin bir oy hakkı var."
+    },
+    "ear": {
+        "ex": "I have an **ear** infection.",
+        "tr": "**Kulak** enfeksiyonum var."
+    },
+    "early": {
+        "ex": "Wake up **early**.",
+        "tr": "**Erken** uyan."
+    },
+    "earn": {
+        "ex": "He **earns** a lot of money.",
+        "tr": "Çok para **kazanıyor**."
+    },
+    "earth": {
+        "ex": "The **Earth** is round.",
+        "tr": "**Dünya** yuvarlaktır."
+    },
+    "east": {
+        "ex": "The sun rises in the **east**.",
+        "tr": "Güneş **doğudan** doğar."
+    },
+    "easy": {
+        "ex": "English is **easy**.",
+        "tr": "İngilizce **kolaydır**."
+    },
+    "eat": {
+        "ex": "I like to **eat** pizza.",
+        "tr": "Pizza **yemeyi** severim."
+    },
+    "economy": {
+        "ex": "The **economy** is growing.",
+        "tr": "**Ekonomi** büyüyor."
+    },
+    "edge": {
+        "ex": "Don't stand on the **edge**.",
+        "tr": "**Kenarda** durma."
+    },
+    "education": {
+        "ex": "**Education** is important.",
+        "tr": "**Eğitim** önemlidir."
+    },
+    "effect": {
+        "ex": "The medicine had no **effect**.",
+        "tr": "İlacın bir **etkisi** olmadı."
+    },
+    "effective": {
+        "ex": "It is an **effective** method.",
+        "tr": "Bu **etkili** bir yöntem."
+    },
+    "efficient": {
+        "ex": "He is very **efficient**.",
+        "tr": "O çok **verimli** (çalışır)."
+    },
+    "effort": {
+        "ex": "Make an **effort**.",
+        "tr": "Bir **çaba** göster."
+    },
+    "egg": {
+        "ex": "Boiled **egg**.",
+        "tr": "Haşlanmış **yumurta**."
+    },
+    "either": {
+        "ex": "**Either** you or me.",
+        "tr": "**Ya** sen **ya** ben."
+    },
+    "election": {
+        "ex": "Who won the **election**?",
+        "tr": "**Seçimi** kim kazandı?"
+    },
+    "electricity": {
+        "ex": "Save **electricity**.",
+        "tr": "**Elektrik** tasarrufu yap."
+    },
+    "element": {
+        "ex": "Water is a vital **element**.",
+        "tr": "Su hayati bir **unsurdur**."
+    },
+    "elephant": {
+        "ex": "I saw an **elephant** at the zoo.",
+        "tr": "Hayvanat bahçesinde bir **fil** gördüm."
+    },
+    "else": {
+        "ex": "Anything **else**?",
+        "tr": "Başka bir şey (var mı)?"
+    },
+    "email": {
+        "ex": "Send me an **email**.",
+        "tr": "Bana bir **e-posta** gönder."
+    },
+    "emergency": {
+        "ex": "Only for **emergency** use.",
+        "tr": "Sadece **acil** kullanım içindir."
+    },
+    "emotion": {
+        "ex": "Fear is a strong **emotion**.",
+        "tr": "Korku güçlü bir **duygudur**."
+    },
+    "empty": {
+        "ex": "The glass is **empty**.",
+        "tr": "Bardak **boş**."
+    },
+    "encourage": {
+        "ex": "My parents **encourage** me.",
+        "tr": "Ailem beni **cesaretlendirir**."
+    },
+    "end": {
+        "ex": "This is the **end**.",
+        "tr": "Bu **son**."
+    },
+    "enemy": {
+        "ex": "He is my **enemy**.",
+        "tr": "O benim **düşmanım**."
+    },
+    "energy": {
+        "ex": "I have no **energy** today.",
+        "tr": "Bugün hiç **enerjim** yok."
+    },
+    "engine": {
+        "ex": "Start the **engine**.",
+        "tr": "**Motoru** çalıştır."
+    },
+    "engineer": {
+        "ex": "I want to be an **engineer**.",
+        "tr": "**Mühendis** olmak istiyorum."
+    },
+    "enjoy": {
+        "ex": "**Enjoy** your meal.",
+        "tr": "Afiyet olsun (**Yemeğinin tadını çıkar**)."
+    },
+    "enough": {
+        "ex": "That's **enough**.",
+        "tr": "Bu **yeterli**."
+    },
+    "enter": {
+        "ex": "Do not **enter**.",
+        "tr": "**Girmeyin**."
+    },
+    "entertain": {
+        "ex": "He likes to **entertain** guests.",
+        "tr": "Misafir **ağırlamayı** sever."
+    },
+    "environment": {
+        "ex": "Protect the **environment**.",
+        "tr": "**Çevreyi** koru."
+    },
+    "equal": {
+        "ex": "All men are created **equal**.",
+        "tr": "Bütün insanlar **eşit** yaratılmıştır."
+    },
+    "error": {
+        "ex": "Computer **error**.",
+        "tr": "Bilgisayar **hatası**."
+    },
+    "escape": {
+        "ex": "The prisoner **escaped**.",
+        "tr": "Mahkum **kaçtı**."
+    },
+    "face": {
+        "ex": "Wash your **face**.",
+        "tr": "**Yüzünü** yıka."
+    },
+    "fact": {
+        "ex": "It is a known **fact**.",
+        "tr": "Bu bilinen bir **gerçektir**."
+    },
+    "factory": {
+        "ex": "He works in a **factory**.",
+        "tr": "Bir **fabrikada** çalışıyor."
+    },
+    "fail": {
+        "ex": "Don't **fail** me.",
+        "tr": "Beni **hayal kırıklığına uğratma** (başarısız olma)."
+    },
+    "failure": {
+        "ex": "**Failure** is a stepping stone to success.",
+        "tr": "**Başarısızlık**, başarıya giden bir basamaktır."
+    },
+    "fair": {
+        "ex": "It's not **fair**.",
+        "tr": "Bu **adil** değil."
+    },
+    "fall": {
+        "ex": "Leaves **fall** in autumn.",
+        "tr": "Sonbaharda yapraklar **düşer**."
+    },
+    "family": {
+        "ex": "I love my **family**.",
+        "tr": "**Ailemi** seviyorum."
+    },
+    "famous": {
+        "ex": "He is a **famous** singer.",
+        "tr": "O **ünlü** bir şarkıcı."
+    },
+    "fan": {
+        "ex": "I am a big **fan**.",
+        "tr": "Büyük bir **hayranım**."
+    },
+    "far": {
+        "ex": "How **far** is it?",
+        "tr": "Ne kadar **uzak**?"
+    },
+    "farm": {
+        "ex": "They live on a **farm**.",
+        "tr": "Bir **çiftlikte** yaşıyorlar."
+    },
+    "fast": {
+        "ex": "Don't drive so **fast**.",
+        "tr": "Bu kadar **hızlı** sürme."
+    },
+    "fat": {
+        "ex": "This meat has too much **fat**.",
+        "tr": "Bu bitte çok fazla **yağ** var."
+    },
+    "father": {
+        "ex": "Like **father**, like son.",
+        "tr": "Babasına bak oğlunu al (**Baba** gibi, oğul gibi)."
+    },
+    "fault": {
+        "ex": "It's not my **fault**.",
+        "tr": "Bu benim **hatam** değil."
+    },
+    "fear": {
+        "ex": "Face your **fears**.",
+        "tr": "**Korkularınla** yüzleş."
+    },
+    "feature": {
+        "ex": "This is a key **feature**.",
+        "tr": "Bu önemli bir **özellik**."
+    },
+    "fee": {
+        "ex": "Entrance **fee**.",
+        "tr": "Giriş **ücreti**."
+    },
+    "feed": {
+        "ex": "Don't **feed** the animals.",
+        "tr": "Hayvanları **beslemeyin**."
+    },
+    "feel": {
+        "ex": "How do you **feel**?",
+        "tr": "Nasıl **hissediyorsun**?"
+    },
+    "feeling": {
+        "ex": "I have a bad **feeling**.",
+        "tr": "Kötü bir **hissim** var."
+    },
+    "female": {
+        "ex": "**Female** employees.",
+        "tr": "**Kadın** çalışanlar."
+    },
+    "festival": {
+        "ex": "Music **festival**.",
+        "tr": "Müzik **festivali**."
+    },
+    "fever": {
+        "ex": "She has a high **fever**.",
+        "tr": "Yüksek **ateşi** var."
+    },
+    "few": {
+        "ex": "A **few** minutes later.",
+        "tr": "**Birkaç** dakika sonra."
+    },
+    "field": {
+        "ex": "Football **field**.",
+        "tr": "Futbol **sahası**."
+    },
+    "fight": {
+        "ex": "Stop **fighting**.",
+        "tr": "**Kavga etmeyi** bırakın."
+    },
+    "figure": {
+        "ex": "A key **figure** in history.",
+        "tr": "Tarihte önemli bir **şahsiyet** (figür)."
+    },
+    "file": {
+        "ex": "Save the **file**.",
+        "tr": "**Dosyayı** kaydet."
+    },
+    "fill": {
+        "ex": "**Fill** the glass with water.",
+        "tr": "Bardağı suyla **doldur**."
+    },
+    "film": {
+        "ex": "We watched a **film**.",
+        "tr": "Bir **film** izledik."
+    },
+    "final": {
+        "ex": "The **final** decision.",
+        "tr": "**Nihai** karar."
+    },
+    "finally": {
+        "ex": "**Finally**, we arrived.",
+        "tr": "**Sonunda** vardık."
+    },
+    "find": {
+        "ex": "I can't **find** my keys.",
+        "tr": "Anahtarlarımı **bulamıyorum**."
+    },
+    "fine": {
+        "ex": "I'm **fine**, thanks.",
+        "tr": "**İyiyim**, teşekkürler."
+    },
+    "finger": {
+        "ex": "He pointed his **finger**.",
+        "tr": "**Parmağını** doğrulttu."
+    },
+    "finish": {
+        "ex": "Let me **finish**.",
+        "tr": "İzin ver **bitireyim**."
+    },
+    "fire": {
+        "ex": "Don't play with **fire**.",
+        "tr": "**Ateşle** oynama."
+    },
+    "firm": {
+        "ex": "He works for a law **firm**.",
+        "tr": "Bir hukuk **firmasında** çalışıyor."
+    },
+    "first": {
+        "ex": "Ladies **first**.",
+        "tr": "**Önce** bayanlar."
+    },
+    "fish": {
+        "ex": "I don't eat **fish**.",
+        "tr": "**Balık** yemem."
+    },
+    "fit": {
+        "ex": "These shoes don't **fit**.",
+        "tr": "Bu ayakkabılar **uymuyor**."
+    },
+    "fix": {
+        "ex": "Can you **fix** it?",
+        "tr": "Bunu **tamir edebilir** misin?"
+    },
+    "flat": {
+        "ex": "The world is not **flat**.",
+        "tr": "Dünya **düz** değildir."
+    },
+    "flight": {
+        "ex": "Have a nice **flight**.",
+        "tr": "İyi **uçuşlar**."
+    },
+    "floor": {
+        "ex": "Don't throw it on the **floor**.",
+        "tr": "Onu **yere** atma."
+    },
+    "flow": {
+        "ex": "Let it **flow**.",
+        "tr": "**Akışına** bırak."
+    },
+    "flower": {
+        "ex": "A beautiful **flower**.",
+        "tr": "Güzel bir **çiçek**."
+    },
+    "fly": {
+        "ex": "Birds can **fly**.",
+        "tr": "Kuşlar **uçabilir**."
+    },
+    "focus": {
+        "ex": "**Focus** on your work.",
+        "tr": "İşine **odaklan**."
+    },
+    "follow": {
+        "ex": "**Follow** me.",
+        "tr": "Beni **takip et**."
+    },
+    "food": {
+        "ex": "I love Italian **food**.",
+        "tr": "İtalyan **yemeğini** severim."
+    },
+    "foot": {
+        "ex": "My **foot** hurts.",
+        "tr": "**Ayağım** ağrıyor."
+    },
+    "for": {
+        "ex": "This is **for** you.",
+        "tr": "Bu senin **için**."
+    },
+    "force": {
+        "ex": "Don't **force** it.",
+        "tr": "Onu **zorlama**."
+    },
+    "foreign": {
+        "ex": "A **foreign** language.",
+        "tr": "**Yabancı** bir dil."
+    },
+    "forest": {
+        "ex": "Lost in the **forest**.",
+        "tr": "**Ormanda** kaybolmak."
+    },
+    "forget": {
+        "ex": "Don't **forget** me.",
+        "tr": "Beni **unutma**."
+    },
+    "forgive": {
+        "ex": "Please **forgive** me.",
+        "tr": "Lütfen beni **affet**."
+    },
+    "form": {
+        "ex": "Fill out the **form**.",
+        "tr": "**Formu** doldur."
+    },
+    "free": {
+        "ex": "Are you **free** tonight?",
+        "tr": "Bu gece **boş** musun?"
+    },
+    "freedom": {
+        "ex": "Fight for **freedom**.",
+        "tr": "**Özgürlük** için savaş."
+    },
+    "freeze": {
+        "ex": "Water **freezes** at 0°C.",
+        "tr": "Su 0°C'de **donar**."
+    },
+    "fresh": {
+        "ex": "**Fresh** fruit.",
+        "tr": "**Taze** meyve."
+    },
+    "friend": {
+        "ex": "She is my best **friend**.",
+        "tr": "O benim en iyi **arkadaşım**."
+    },
+    "from": {
+        "ex": "Where are you **from**?",
+        "tr": "Nereli**sin**?"
+    },
+    "front": {
+        "ex": "In **front** of the house.",
+        "tr": "Evin **önünde**."
+    },
+    "fruit": {
+        "ex": "Eat more **fruit**.",
+        "tr": "Daha fazla **meyve** ye."
+    },
+    "full": {
+        "ex": "I'm **full**.",
+        "tr": "**Tokum** (Dolu)."
+    },
+    "fun": {
+        "ex": "Have **fun**!",
+        "tr": "İyi **eğlenceler**!"
+    },
+    "funny": {
+        "ex": "It's not **funny**.",
+        "tr": "Bu **komik** değil."
+    },
+    "future": {
+        "ex": "Think about the **future**.",
+        "tr": "**Geleceği** düşün."
+    }
+}

@@ -1,0 +1,202 @@
+{
+    "attendance": {
+        "ex": "High **attendance**.",
+        "tr": "Yüksek **katılım**."
+    },
+    "attorney": {
+        "ex": "Defense **attorney**.",
+        "tr": "Savunma **avukatı**."
+    },
+    "attribute": {
+        "ex": "Key **attribute**.",
+        "tr": "Temel **özellik**."
+    },
+    "auction": {
+        "ex": "Art **auction**.",
+        "tr": "Sanat **müzayedesi**."
+    },
+    "audio": {
+        "ex": "**Audio** book.",
+        "tr": "Sesli **kitap**."
+    },
+    "audit": {
+        "ex": "Financial **audit**.",
+        "tr": "Mali **denetim**."
+    },
+    "authentic": {
+        "ex": "**Authentic** Italian food.",
+        "tr": "**Otantik** İtalyan yemeği."
+    },
+    "authorization": {
+        "ex": "Need **authorization**.",
+        "tr": "**Yetki** gerekli."
+    },
+    "authorize": {
+        "ex": "**Authorize** payment.",
+        "tr": "Ödemeyi **onayla**."
+    },
+    "automated": {
+        "ex": "**Automated** system.",
+        "tr": "**Otomatik** sistem."
+    },
+    "autonomous": {
+        "ex": "**Autonomous** vehicle.",
+        "tr": "**Otonom** araç."
+    },
+    "availability": {
+        "ex": "Check **availability**.",
+        "tr": "**Müsaitliği** kontrol et."
+    },
+    "await": {
+        "ex": "**Await** instructions.",
+        "tr": "Talimatları **bekle**."
+    },
+    "awake": {
+        "ex": "Wide **awake**.",
+        "tr": "Tamamen **uyanık**."
+    },
+    "awesome": {
+        "ex": "That's **awesome**!",
+        "tr": "Bu **harika**!"
+    },
+    "awful": {
+        "ex": "**Awful** weather.",
+        "tr": "**Berbat** hava."
+    },
+    "awkward": {
+        "ex": "**Awkward** silence.",
+        "tr": "**Garip** sessizlik."
+    },
+    "axis": {
+        "ex": "X **axis**.",
+        "tr": "X **ekseni**."
+    },
+    "backdrop": {
+        "ex": "Beautiful **backdrop**.",
+        "tr": "Güzel **arka plan**."
+    },
+    "backyard": {
+        "ex": "Play in the **backyard**.",
+        "tr": "**Arka bahçede** oyna."
+    },
+    "badge": {
+        "ex": "Police **badge**.",
+        "tr": "Polis **rozeti**."
+    },
+    "bail": {
+        "ex": "Post **bail**.",
+        "tr": "**Kefalet** yatır."
+    },
+    "bait": {
+        "ex": "Fish **bait**.",
+        "tr": "Balık **yemi**."
+    },
+    "balanced": {
+        "ex": "**Balanced** diet.",
+        "tr": "**Dengeli** beslenme."
+    },
+    "balcony": {
+        "ex": "Hotel **balcony**.",
+        "tr": "Otel **balkonu**."
+    },
+    "bald": {
+        "ex": "Going **bald**.",
+        "tr": "**Kel**leşiyor."
+    },
+    "ban": {
+        "ex": "Smoking **ban**.",
+        "tr": "Sigara **yasağı**."
+    },
+    "banker": {
+        "ex": "Investment **banker**.",
+        "tr": "Yatırım **bankacısı**."
+    },
+    "bankrupt": {
+        "ex": "Go **bankrupt**.",
+        "tr": "**İflas** et."
+    },
+    "bankruptcy": {
+        "ex": "File for **bankruptcy**.",
+        "tr": "**İflas** başvurusu yap."
+    },
+    "banner": {
+        "ex": "Advertising **banner**.",
+        "tr": "Reklam **afişi**."
+    },
+    "banquet": {
+        "ex": "Wedding **banquet**.",
+        "tr": "Düğün **ziyafeti**."
+    },
+    "barely": {
+        "ex": "**Barely** visible.",
+        "tr": "**Zar zor** görünür."
+    },
+    "bark": {
+        "ex": "Dog's **bark**.",
+        "tr": "Köpeğin **havlaması**."
+    },
+    "barn": {
+        "ex": "Red **barn**.",
+        "tr": "Kırmızı **ahır**."
+    },
+    "barrel": {
+        "ex": "Oil **barrel**.",
+        "tr": "Petrol **varili**."
+    },
+    "basement": {
+        "ex": "In the **basement**.",
+        "tr": "**Bodrum**da."
+    },
+    "batch": {
+        "ex": "First **batch**.",
+        "tr": "İlk **parti**."
+    },
+    "battery": {
+        "ex": "Low **battery**.",
+        "tr": "Düşük **pil**."
+    },
+    "battlefield": {
+        "ex": "On the **battlefield**.",
+        "tr": "**Savaş alanında**."
+    },
+    "bay": {
+        "ex": "San Francisco **Bay**.",
+        "tr": "San Francisco **Körfezi**."
+    },
+    "beam": {
+        "ex": "Light **beam**.",
+        "tr": "Işık **huzmesi**."
+    },
+    "beast": {
+        "ex": "Wild **beast**.",
+        "tr": "Vahşi **canavar**."
+    },
+    "behalf": {
+        "ex": "On **behalf** of.",
+        "tr": "**Adına**."
+    },
+    "behavioral": {
+        "ex": "**Behavioral** issues.",
+        "tr": "**Davranışsal** sorunlar."
+    },
+    "beloved": {
+        "ex": "My **beloved**.",
+        "tr": "Benim **sevgilim**."
+    },
+    "beneath": {
+        "ex": "**Beneath** the surface.",
+        "tr": "Yüzeyin **altında**."
+    },
+    "beneficial": {
+        "ex": "**Beneficial** effects.",
+        "tr": "**Faydalı** etkiler."
+    },
+    "beneficiary": {
+        "ex": "Named **beneficiary**.",
+        "tr": "Belirtilen **lehdar**."
+    },
+    "bent": {
+        "ex": "**Bent** wire.",
+        "tr": "**Bükülmüş** tel."
+    }
+}

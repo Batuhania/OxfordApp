@@ -1,0 +1,202 @@
+{
+    "bribe": {
+        "ex": "Accept a **bribe**.",
+        "tr": "**Rüşvet** al."
+    },
+    "bride": {
+        "ex": "The **bride** arrived.",
+        "tr": "**Gelin** geldi."
+    },
+    "briefcase": {
+        "ex": "Leather **briefcase**.",
+        "tr": "Deri **evrak çantası**."
+    },
+    "brilliant": {
+        "ex": "**Brilliant** idea.",
+        "tr": "**Parlak** fikir."
+    },
+    "brink": {
+        "ex": "On the **brink** of war.",
+        "tr": "Savaşın **eşiğinde**."
+    },
+    "bronze": {
+        "ex": "**Bronze** medal.",
+        "tr": "**Bronz** madalya."
+    },
+    "brook": {
+        "ex": "Small **brook**.",
+        "tr": "Küçük **dere**."
+    },
+    "broom": {
+        "ex": "Sweep with a **broom**.",
+        "tr": "**Süpürge** ile süpür."
+    },
+    "brutal": {
+        "ex": "**Brutal** attack.",
+        "tr": "**Vahşi** saldırı."
+    },
+    "bubble": {
+        "ex": "Soap **bubble**.",
+        "tr": "Sabun **köpüğü**."
+    },
+    "buck": {
+        "ex": "Ten **bucks**.",
+        "tr": "On **dolar**."
+    },
+    "bucket": {
+        "ex": "Water **bucket**.",
+        "tr": "Su **kovası**."
+    },
+    "buddy": {
+        "ex": "My **buddy**.",
+        "tr": "Benim **arkadaşım**."
+    },
+    "buffalo": {
+        "ex": "Wild **buffalo**.",
+        "tr": "Vahşi **buffalo**."
+    },
+    "bug": {
+        "ex": "Software **bug**.",
+        "tr": "Yazılım **hatası**."
+    },
+    "bulk": {
+        "ex": "Buy in **bulk**.",
+        "tr": "**Toptan** satın al."
+    },
+    "bulletin": {
+        "ex": "News **bulletin**.",
+        "tr": "Haber **bülteni**."
+    },
+    "bully": {
+        "ex": "School **bully**.",
+        "tr": "Okul **zorbalığı**."
+    },
+    "bump": {
+        "ex": "Speed **bump**.",
+        "tr": "Hız **kesici**."
+    },
+    "bundle": {
+        "ex": "**Bundle** of joy.",
+        "tr": "Sevinç **demeti**."
+    },
+    "burden": {
+        "ex": "Heavy **burden**.",
+        "tr": "Ağır **yük**."
+    },
+    "bureau": {
+        "ex": "Travel **bureau**.",
+        "tr": "Seyahat **bürosu**."
+    },
+    "bureaucracy": {
+        "ex": "Government **bureaucracy**.",
+        "tr": "Hükümet **bürokrasisi**."
+    },
+    "burial": {
+        "ex": "Proper **burial**.",
+        "tr": "Uygun **defin**."
+    },
+    "burst": {
+        "ex": "Balloon **burst**.",
+        "tr": "Balon **patladı**."
+    },
+    "cab": {
+        "ex": "Take a **cab**.",
+        "tr": "**Taksi** tut."
+    },
+    "cabin": {
+        "ex": "Mountain **cabin**.",
+        "tr": "Dağ **kulübesi**."
+    },
+    "cabinet": {
+        "ex": "Kitchen **cabinet**.",
+        "tr": "Mutfak **dolabı**."
+    },
+    "cable": {
+        "ex": "USB **cable**.",
+        "tr": "USB **kablosu**."
+    },
+    "cage": {
+        "ex": "Bird **cage**.",
+        "tr": "Kuş **kafesi**."
+    },
+    "calcium": {
+        "ex": "**Calcium** supplement.",
+        "tr": "**Kalsiyum** takviyesi."
+    },
+    "calculate": {
+        "ex": "**Calculate** the cost.",
+        "tr": "Maliyeti **hesapla**."
+    },
+    "calculator": {
+        "ex": "Use a **calculator**.",
+        "tr": "**Hesap makinesi** kullan."
+    },
+    "calendar": {
+        "ex": "Check the **calendar**.",
+        "tr": "**Takvimi** kontrol et."
+    },
+    "calf": {
+        "ex": "Baby **calf**.",
+        "tr": "Yavru **buzağı**."
+    },
+    "campaign": {
+        "ex": "Election **campaign**.",
+        "tr": "Seçim **kampanyası**."
+    },
+    "campus": {
+        "ex": "University **campus**.",
+        "tr": "Üniversite **kampüsü**."
+    },
+    "canal": {
+        "ex": "Panama **Canal**.",
+        "tr": "Panama **Kanalı**."
+    },
+    "cancel": {
+        "ex": "**Cancel** the order.",
+        "tr": "Siparişi **iptal et**."
+    },
+    "cancellation": {
+        "ex": "Flight **cancellation**.",
+        "tr": "Uçuş **iptali**."
+    },
+    "cancer": {
+        "ex": "Fight **cancer**.",
+        "tr": "**Kanserle** savaş."
+    },
+    "candidate": {
+        "ex": "Job **candidate**.",
+        "tr": "İş **adayı**."
+    },
+    "candle": {
+        "ex": "Light a **candle**.",
+        "tr": "Bir **mum** yak."
+    },
+    "candy": {
+        "ex": "Sweet **candy**.",
+        "tr": "Tatlı **şeker**."
+    },
+    "canvas": {
+        "ex": "Paint on **canvas**.",
+        "tr": "**Tuval** üzerine boya."
+    },
+    "canvas": {
+        "ex": "Artist's **canvas**.",
+        "tr": "Sanatçının **tuvali**."
+    },
+    "capability": {
+        "ex": "Technical **capability**.",
+        "tr": "Teknik **kapasite**."
+    },
+    "capable": {
+        "ex": "Very **capable**.",
+        "tr": "Çok **yetenekli**."
+    },
+    "capacity": {
+        "ex": "Full **capacity**.",
+        "tr": "Tam **kapasite**."
+    },
+    "capitalism": {
+        "ex": "Modern **capitalism**.",
+        "tr": "Modern **kapitalizm**."
+    }
+}
