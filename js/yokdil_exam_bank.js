@@ -826,7 +826,668 @@ const WeaknessTracker = {
     getAll() {
         try {
             return JSON.parse(localStorage.getItem(this.key) || '[]');
-        } catch { return []; }
+        } catch { return [
+    {
+        exam: "2021/1", no: 20, type: "connector", cat: "İlgi Zamiri",
+        stem: "Our rapidly changing society necessitates continuous updating of knowledge and competences in an evolving work environment ---- lifelong learning solutions are required.",
+        opts: ["how", "where", "what", "whom", "which"],
+        correct: 1,
+        whatAsked: "📌 İlgi zamiri soruluyor.",
+        polarity: "NÖTR",
+        howToSolve: "1️⃣ 'work environment' = mekan\n2️⃣ Mekanı niteleyen ilgi zamiri = where",
+        explain: "Hayat boyu öğrenme çözümlerinin gerekli olduğu bir iş ortamı.",
+        tactic: "MEKAN + İLGİ = WHERE: 'environment/place/area/country where...'"
+    },
+
+    {
+        exam: "2021/1", no: 25, type: "cloze_item", cat: "Edat",
+        stem: "This toolkit can be developed (25)---- professional preparation opportunities and teachers' individual experiences of schooling.",
+        opts: ["below", "over", "without", "at", "through"],
+        correct: 4,
+        whatAsked: "📌 Araç/yol bildiren EDAT soruluyor.",
+        polarity: "NÖTR",
+        howToSolve: "1️⃣ Toolkit ne 'aracılığıyla' geliştirilir? → through\n2️⃣ 'through opportunities' = fırsatlar aracılığıyla",
+        explain: "'Through' = aracılığıyla, vasıtasıyla.",
+        tactic: "THROUGH = ARACIYLA: 'developed through / achieved through / learned through'"
+    },
+
+    {
+        exam: "2021/1", no: 28, type: "cloze_item", cat: "Zaman",
+        stem: "no documents from the time identifying them (28)----.",
+        opts: ["had been found", "would be found", "will be found", "have been found", "were being found"],
+        correct: 3,
+        whatAsked: "📌 ZAMAN soruluyor.",
+        polarity: "NEGATİF",
+        howToSolve: "1️⃣ 'no documents' = şimdiye kadar bulunamadı\n2️⃣ Present Perfect Passive = have been found",
+        explain: "Bugüne kadar hiçbir belge bulunamamış → have been found.",
+        tactic: "PRESENT PERFECT PASSIVE: 'have/has been V3' = şimdiye kadar yapılmış/yapılmamış"
+    },
+
+    {
+        exam: "2021/1", no: 30, type: "cloze_item", cat: "Edat",
+        stem: "debate rages fiercely (30)---- whether or not these legendary gardens were real.",
+        opts: ["along", "without", "for", "over", "in"],
+        correct: 3,
+        whatAsked: "📌 EDAT soruluyor.",
+        polarity: "NÖTR",
+        howToSolve: "1️⃣ 'debate over' = bir konu hakkında tartışma\n2️⃣ COLLOCATION: 'debate over whether' = sabit kalıp",
+        explain: "'Debate over' = üzerine tartışma.",
+        tactic: "DEBATE OVER: 'debate/argument/discussion over + whether/topic'"
+    },
+
+    {
+        exam: "2021/1", no: 32, type: "completion", cat: "Cümle Tamamlama",
+        stem: "While many people in the US are only aware of anti-war and peace movements from the period of social unrest in the 1960s and 1970s, ----",
+        opts: ["people and groups resist war for various reasons", "these efforts rarely receive mainstream attention", "the goals of such movements vary according to the dominant issue", "they concentrate on a variety of issues related to violence", "these notions have been in existence since long before"],
+        correct: 4,
+        whatAsked: "📌 While ile başlayan zıtlık cümlesinin tamamlanması.",
+        polarity: "ZITLIK: 1960-70'lerdeki hareketler vs daha eski tarih",
+        howToSolve: "1️⃣ While = oysa/halbuki\n2️⃣ İnsanlar sadece 60-70'leri biliyor AMA bu fikirler çok daha önceden beri var",
+        explain: "Bu kavramlar çok daha önceden beri var (since long before).",
+        tactic: "WHILE + ŞİMDİKİ BİLGİ → KARŞI TARAF = daha eski/farklı bilgi"
+    },
+
+    {
+        exam: "2021/1", no: 33, type: "completion", cat: "Cümle Tamamlama",
+        stem: "---- if food security for all people in the world is to be provided.",
+        opts: ["Supermarkets can now offer frozen and fresh food year-round", "The way food is produced has changed dramatically since the Industrial Revolution", "Food supply is extremely vulnerable to economic and political interests", "Fundamental changes in global trade and the international financial system must be introduced", "Lack of access to food leads to undernourishment affecting more than 800 million people"],
+        correct: 3,
+        whatAsked: "📌 Koşul cümlesinin ana cümlesini tamamla.",
+        polarity: "CİDDİ: Gıda güvenliği sağlanacaksa...",
+        howToSolve: "1️⃣ 'if...is to be provided' = sağlanacaksa\n2️⃣ 'must be introduced' = yapılmalıdır → zorunluluk + koşul uyumu",
+        explain: "Gıda güvenliği sağlanacaksa köklü değişiklikler yapılMALIdır.",
+        tactic: "'MUST + IF': Koşul cümlelerinde 'must be done if X is to be achieved' kalıbı"
+    },
+
+    {
+        exam: "2021/1", no: 34, type: "completion", cat: "Cümle Tamamlama",
+        stem: "Because the vast changes in altitude and terrain in Ecuador can make road travel slow and difficult, ----.",
+        opts: ["taxis and buses provide non-stop city transport", "telecommunication services in Ecuador are state-owned", "tourists and Ecuadorians alike utilise in-country flights as a more practical alternative", "the country harbours a lot of holiday destinations", "goods are still transported through rocky roads"],
+        correct: 2,
+        whatAsked: "📌 Because (sebep) → sonuç cümlesi.",
+        polarity: "NEGATİF → ÇÖZÜM",
+        howToSolve: "1️⃣ Yol seyahati yavaş ve zor (sebep)\n2️⃣ Sonuç: insanlar uçuşları tercih eder (pratik alternatif)",
+        explain: "Kara yolu zorlu olduğu için yurt içi uçuşlar tercih ediliyor.",
+        tactic: "BECAUSE + SORUN → ÇÖZÜM/ALTERNATİF: Sebep olumsuzsa sonuç bir çözüm önerisi olmalı"
+    },
+
+    {
+        exam: "2021/1", no: 35, type: "completion", cat: "Cümle Tamamlama",
+        stem: "Although only the well-to-do could afford to have their own carriage in Victorian England, ----",
+        opts: ["electric trams were introduced at the end of the 19th century", "ordinary people could hire a private coach by making arrangements in advance", "the nobles often avoided using a public cab", "the cabs for private use were too expensive for most people", "the underground revolutionised the speed and cost of urban transportation"],
+        correct: 1,
+        whatAsked: "📌 Although (rağmen) → zıtlık cümlesi.",
+        polarity: "ZITLIK: Zenginler vs sıradan insanlar",
+        howToSolve: "1️⃣ Sadece zenginler kendi arabasına sahip olabilirdi RAĞMEN\n2️⃣ Sıradan insanlar önceden ayarlayarak kiralayabilirdi",
+        explain: "Zenginler arabaya sahipken, sıradan insanlar kiralayabilirdi.",
+        tactic: "ALTHOUGH + ZENGİN/SEÇKİN → AMA SIRADANLAR DA yapabilirdi"
+    },
+
+    {
+        exam: "2021/1", no: 38, type: "completion", cat: "Cümle Tamamlama",
+        stem: "----, written communication continues to change both in speed and fluency.",
+        opts: ["As the world becomes increasingly interconnected via technologies such as e-mail and text messaging", "Given that the Internet may have some undesirable effects on written communication", "Since the development of paper facilitated communication for commoners", "Although engaging in written communication over long distances has become much easier", "Even though written communication is intricately connected to the technology of writing"],
+        correct: 0,
+        whatAsked: "📌 Yazılı iletişimin değişmeye devam etmesinin SEBEBİ.",
+        polarity: "POZİTİF: Değişim devam ediyor",
+        howToSolve: "1️⃣ 'continues to change' = değişim devam ediyor\n2️⃣ As + teknoloji bağlantısı = sebep",
+        explain: "Dünya e-posta gibi teknolojilerle bağlantılı hale geldikçe yazılı iletişim değişiyor.",
+        tactic: "AS + TEKNOLOJİ = DEĞİŞİM: Teknoloji gelişimi sebep, iletişim değişimi sonuç"
+    },
+
+    {
+        exam: "2021/1", no: 41, type: "completion", cat: "Cümle Tamamlama",
+        stem: "Very few researchers have an interest in studying whistled languages ----.",
+        opts: ["whereas their intelligibility does not always match spoken languages", "although the populations that use them are in isolated areas", "so that they are most ideally used in areas with high noise", "if users could detect an entire sentence from long distances", "even though such speech has been around since ancient times"],
+        correct: 4,
+        whatAsked: "📌 Ana cümle + zıtlık yan cümlesi.",
+        polarity: "ZITLIK: Az ilgi vs eski tarih",
+        howToSolve: "1️⃣ Çok az araştırmacı ilgileniyor\n2️⃣ Even though = olmasına rağmen → eski zamanlardan beri var olmasına rağmen",
+        explain: "Islıklı diller çok eski olmasına rağmen az araştırılıyor.",
+        tactic: "EVEN THOUGH + ESKİ/YAYGIN → AMA AZ İLGİ: Beklentiyle zıt sonuç"
+    },
+
+    {
+        exam: "2021/1", no: 42, type: "translation", cat: "Çeviri EN→TR",
+        stem: "People with disabilities have always been part of society, but what has changed is how society defines these differences and how people with special needs are treated.",
+        opts: ["Toplumun parçası olan engellilere yönelik farklılıkların tanımlanması değişmiştir.", "Engelliler toplumun her zaman bir parçası olmuşlardır, ancak değişen şey toplumun bu farklılıkları nasıl tanımladığı ve özel ihtiyaçları olan insanlara nasıl davranıldığı olmuştur.", "Engelliler toplumun parçası olsa da yaklaşım değişmiştir.", "Engellilerin farklılıklarının tanımlanma biçimi değişime uğramıştır.", "Engelliler parçası olmalarına rağmen toplumun yaklaşımı değişmiştir."],
+        correct: 1,
+        whatAsked: "📌 EN→TR çeviri sorusu.",
+        polarity: "NÖTR",
+        howToSolve: "1️⃣ 'but what has changed' = 'ancak değişen şey'\n2️⃣ Bu kalıbı veren tek şık B",
+        explain: "'But' = 'ancak'. 'What has changed is...' = 'değişen şey... olmuştur'.",
+        tactic: "'BUT WHAT HAS CHANGED': Virgül + 'ancak değişen şey...' kalıbını şıklarda ara"
+    },
+
+    {
+        exam: "2021/1", no: 54, type: "paragraph", cat: "Paragraf Tamamlama",
+        stem: "Anthropology literally means the science of mankind... ---- What remained was primarily 'cultural' anthropology.",
+        opts: ["This meant an emphasis on primitive societies", "It is usually impossible to study advanced societies in detail", "After the discovery of DNA, physical anthropology became more significant", "This has cast the anthropologist in the role of the defender", "With the development of zoology, sociology, and economics, anthropology lost a great deal of its territory."],
+        correct: 4,
+        whatAsked: "📌 Paragraf boşluğuna uygun cümle.",
+        polarity: "GEÇİŞ: Kayıp → geriye kalan",
+        howToSolve: "1️⃣ Sonraki cümle: 'What remained was...' (Geriye kalan...)\n2️⃣ Geriye bir şey kalması için önce kayıp olmalı\n3️⃣ 'lost territory' = alan kaybetti → geriye kalan",
+        explain: "Zooloji, sosyoloji gelişince antropoloji alanının çoğunu kaybetti → geriye kültürel antropoloji kaldı.",
+        tactic: "'WHAT REMAINED': Bu ifadeyi gördüğünde önceki cümlede KAYIP/AZALMA ara"
+    },
+
+    {
+        exam: "2021/1", no: 55, type: "paragraph", cat: "Paragraf Tamamlama",
+        stem: "Before WWII, Brazil was leading world producer... price variations left the economy vulnerable. ---- After the war, the government succeeded in rapidly industrialising...",
+        opts: ["Agricultural sector was larger than industry before WWII", "Brazil became one of the only industrialised nations of South America", "Portuguese and African immigrants had impact on social life", "Government debt increased during the 1980s", "Major imports were machinery, chemical products, oil"],
+        correct: 1,
+        whatAsked: "📌 Paragraf boşluğuna uygun cümle.",
+        polarity: "GEÇİŞ: Kırılganlık → sanayileşme",
+        howToSolve: "1️⃣ Öncesi: ekonomi kırılgan\n2️⃣ Sonrası: hükümet sanayileşmeyi başardı\n3️⃣ Araya sanayileşmenin sonucu gelmeli",
+        explain: "Brezilya sanayileşmiş ülkelerden biri ve endüstriyel ürün ihracatçısı oldu.",
+        tactic: "KÖPRÜ CÜMLESİ: Önce sorun, sonra çözüm varsa araya çözümün SONUCU gelir"
+    },
+
+    {
+        exam: "2021/1", no: 56, type: "paragraph", cat: "Paragraf Tamamlama",
+        stem: "The purpose of a library is to facilitate communication... ---- For example, technological methods of information retrieval make it possible to index books at the level of chapters.",
+        opts: ["Some digital library collections contain images", "Like all professions, librarianship offers specialties", "Digital libraries provide many opportunities to improve upon paper libraries.", "A library must have a collection of materials", "People tend to associate 'librarian' with anyone who works in a paper library"],
+        correct: 2,
+        whatAsked: "📌 Paragraf boşluğuna uygun cümle.",
+        polarity: "GEÇİŞ: Genel → örnek",
+        howToSolve: "1️⃣ Sonraki cümle: 'For example' (Örneğin) → dijital avantaj örneği\n2️⃣ Öncesinde genel bir 'dijital avantaj' cümlesi olmalı",
+        explain: "Dijital kütüphaneler geliştirme fırsatları sunar → örneğin indeksleme.",
+        tactic: "'FOR EXAMPLE' ŞIFRESI: Bu ifadeyi gördüğünde boşluğa GENEL/ŞEMSİYE cümle gelir"
+    },
+
+    {
+        exam: "2021/1", no: 57, type: "paragraph", cat: "Paragraf Tamamlama",
+        stem: "The Nile was a great source of life... civilisation grew up along the river's banks. ---- The Egyptians relied on it for transportation and entertainment.",
+        opts: ["Ancient people wore jewellery to honour their gods", "High rainfall would cause the waters to rise rapidly", "The farming year began following annual flooding", "Pharaohs would ride on large ceremonial boats", "Every aspect of ancient Egyptian daily life depended on the Nile."],
+        correct: 4,
+        whatAsked: "📌 Paragraf boşluğuna uygun cümle.",
+        polarity: "GEÇİŞ: Genel → detay",
+        howToSolve: "1️⃣ Sonraki cümle: ulaşım, eğlence, tarım örnekleri\n2️⃣ Öncesinde tüm bunları kapsayan ŞEMSİYE cümle olmalı\n3️⃣ 'Every aspect' = her yön → hepsini kapsar",
+        explain: "Günlük hayatın HER YÖNÜ Nil'e bağlıydı → sonra örnekler.",
+        tactic: "ŞEMSİYE CÜMLESİ: Sonrasında örnekler varsa boşluğa 'every/all/various' içeren genel cümle gelir"
+    },
+
+    {
+        exam: "2021/1", no: 60, type: "irrelevant", cat: "İlgisiz Cümle",
+        stem: "(I) Elizabeth I reigned as queen 1558-1603. (II) England began its rise. (III) Popular culture flourished. (IV) Elizabeth inherited a troubled England. (V) She encouraged free inquiry.",
+        opts: ["I", "II", "III", "IV", "V"],
+        correct: 3,
+        whatAsked: "📌 Anlam akışını bozan cümle.",
+        polarity: "I,II,III,V = POZİTİF gelişmeler. IV = NEGATİF sorunlar",
+        howToSolve: "1️⃣ I,II,III,V: Yükseliş, kültür, bilim = pozitif\n2️⃣ IV: Enflasyon, iflas, savaş = negatif\n3️⃣ Yön bozan = IV",
+        explain: "IV. cümle pozitif akışı negatife çevirir ve geçmişe atlar.",
+        tactic: "POLARİTE DEĞİŞİMİ: 4 cümle aynı yönde, 1 cümle zıt yöndeyse → zıt olan ilgisiz"
+    },
+
+    {
+        exam: "2021/1", no: 61, type: "irrelevant", cat: "İlgisiz Cümle",
+        stem: "(I) Poultry in human symbolism and legend. (II) Geese saved Rome. (III) Pigeons offered as sacrifices. (IV) Turkey as symbol of envy. (V) Chicken was affordable to keep.",
+        opts: ["I", "II", "III", "IV", "V"],
+        correct: 4,
+        whatAsked: "📌 Anlam akışını bozan cümle.",
+        polarity: "I-IV = Sembolizm/efsane. V = Ekonomik bilgi",
+        howToSolve: "1️⃣ I: Ana fikir = sembolizm ve efsane\n2️⃣ II: Kaz efsanesi, III: Güvercin kurbanı, IV: Hindi sembolü\n3️⃣ V: Tavuk ucuz → ekonomik bilgi, sembolizmden kopuk",
+        explain: "V. cümle sembolizm/efsane temasından koparak ekonomik bilgi verir.",
+        tactic: "TEMA KAYMASI: Ana fikirdeki anahtar kelimeleri (symbolism, legend) kontrol et"
+    },
+
+    {
+        exam: "2021/1", no: 62, type: "irrelevant", cat: "İlgisiz Cümle",
+        stem: "(I) Laws requiring historic site protection. (II) Historic buildings are few of cultural resources. (III) Preservation specialists work in foundations. (IV) They work as lobbyists. (V) Sometimes spend more time raising money.",
+        opts: ["I", "II", "III", "IV", "V"],
+        correct: 1,
+        whatAsked: "📌 Anlam akışını bozan cümle.",
+        polarity: "I,III,IV,V = Yasalar ve uzmanlar. II = Genel tanım",
+        howToSolve: "1️⃣ I: Yasalar. III,IV,V: Uzmanlar (they zamiri)\n2️⃣ II: 'Kültürel kaynaklardan birkaçıdır' → geniş felsefi boyut\n3️⃣ Odak kayması II'de",
+        explain: "II. cümle 'uzmanlar ve koruma yasaları' odağından koparak genel tanım yapar.",
+        tactic: "ODAK KAYMASI: 'They' zamirinin kimi gösterdiğini takip et"
+    },
+
+    {
+        exam: "2021/1", no: 63, type: "irrelevant", cat: "İlgisiz Cümle",
+        stem: "(I) Aborigines Dream Time belief. (II) Events are sacred. (III) Communal ceremony. (IV) White settlers enjoyed spectacle. (V) Song cycles and dancing.",
+        opts: ["I", "II", "III", "IV", "V"],
+        correct: 3,
+        whatAsked: "📌 Anlam akışını bozan cümle.",
+        polarity: "I,II,III,V = Yerli inanç/ritüel. IV = Beyaz yerleşimciler",
+        howToSolve: "1️⃣ I-III,V: Aborjin kutsal inancı ve ritüelleri\n2️⃣ IV: Beyaz yerleşimcilerin eğlencesi\n3️⃣ Odak yerlilerden beyaz adama kayıyor",
+        explain: "IV. cümle kutsal inanç temasından çıkıp beyaz adamın bakış açısına kayar.",
+        tactic: "ÖZNE DEĞİŞİMİ: Paragraftaki özne kimse (Aborigines) onu takip et"
+    },
+
+    {
+        exam: "2021/1", no: 64, type: "irrelevant", cat: "İlgisiz Cümle",
+        stem: "(I) Brain mechanism stops dreaming from triggering movements. (II) Leads to mumbling and speech. (III) Stress increases body movements. (IV) Content of sleep talking varies. (V) Influenced by recent events.",
+        opts: ["I", "II", "III", "IV", "V"],
+        correct: 2,
+        whatAsked: "📌 Anlam akışını bozan cümle.",
+        polarity: "I,II,IV,V = Uykuda konuşma. III = Vücut hareketleri",
+        howToSolve: "1️⃣ II: speech, IV: sleep talking → konu: uykuda KONUŞMA\n2️⃣ III: body movements → bedensel HAREKET\n3️⃣ Konuşmadan harekete sapma",
+        explain: "III. cümle uykuda konuşma konusundan bedensel harekete kayar.",
+        tactic: "ANAHTAR KELİME TAKİBİ: 'speech/talking' vs 'body movements' → farklı konu"
+    },
+
+    {
+        exam: "2021/1", no: 65, type: "irrelevant", cat: "İlgisiz Cümle",
+        stem: "(I) Discussion of early bilingualism consequences. (II) Historically seen as dangerous. (III) Bilingualism is product of second language learning. (IV) Research shows cognitive advantages. (V) Advantages are small.",
+        opts: ["I", "II", "III", "IV", "V"],
+        correct: 2,
+        whatAsked: "📌 Anlam akışını bozan cümle.",
+        polarity: "I,II,IV,V = ERKEN iki dillilik. III = Genel tanım",
+        howToSolve: "1️⃣ Anahtar: 'Early bilingualism' (erken yaşta)\n2️⃣ III: 'early' yok, ansiklopedik tanım\n3️⃣ Erken yaş odağından kopma",
+        explain: "III. cümle 'erken yaş' odağından koparak genel tanım yapar.",
+        tactic: "'EARLY' KELİMESİ: Tüm cümlelerde var ama III'te yok → odak kayması"
+    },
+
+    {
+        exam: "2021/1", no: 66, type: "reading", cat: "Okuma-Gaziantep",
+        stem: "According to the passage, Gaziantep's cuisine ----.",
+        opts: ["has always been popular among foodie travellers", "offers several different pastries made with pistachio", "is known worldwide for its pistachio baklava", "includes authentic foods from diverse civilisations", "has delicious dishes whose names tourists learn before visiting"],
+        correct: 2,
+        whatAsked: "📌 Detay sorusu.",
+        polarity: "POZİTİF",
+        howToSolve: "1️⃣ 'world's most famous pistachio baklava' = dünya çapında ünlü\n2️⃣ 'known worldwide' = eş anlamlı",
+        explain: "'is known worldwide for its pistachio baklava' = dünya çapında bilinir.",
+        tactic: "EŞ ANLAM ARA: Metindeki 'world's most famous' → şıktaki 'known worldwide'"
+    },
+
+    {
+        exam: "2021/1", no: 67, type: "reading", cat: "Okuma-Gaziantep",
+        stem: "According to the passage, some parts of the city having ancient heritage ----.",
+        opts: ["have lately undergone some restorations", "attract tourists from all around the world", "have recently lost their past magnificence", "are now being renovated with extreme care", "were under risk of demolition before they were restored"],
+        correct: 0,
+        whatAsked: "📌 Detay sorusu.",
+        polarity: "POZİTİF",
+        howToSolve: "1️⃣ 'have been recently restored' = yakın zamanda restore edildi\n2️⃣ 'lately' = recently eş anlamlı",
+        explain: "'recently restored' = 'lately undergone restorations'.",
+        tactic: "ZAMAN ZARFI EŞLEŞMESİ: 'recently' = 'lately' = 'not long ago'"
+    },
+
+    {
+        exam: "2021/1", no: 68, type: "reading", cat: "Okuma-Gaziantep",
+        stem: "It is clearly stated that before the arrival of the Seljuk Turks, ----.",
+        opts: ["great empires battled fiercely", "the Byzantines had the most significant impact", "Gaziantep was a region that lacked political stability", "Turks mainly lived in neighbouring regions", "the city suffered from conflicts caused by the Arabs"],
+        correct: 2,
+        whatAsked: "📌 Detay sorusu.",
+        polarity: "NEGATİF",
+        howToSolve: "1️⃣ 'politically unstable' = siyasi olarak istikrarsız\n2️⃣ 'lacked political stability' = eş anlamlı",
+        explain: "'politically unstable' = 'lacked political stability'.",
+        tactic: "SIFAT→İSİM DÖNÜŞÜMLERİ: 'unstable' → 'lacked stability'"
+    },
+
+    {
+        exam: "2021/1", no: 69, type: "reading", cat: "Okuma-Tolstoy",
+        stem: "the 'pursuit of happiness' as a phrase ----.",
+        opts: ["means one cannot really capture happiness", "indicates that few people make an effort", "constitutes part of human nature", "implies that happiness is an external concept that could be chased and achieved", "is a title of Tolstoy's works"],
+        correct: 3,
+        whatAsked: "📌 İfade analizi.",
+        polarity: "NÖTR",
+        howToSolve: "1️⃣ 'outside of us' → 'external concept'\n2️⃣ 'capture it' → 'chased and achieved'",
+        explain: "Mutluluk dışsal bir kavramdır ve kovalanıp başarılabilir.",
+        tactic: "ANAHTAR KELİME ÇEVİRİSİ: 'outside' = 'external', 'capture' = 'chase/achieve'"
+    },
+
+    {
+        exam: "2021/1", no: 70, type: "reading", cat: "Okuma-Tolstoy",
+        stem: "in Tolstoy's novels, ----.",
+        opts: ["characters seek happiness in various fields with no satisfying long-lasting outcomes", "pursuit of romantic love is ridiculed", "promise of happiness is deceptive but some achieve it", "characters seek bliss knowing its temporary nature", "joining battles brings happiness to soldiers"],
+        correct: 0,
+        whatAsked: "📌 Detay sorusu.",
+        polarity: "NEGATİF",
+        howToSolve: "1️⃣ Karakterler savaş, aşk, parada arar → various fields\n2️⃣ 'leave behind emptiness' → no satisfying long-lasting outcomes",
+        explain: "Farklı yollarla aranan mutluluk tatmin edici ve kalıcı sonuç vermiyor.",
+        tactic: "NEGATİF SONUÇ: 'emptiness/destruction' = 'no satisfying outcomes'"
+    },
+
+    {
+        exam: "2021/1", no: 71, type: "reading", cat: "Okuma-Tolstoy",
+        stem: "the irony implied in Tolstoy's works is that ----.",
+        opts: ["happiness is elusive but can be attained with will", "the more one tries to attain happiness, the more sadness this chase leads to", "harmony in relationships won't bring sustainable happiness", "temporary bliss turns into intense happiness", "feverish pursuit causes disasters in romantic love"],
+        correct: 1,
+        whatAsked: "📌 İroni/paradoks sorusu.",
+        polarity: "PARADOKSİK",
+        howToSolve: "1️⃣ 'pursuit of happiness results in deep unhappiness'\n2️⃣ 'the more...the more sadness' = aynı paradoks",
+        explain: "Mutluluğu ne kadar ararsan o kadar mutsuz olursun.",
+        tactic: "THE MORE...THE MORE: Paradoks sorularında bu kalıbı ara"
+    },
+
+    {
+        exam: "2021/1", no: 72, type: "reading", cat: "Okuma-Bilimsel Dernekler",
+        stem: "'disseminate' is closest in meaning to ----.",
+        opts: ["refute", "spread", "possess", "substitute", "approve"],
+        correct: 1,
+        whatAsked: "📌 Kelime anlamı sorusu.",
+        polarity: "NÖTR",
+        howToSolve: "1️⃣ 'shared by everyone' = herkes tarafından paylaşılıyor\n2️⃣ Disseminate = spread (yaymak)",
+        explain: "Disseminate = spread (yaymak, dağıtmak).",
+        tactic: "BAĞLAM İPUCU: 'shared by everyone' → yaymak = spread"
+    },
+
+    {
+        exam: "2021/1", no: 73, type: "reading", cat: "Okuma-Bilimsel Dernekler",
+        stem: "Royal Swedish Academy of Sciences ----.",
+        opts: ["was initially meant as national but now functions internationally", "is less active than Royal Society despite more members", "is like Royal Society in many ways though founded later", "is the most important international association for media relations", "serves a remarkable function in the advancement of international research"],
+        correct: 4,
+        whatAsked: "📌 Detay sorusu.",
+        polarity: "POZİTİF",
+        howToSolve: "1️⃣ 'stronger role in promoting research in different countries'\n2️⃣ 'advancement of international research' = eş anlamlı",
+        explain: "Uluslararası araştırmaların ilerletilmesinde önemli işlev görür.",
+        tactic: "'PROMOTING' = 'ADVANCEMENT': Teşvik etmek = ilerletmek"
+    },
+
+    {
+        exam: "2021/1", no: 74, type: "reading", cat: "Okuma-Bilimsel Dernekler",
+        stem: "scientific associations ----.",
+        opts: ["were founded for quick circulation of interdisciplinary research", "are a sign of the successful establishment of a scientific subdiscipline", "are criticised unless they support international research", "should commit to research to encourage Nobel prize winners", "give priority to fund-raising"],
+        correct: 1,
+        whatAsked: "📌 Ana fikir sorusu.",
+        polarity: "NÖTR",
+        howToSolve: "1️⃣ 'best way to see subdiscipline has been created → look for founding of association'\n2️⃣ 'sign of successful establishment' = aynı anlam",
+        explain: "Derneğin kurulması, bir alt disiplinin başarıyla kurulduğunun işaretidir.",
+        tactic: "SON CÜMLE = ANA FİKİR: Paragrafın son cümlesi genelde ana fikri özetler"
+    },
+
+    {
+        exam: "2021/1", no: 75, type: "reading", cat: "Okuma-Yaşam Süresi",
+        stem: "life expectancy ----.",
+        opts: ["is a concept developing countries pay more attention to", "is not as reliable as life span", "is the most important difference between developed and developing countries", "could be used as an indicator of a country's level of socioeconomic development", "refers to the age the longest-lived members can reach"],
+        correct: 3,
+        whatAsked: "📌 Çıkarım sorusu.",
+        polarity: "NÖTR",
+        howToSolve: "1️⃣ 'related to its socioeconomic development'\n2️⃣ 'indicator of' = 'related to' eş anlamlı",
+        explain: "Yaşam beklentisi sosyoekonomik gelişmişliğin GÖSTERGESİ olarak kullanılabilir.",
+        tactic: "'RELATED TO' = 'INDICATOR OF': İlişkili = göstergesi"
+    },
+
+    {
+        exam: "2021/1", no: 76, type: "reading", cat: "Okuma-Yaşam Süresi",
+        stem: "Japan ----.",
+        opts: ["is the only developed country with higher life expectancy than US", "is currently the country with the highest life expectancy in the world", "has been cooperating with southern Europe", "does better on life expectancy at birth but not overall", "has dramatic improvement despite high mortality from heart disease"],
+        correct: 1,
+        whatAsked: "📌 Detay sorusu.",
+        polarity: "POZİTİF",
+        howToSolve: "1️⃣ 'world leader in life expectancy'\n2️⃣ 'world leader' = 'highest in the world'",
+        explain: "Japonya yaşam beklentisinde dünya lideridir.",
+        tactic: "'WORLD LEADER' = 'HIGHEST IN THE WORLD': Birebir eş anlam"
+    },
+
+    {
+        exam: "2021/1", no: 77, type: "reading", cat: "Okuma-Yaşam Süresi",
+        stem: "The passage is mainly about ----.",
+        opts: ["difference between life expectancy and life span", "how to increase life expectancy in developing countries", "differences across genders", "international differences in life expectancy", "socioeconomic causes and outcomes"],
+        correct: 3,
+        whatAsked: "📌 Ana fikir sorusu.",
+        polarity: "NÖTR",
+        howToSolve: "1️⃣ ABD, Japonya, Avrupa karşılaştırması\n2️⃣ Ülkeler arası farklar = international differences",
+        explain: "Paragraf uluslararası yaşam beklentisi farklarını tartışıyor.",
+        tactic: "ANA FİKİR = EN GENİŞ KAPSAM: Tüm paragrafı özetleyen en genel şık"
+    },
+
+    {
+        exam: "2021/1", no: 78, type: "reading", cat: "Okuma-TV Şiddeti",
+        stem: "Children's excessive exposure to TV in the US is concerning because ----.",
+        opts: ["most children do poorly on school subjects", "there is not enough empirical evidence", "producers admit children may act out what they see", "violence is present in much of the content children watch", "children prefer violent TV shows to cartoons"],
+        correct: 3,
+        whatAsked: "📌 Detay sorusu.",
+        polarity: "NEGATİF",
+        howToSolve: "1️⃣ 'large proportion of what children watch is violent'\n2️⃣ 'violence is present in much of the content' = eş anlamlı",
+        explain: "Çocukların izlediği içeriğin büyük bölümü şiddet içeriklidir.",
+        tactic: "'LARGE PROPORTION' = 'MUCH OF': Büyük kısmı = çoğunda"
+    },
+
+    {
+        exam: "2021/1", no: 79, type: "reading", cat: "Okuma-TV Şiddeti",
+        stem: "'unfounded' is closest in meaning to ----.",
+        opts: ["undeniable", "irreversible", "respectable", "groundless", "threatening"],
+        correct: 3,
+        whatAsked: "📌 Kelime anlamı.",
+        polarity: "NÖTR",
+        howToSolve: "1️⃣ Unfounded = temelsiz, asılsız\n2️⃣ Groundless = zemin/temel yoksunu = aynı anlam",
+        explain: "Unfounded = groundless (temelsiz, asılsız).",
+        tactic: "UN-FOUNDED = GROUND-LESS: İkisi de 'temel/zemin yok' demek"
+    },
+
+    {
+        exam: "2021/1", no: 80, type: "reading", cat: "Okuma-TV Şiddeti",
+        stem: "the experiment by Albert Bandura is significant ----.",
+        opts: ["but has not received attention it deserves", "because it was the first to use toys", "since conducted with TV programme producers", "although more evidence contradicts its findings", "as it led to the development of a new type of learning theory"],
+        correct: 4,
+        whatAsked: "📌 Önem sorusu.",
+        polarity: "POZİTİF",
+        howToSolve: "1️⃣ 'prompted Bandura to describe a new type of learning theory'\n2️⃣ 'led to development of new learning theory' = eş anlamlı",
+        explain: "Bandura'nın deneyi yeni bir öğrenme teorisinin geliştirilmesine yol açtı.",
+        tactic: "'PROMPTED TO DESCRIBE' = 'LED TO DEVELOPMENT': Aynı ifade farklı kelimelerle"
+    },
+
+    {
+        exam: "2021/2", no: 1, type: "vocabulary", cat: "Zarf",
+        stem: "Originating in China and voyaging first in trading caravans and then along maritime routes, tea ---- conquered Western tastes.",
+        opts: ["accurately", "similarly", "presently", "adversely", "gradually"],
+        correct: 4,
+        whatAsked: "📌 Süreç anlatan ZARF soruluyor.",
+        polarity: "POZİTİF",
+        howToSolve: "1️⃣ Önce karavanlarla, sonra deniz yoluyla = süreç\n2️⃣ Süreç zarfı = gradually (yavaş yavaş)",
+        explain: "Çay zamanla Batı damak zevkini fethetti.",
+        tactic: "SÜREÇ = GRADUALLY: 'first...then...' kalıbını gördüğünde cevap gradually"
+    },
+
+    {
+        exam: "2021/2", no: 2, type: "vocabulary", cat: "Fiil",
+        stem: "Infants become emotionally attached to the people with whom they ---- most often and most lovingly.",
+        opts: ["consult", "compete", "quarrel", "interact", "speculate"],
+        correct: 3,
+        whatAsked: "📌 Bebeklerin bağlandığı kişilerle ne yaptığını anlatan FİİL.",
+        polarity: "POZİTİF",
+        howToSolve: "1️⃣ 'with whom' = interact WITH kalıbı\n2️⃣ Bebekler en çok etkileşime girdikleri kişilere bağlanır",
+        explain: "'Interact with' = etkileşime girmek.",
+        tactic: "WITH WHOM = INTERACT: 'with whom they interact' sabit kalıp"
+    },
+
+    {
+        exam: "2021/2", no: 3, type: "vocabulary", cat: "Phrasal Verb",
+        stem: "The domestication of fire by humans was the first great ecological transformation ---- by humans.",
+        opts: ["brought about", "pulled down", "filled out", "put through", "given up"],
+        correct: 0,
+        whatAsked: "📌 'Meydana getirmek' anlamında PHRASAL VERB.",
+        polarity: "NÖTR",
+        howToSolve: "1️⃣ Bir dönüşüme SEBEP OLMAK = bring about\n2️⃣ Pasif hali: brought about",
+        explain: "'Brought about' = meydana getirmek, sebep olmak.",
+        tactic: "BRING ABOUT = CAUSE/PRODUCE: Dönüşüm/değişim + by = brought about by"
+    },
+
+    {
+        exam: "2021/2", no: 7, type: "tense", cat: "Zaman",
+        stem: "By the 20th century, photography ---- so advanced that sports ---- and illustrated in daily newspapers.",
+        opts: ["had become / were being photographed", "has become / are being photographed", "became / had been photographed", "would have become / were photographed", "was becoming / have been photographed"],
+        correct: 0,
+        whatAsked: "📌 ZAMAN UYUMU sorusu.",
+        polarity: "NÖTR",
+        howToSolve: "1️⃣ 'By the 20th century' = geçmişte tamamlanmış süreç → Past Perfect\n2️⃣ had become = Past Perfect ✅\n3️⃣ Tek Past Perfect şık A",
+        explain: "'By + geçmiş zaman' = Past Perfect (had V3).",
+        tactic: "BY + GEÇMİŞ = HAD V3: 'By the time/century' → kesinlikle Past Perfect"
+    },
+
+    {
+        exam: "2021/2", no: 8, type: "tense", cat: "Zaman",
+        stem: "Big social media companies have a responsibility ---- every possible action to ensure that their applications ---- by criminals.",
+        opts: ["to take / are not exploited", "taking / will not be exploited", "to be taken / would not be exploited", "being taken / have not been exploited", "having taken / were not exploited"],
+        correct: 0,
+        whatAsked: "📌 ZAMAN ve YAPI sorusu.",
+        polarity: "NÖTR",
+        howToSolve: "1️⃣ 'responsibility TO do' = -mek sorumluluğu → to take\n2️⃣ Genel geçer → Present Passive = are not exploited",
+        explain: "'Responsibility to take' + 'are not exploited' (Geniş Zaman Pasif).",
+        tactic: "RESPONSIBILITY + TO V1: 'have a responsibility to + fiil' sabit kalıp"
+    },
+
+    {
+        exam: "2024/1", no: 4, type: "vocabulary", cat: "Zarf",
+        stem: "Some of the old towns in Türkiye, ---- Safranbolu, offer accommodation in restored mansions and family homes around the historic town centre.",
+        opts: ["notably", "exaggeratedly", "ironically", "equally", "implicitly"],
+        correct: 0,
+        whatAsked: "📌 Örnek veren ZARF soruluyor.",
+        polarity: "POZİTİF",
+        howToSolve: "1️⃣ Virgüller arası = ek bilgi/örnek\n2️⃣ 'notably' = özellikle, bilhassa → örnek verme zarfı",
+        explain: "'Notably' = özellikle, bilhassa. Safranbolu örnektir.",
+        tactic: "NOTABLY = ESPECIALLY: Virgüller arasında örnek verirken kullanılır"
+    },
+
+    {
+        exam: "2024/1", no: 10, type: "preposition", cat: "Edat",
+        stem: "The earliest civilisation in Europe, the Minoans built palaces such as Knossos ---- their island home of Crete, and set up trading centres ---- the Mediterranean.",
+        opts: ["on / across", "in / about", "beyond / at", "with / below", "through / into"],
+        correct: 0,
+        whatAsked: "📌 İki EDAT soruluyor.",
+        polarity: "NÖTR",
+        howToSolve: "1️⃣ Ada ÜZERİNDE = on (on Crete)\n2️⃣ Akdeniz BOYUNCA = across (across the Mediterranean)",
+        explain: "'On Crete' = Girit'te. 'Across the Mediterranean' = Akdeniz boyunca.",
+        tactic: "ON + ADA: Adalarda 'on' kullanılır (on Crete, on Cyprus). ACROSS = boyunca"
+    },
+
+    {
+        exam: "2024/1", no: 16, type: "connector", cat: "Zıtlık Bağlacı",
+        stem: "---- the number of people engaged in farming declined rapidly in industrialised nations, agricultural outputs soared in the early 20th century.",
+        opts: ["As soon as", "After", "Given that", "Even though", "Just as"],
+        correct: 3,
+        whatAsked: "📌 ZITLIK bağlacı soruluyor.",
+        polarity: "ZITLIK: Çiftçi azaldı vs üretim arttı",
+        howToSolve: "1️⃣ 'declined' (-) vs 'soared' (+) = ZIT yönler\n2️⃣ Azalmasına RAĞMEN arttı = Even though",
+        explain: "Çiftçi sayısı azalmasına rağmen tarımsal üretim fırladı.",
+        tactic: "DECLINED vs SOARED = ZITLIK: Biri düştü biri çıktıysa → Even though/Although"
+    },
+
+    {
+        exam: "2019/2", no: 1, type: "vocabulary", cat: "İsim",
+        stem: "In the US, the recent trend toward accountability in education has increased the legal ---- for becoming and remaining certified as a teacher.",
+        opts: ["requirements", "incidents", "facilities", "attitudes", "implications"],
+        correct: 0,
+        whatAsked: "📌 Yasal gereklilikler anlamında İSİM.",
+        polarity: "NÖTR",
+        howToSolve: "1️⃣ 'legal ____' = yasal ...\n2️⃣ 'for becoming certified' = sertifika almak için → gereklilikler",
+        explain: "'Legal requirements' = yasal gereklilikler.",
+        tactic: "LEGAL + ___: 'legal requirements/obligations/regulations' sabit kalıplar"
+    },
+
+    {
+        exam: "2019/2", no: 6, type: "vocabulary", cat: "Phrasal Verb",
+        stem: "All species tend to produce more offspring than the environment can support, and this ---- intense competition for living space.",
+        opts: ["results in", "sets out", "works out", "puts off", "takes on"],
+        correct: 0,
+        whatAsked: "📌 'Sonuç vermek' anlamında PHRASAL VERB.",
+        polarity: "NEGATİF",
+        howToSolve: "1️⃣ 'this ____' = bu ... yol açar\n2️⃣ 'results in' = -ile sonuçlanır, -e yol açar",
+        explain: "'Results in' = ile sonuçlanır, yol açar.",
+        tactic: "RESULTS IN = LEADS TO = CAUSES: Sebep-sonuç phrasal verb'leri"
+    },
+
+    {
+        exam: "2024/2", no: 1, type: "vocabulary", cat: "Fiil",
+        stem: "Despite several generations of Western influence, Maori society has generally ---- a positive view towards older people.",
+        opts: ["retained", "denied", "exploited", "provoked", "separated"],
+        correct: 0,
+        whatAsked: "📌 'Korumak/sürdürmek' anlamında FİİL.",
+        polarity: "POZİTİF",
+        howToSolve: "1️⃣ 'Despite' = -e rağmen → Batı etkisine rağmen\n2️⃣ 'retained a positive view' = olumlu bakışı korudu",
+        explain: "'Retained' = sürdürdü, korudu.",
+        tactic: "RETAIN = KEEP/MAINTAIN: 'retain a view/tradition/control' sınav favorisi"
+    },
+
+    {
+        exam: "2024/2", no: 59, type: "irrelevant", cat: "İlgisiz Cümle",
+        stem: "(I) Hieroglyphs forgotten for 1000+ years. (II) Rosetta Stone found 1799. (III) Same text in three scripts. (IV) Only pharaohs and priests could write hieroglyphs. (V) Champollion decoded hieroglyphs.",
+        opts: ["I", "II", "III", "IV", "V"],
+        correct: 3,
+        whatAsked: "📌 Anlam akışını bozan cümle.",
+        polarity: "I,II,III,V = Çözüm süreci. IV = Ek bilgi",
+        howToSolve: "1️⃣ I→II→III→V: Unutulma→Rosetta bulunması→3 yazı→Çözümleme\n2️⃣ IV: Kim yazabilirdi → ana akışla ilgisiz ek bilgi",
+        explain: "IV. cümle çözüm sürecinden koparak kim yazabilirdi bilgisi verir.",
+        tactic: "KRONOLOJİ BOZULMASI: Olaylar sıralıysa araya giren genel bilgi = ilgisiz"
+    },
+
+    {
+        exam: "2025/1", no: 1, type: "vocabulary", cat: "Sıfat",
+        stem: "Libraries and schools have been granted exemptions since these institutions are supposed to make knowledge widely ---- to the public.",
+        opts: ["variable", "accessible", "debatable", "comprehensive", "superficial"],
+        correct: 1,
+        whatAsked: "📌 Bilginin halka nasıl sunulacağını anlatan SIFAT.",
+        polarity: "POZİTİF",
+        howToSolve: "1️⃣ 'make knowledge widely ____' = bilgiyi geniş çapta ...\n2️⃣ 'accessible' = erişilebilir",
+        explain: "'Make accessible' = erişilebilir kılmak.",
+        tactic: "MAKE + SIFAT: 'make accessible/available/possible' kalıpları"
+    },
+
+    {
+        exam: "2025/1", no: 62, type: "irrelevant", cat: "İlgisiz Cümle",
+        stem: "(I) Yeşilırmak 418 km course. (II) Basin area 20,000 sq km. (III) Part of Pontus kingdom. (IV) Rises in mountains, flows to Black Sea near Samsun. (V) Highest flow March-July.",
+        opts: ["I", "II", "III", "IV", "V"],
+        correct: 2,
+        whatAsked: "📌 Anlam akışını bozan cümle.",
+        polarity: "I,II,IV,V = Nehir fiziksel bilgileri. III = Tarihsel krallık",
+        howToSolve: "1️⃣ I,II,IV,V: Nehrin uzunluğu, havzası, akışı\n2️⃣ III: Pontus Krallığı → tarihsel bilgi, nehir fiziksel özelliklerinden kopuk",
+        explain: "III. cümle fiziksel nehir bilgilerinden tarihsel bilgiye kayar.",
+        tactic: "FİZİKSEL vs TARİHSEL: Konu fiziksel coğrafyaysa tarihsel bilgi = ilgisiz"
+    },
+
+    {
+        exam: "2023/1", no: 1, type: "vocabulary", cat: "Fiil",
+        stem: "Children can be assisted to perform well at school if it is ---- that their parents play a causal role.",
+        opts: ["ensured", "complained", "resisted", "neglected", "concealed"],
+        correct: 0,
+        whatAsked: "📌 'Sağlanmak' anlamında FİİL.",
+        polarity: "POZİTİF",
+        howToSolve: "1️⃣ 'if it is ____' = eğer ... sağlanırsa\n2️⃣ 'ensured' = sağlanırsa, garanti edilirse",
+        explain: "'Ensured' = sağlandı, garanti edildi.",
+        tactic: "ENSURE THAT = MAKE SURE THAT: 'it is ensured that...' pasif kalıp"
+    },
+
+    {
+        exam: "2023/2", no: 1, type: "vocabulary", cat: "Phrasal Verb",
+        stem: "Cybercrimes are growing as more people possess computers and ---- them for daily tasks such as shopping and banking.",
+        opts: ["reflect on", "get through", "depend on", "bring about", "fall for"],
+        correct: 2,
+        whatAsked: "📌 'Bağımlı olmak' anlamında PHRASAL VERB.",
+        polarity: "NÖTR",
+        howToSolve: "1️⃣ Bilgisayarları günlük işler için kullanmak = bağımlı olmak\n2️⃣ 'depend on' = -e bağlı olmak, güvenmek",
+        explain: "'Depend on' = -e bağlı olmak, güvenmek.",
+        tactic: "DEPEND ON = RELY ON: Günlük hayatta bir şeye GÜVENMEKten bahsediliyorsa"
+    },
+
+    {
+        exam: "2022/2", no: 1, type: "vocabulary", cat: "Fiil",
+        stem: "In England, the animal rights movement had its origins in an 1822 law intended to ---- cruelty to farm animals.",
+        opts: ["prevent", "sustain", "foster", "enforce", "adopt"],
+        correct: 0,
+        whatAsked: "📌 'Önlemek' anlamında FİİL.",
+        polarity: "NEGATİF→POZİTİF",
+        howToSolve: "1️⃣ Yasa + zulüm (cruelty) → önlemek\n2️⃣ 'prevent cruelty' = zulmü önlemek",
+        explain: "'Prevent cruelty' = zulmü önlemek.",
+        tactic: "PREVENT = STOP/AVOID: Yasa + olumsuz şey → prevent/prohibit/ban"
+    },
+
+    {
+        exam: "2020/1", no: 6, type: "vocabulary", cat: "Phrasal Verb",
+        stem: "Hunter-gatherer societies usually ---- bands of approximately 50 individuals who are related through marriage.",
+        opts: ["fall behind", "put on", "bring down", "consist of", "come through"],
+        correct: 3,
+        whatAsked: "📌 'Oluşmak' anlamında PHRASAL VERB.",
+        polarity: "NÖTR",
+        howToSolve: "1️⃣ Topluluklar 50 bireyden oluşur\n2️⃣ 'consist of' = -den oluşmak",
+        explain: "'Consist of' = -den oluşmak.",
+        tactic: "CONSIST OF = BE MADE UP OF = COMPRISE: Yapı/içerik tanımlarında"
+    },
+
+    {
+        exam: "2020/1", no: 11, type: "connector", cat: "Zıtlık Bağlacı",
+        stem: "---- access to technology resources was previously cited as the most challenging obstacle for teachers, the lack of time is currently seen as a major challenge.",
+        opts: ["Since", "Whereas", "In case", "As if", "Whenever"],
+        correct: 1,
+        whatAsked: "📌 Geçmiş vs şimdi karşılaştırması.",
+        polarity: "ZITLIK: previously vs currently",
+        howToSolve: "1️⃣ 'previously' vs 'currently' = zaman zıtlığı\n2️⃣ Whereas = oysa, halbuki",
+        explain: "Eskiden teknoloji sorundu AMA şimdi zaman sorun.",
+        tactic: "PREVIOUSLY vs CURRENTLY = WHEREAS: Zaman karşılaştırması"
+    },
+
+]; }
     },
 
     getWeakAreas() {
