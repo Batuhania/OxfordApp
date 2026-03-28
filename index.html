@@ -15,6 +15,7 @@
     <link rel="manifest" href="manifest.json">
     <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/3409/3409587.png">
     <link rel="stylesheet" href="css/style.css?v=15.0">
+    <link rel="stylesheet" href="css/yds.css?v=1.0">
 </head>
 
 <body>
@@ -173,6 +174,9 @@
                 </button>
                 <button class="btn btn-yokdil" onclick="openYokdilMenu()" aria-label="YÖKDİL">
                     🎓 YÖKDİL
+                </button>
+                <button class="btn btn-yds" onclick="YDS.openMenu()" aria-label="YDS" id="btnYds">
+                    🎓 YDS
                 </button>
                 <button class="btn" style="background:#27272a;" onclick="Achievements.showModal()"
                     aria-label="Başarımlar">
@@ -548,6 +552,9 @@
         <div id="yokdilContent" class="yokdil-content"></div>
     </div>
 
+    <!-- YDS FULL OVERLAY -->
+    <div id="ydsOverlay"></div>
+
     <!-- SCRIPTS LOAD ORDER IS IMPORTANT -->
     <script src="js/user.js?v=17.0"></script>
     <script src="js/utils.js?v=17.0"></script>
@@ -560,6 +567,10 @@
     <script src="js/yokdil_words.js?v=20.0"></script>
     <script src="js/yokdil_exam_bank.js?v=20.0"></script>
     <script src="js/yokdil.js?v=20.0"></script>
+    <script src="js/yds_exam_bank.js?v=1.0"></script>
+    <script src="js/yds_questions.js?v=1.0"></script>
+    <script src="js/yds_questions_parsed.js?v=1.0"></script>
+    <script src="js/yds.js?v=1.1"></script>
     <script src="js/onboarding.js?v=18.0"></script>
     <script src="js/app.js?v=18.0"></script>
     <script>
